@@ -11,12 +11,12 @@
 export const STOCK_DATE = '2026-11-28';
 
 export const stockLabels = {
-  ro: { title: 'Soiuri și dimensiuni disponibile', cultivar: 'Soi', sizes: 'Dimensiuni',
-    note: 'Ex. „circumferința tulpinii 6–8 cm” (cod pepinieră 6-8 HO) = circumferința trunchiului, măsurată la 1 m de la sol, nu diametrul; înălțimea este în cm. Cantitățile și prețurile se confirmă în oferta personalizată.' },
-  en: { title: 'Available cultivars and sizes', cultivar: 'Cultivar', sizes: 'Sizes',
-    note: 'E.g. "trunk girth 6–8 cm" (nursery code 6-8 HO) = trunk circumference measured 1 m above the ground, not the diameter; heights are in cm. Quantities and prices are confirmed in your personalised quote.' },
-  de: { title: 'Verfügbare Sorten und Größen', cultivar: 'Sorte', sizes: 'Größen',
-    note: 'Z. B. „Stammumfang 6–8 cm“ (Baumschulcode 6-8 HO, StU) = Umfang des Stammes in 1 m Höhe, nicht der Durchmesser; Höhenangaben in cm. Mengen und Preise bestätigen wir in Ihrem individuellen Angebot.' }
+  ro: { title: 'Soiuri și dimensiuni disponibile la comandă', cultivar: 'Soi', sizes: 'Dimensiuni',
+    note: 'Ex. „circumferința tulpinii 6–8 cm” (cod pepinieră 6-8 HO) = circumferința trunchiului, măsurată la 1 m de la sol, nu diametrul; înălțimea este în cm. Plantele sunt aprovizionate la comandă de la pepiniere partenere; disponibilitatea, cantitățile și prețurile se confirmă în oferta personalizată.' },
+  en: { title: 'Cultivars and sizes available to order', cultivar: 'Cultivar', sizes: 'Sizes',
+    note: 'E.g. "trunk girth 6–8 cm" (nursery code 6-8 HO) = trunk circumference measured 1 m above the ground, not the diameter; heights are in cm. Plants are sourced to order from partner nurseries; availability, quantities and prices are confirmed in your personalised quote.' },
+  de: { title: 'Lieferbare Sorten und Größen', cultivar: 'Sorte', sizes: 'Größen',
+    note: 'Z. B. „Stammumfang 6–8 cm“ (Baumschulcode 6-8 HO, StU) = Umfang des Stammes in 1 m Höhe, nicht der Durchmesser; Höhenangaben in cm. Die Pflanzen werden auf Bestellung von Partnerbaumschulen bezogen; Verfügbarkeit, Mengen und Preise bestätigen wir in Ihrem individuellen Angebot.' }
 };
 
 const sizeWords = {

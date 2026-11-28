@@ -4,8 +4,8 @@
   "date": "2026-10-21"
  },
  "/about": {
-  "hash": "b3d97075223796ab5092148ac9e06fd033ca10d3",
-  "date": "2026-10-21"
+  "hash": "a6ac546d63acc9c5a5df690c3a8451be8197c5a7",
+  "date": "2026-11-28"
  },
  "/arbori-ornamentali-en-gros": {
   "hash": "b719adb1d3ad854c6a5661c42d196fafafcc574c",
@@ -28,8 +28,8 @@
   "date": "2026-10-21"
  },
  "/de/about": {
-  "hash": "241c45b593ba38ed786a0abdb0caa7a3d0eec005",
-  "date": "2026-10-21"
+  "hash": "1a19506a175a3b74d1feba059c6477654fdcca8a",
+  "date": "2026-11-28"
  },
  "/de/arbori-ornamentali-en-gros": {
   "hash": "8b2fc6bc24d6f5e7048aa69f2c123a8b3e166eee",
@@ -136,115 +136,115 @@
   "date": "2026-10-19"
  },
  "/de/products/albizia-julibrissin": {
-  "hash": "b295e01819761204e048cf44fdd1a32f96094eef",
+  "hash": "352def1ada879cc1e3848a80035b77a687ab9e26",
   "date": "2026-11-28"
  },
  "/de/products/albizia-julibrissin-multitulpina": {
-  "hash": "2f4540e73eb055cfd77dccc0706d09a082c48423",
+  "hash": "24bdd74669af5c33e0d703e5600fca7cc7f152ba",
   "date": "2026-11-28"
  },
  "/de/products/alun-corylus-avellana": {
-  "hash": "60d99b7b805f8c37335ab81d61a7cf98a26b4d1b",
+  "hash": "7b9716933fa917f71a8fffdd4e92534ff16880b7",
   "date": "2026-11-28"
  },
  "/de/products/alun-turcesc-corylus-colurna": {
-  "hash": "6001c826a6af229048a83731fb0b36d610b5f396",
+  "hash": "72abdd4ec667b89ff3e007172279a524f6dc1e3b",
   "date": "2026-11-28"
  },
  "/de/products/amelanchier-arbore": {
-  "hash": "55cc43417cf38d708efae8ab4af5aac8d0df9f6c",
+  "hash": "28ea4f49888e9c1ae9d1a5f8c4a1e277608b77ef",
   "date": "2026-11-28"
  },
  "/de/products/arborele-batista-davidia-involucrata": {
-  "hash": "3c4c068ea3642339352d2a058f67269ac40697a6",
-  "date": "2026-11-13"
+  "hash": "059bfe2b33a6beb42f769742b4b8b41b89d20367",
+  "date": "2026-11-28"
  },
  "/de/products/arborele-de-cafea-gymnocladus-dioica": {
-  "hash": "87bd226150d769b9f84d0fbf93af8fc8892de098",
+  "hash": "39c4afc8e68b5f975ab920a5f05b09fa37b6f170",
   "date": "2026-11-28"
  },
  "/de/products/arborele-iudei-cercis-siliquastrum": {
-  "hash": "bba10338d7d28f61b7c3038b977d832da8424f68",
+  "hash": "2be2427e725d1ce6bc652ca93e772c800249331c",
   "date": "2026-11-28"
  },
  "/de/products/arborele-lalea-liriodendron-tulipifera": {
-  "hash": "6c2772832686ada22adb1b3c2ba1ff547400b141",
+  "hash": "7b6fa958b4ffef14c04deff7a688a6143f4f9a9c",
   "date": "2026-11-28"
  },
  "/de/products/arin-alb-alnus-incana": {
-  "hash": "b74f1a1c645a7194f5a2b2275da6e879298f9b53",
+  "hash": "c10ad3309b56c9399d94323e4e7133b64239bc35",
   "date": "2026-11-28"
  },
  "/de/products/arin-alnus-spaethii": {
-  "hash": "08d602c72470ec848382d9fc28d2e11085a8d116",
+  "hash": "49ee2d659f5be3f7ada7a9b34cea9285c586369c",
   "date": "2026-11-28"
  },
  "/de/products/arin-italian-alnus-cordata": {
-  "hash": "7750dc0bb462060d825a14c4a28e417f3df32276",
+  "hash": "cc6d4a45c67a30ab8b54ae138e544dbe0b82f10a",
   "date": "2026-11-28"
  },
  "/de/products/arin-negru-alnus-glutinosa": {
-  "hash": "48bb0e779fe3c4b4b0133d04690faf349e245e78",
+  "hash": "b0d61201f9428a0685c1707619bfa82daa197c7b",
   "date": "2026-11-28"
  },
  "/de/products/artar-acer-platanoides": {
-  "hash": "5f8f99fd27f09b46a362197c4fc81f3886513407",
+  "hash": "ddad6ef8234a288ca50939e9b81596bdeec9229c",
   "date": "2026-11-28"
  },
  "/de/products/artar-acer-zoeschense-annae": {
-  "hash": "d38ec5824c17d158e9dd9503a61105f417c07dbe",
+  "hash": "9ef867f2db218e373de7ea1e5771e2f337648000",
   "date": "2026-11-28"
  },
  "/de/products/artar-argintiu-acer-saccharinum": {
-  "hash": "f9edfcef9e41420817f5feb31f012aa038666610",
+  "hash": "a426a193b14e6a49031d0d3c15d6533d013afcc4",
   "date": "2026-11-28"
  },
  "/de/products/artar-crimson-king-acer-platanoides": {
-  "hash": "183a3085509ec0f770dbf97f6395073dfab34433",
+  "hash": "734d0b05657ce3de5f368831e0300ba5f0a99ba8",
   "date": "2026-11-28"
  },
  "/de/products/artar-cu-scoarta-de-hartie-acer-griseum": {
-  "hash": "e8d6b76437649922f44d04450b2b71291613acf1",
+  "hash": "f79949542175a041ff37ffe0f1b40c28337f9502",
   "date": "2026-11-28"
  },
  "/de/products/artar-de-montpellier-acer-monspessulanum": {
-  "hash": "37b179c6dafaef8c934e6238a28177037984e0e9",
+  "hash": "5b2b4bbba22dbaacc1acc774ebadb3fd6e7fea86",
   "date": "2026-11-28"
  },
  "/de/products/artar-freeman-acer-freemanii": {
-  "hash": "f442592a4a0ca8eac9587fa53f1b5f2acad23ef8",
+  "hash": "c3a673cba2b3920fdffdaa124b102f01f11b81f6",
   "date": "2026-11-28"
  },
  "/de/products/artar-ginnala-acer-tataricum": {
-  "hash": "23e24700af6187059ab5563fe6e3b79d888b46b4",
-  "date": "2026-11-16"
+  "hash": "bf284f5b8e6a0995492cf7e514bc7a0443cdb6c5",
+  "date": "2026-11-28"
  },
  "/de/products/artar-japonez-acer-palmatum": {
-  "hash": "d33a38d76a7614395c4f0d363db4415eadedf590",
+  "hash": "c3c24e144efd6e7c7ba020313c18cef1b2601c07",
   "date": "2026-11-28"
  },
  "/de/products/artar-negundo-flamingo": {
-  "hash": "11e83c3b8c9a165840a4f8827224dc47695bb289",
+  "hash": "406a58e1987881dc51f50c0ab4fa218bad196a24",
   "date": "2026-11-28"
  },
  "/de/products/artar-pacific-sunset-norwegian-sunset": {
-  "hash": "20a737343ee4b01a43f10fa221ec2e860d111a0b",
-  "date": "2026-11-16"
+  "hash": "204be64183a244a4d2cede9b7c210c7510ce4f39",
+  "date": "2026-11-28"
  },
  "/de/products/artar-rosu-acer-rubrum": {
-  "hash": "bbf6afead65d206f3b994c799fd21f03d437c3ee",
+  "hash": "f2074fbf3615fb81e06d3424d44af4b1e656a2ed",
   "date": "2026-11-28"
  },
  "/de/products/artar-scoarta-de-sarpe-acer-grosseri": {
-  "hash": "052a44557e1b608f8fbf77bbcf9cc7d6e8c21290",
+  "hash": "243987bb03fce20d995f3fcfd9fdb0d1a815fee9",
   "date": "2026-11-28"
  },
  "/de/products/artar-trilobat-acer-buergerianum": {
-  "hash": "77f7f85d51d11ba692a06a04044febea29cab932",
-  "date": "2026-11-13"
+  "hash": "9bec0f0c859a3a4a79db2eda81a821bfe7c1bb96",
+  "date": "2026-11-28"
  },
  "/de/products/astilbe": {
-  "hash": "5817296766b207cf76798811cc52b527bdb26d2b",
+  "hash": "d213b28aa46497582e1c167a91111ac9fa04512f",
   "date": "2026-11-28"
  },
  "/de/products/bambus": {
@@ -252,7 +252,7 @@
   "date": "2026-10-19"
  },
  "/de/products/bambus-sacru-nandina-domestica": {
-  "hash": "3ed3b22f40724121e6ab6413041973322d778ad6",
+  "hash": "26f2b4a35d35d561d730e15c8cd1eeba7581e1eb",
   "date": "2026-11-28"
  },
  "/de/products/bonsai": {
@@ -260,11 +260,11 @@
   "date": "2026-10-19"
  },
  "/de/products/brad-chinezesc-cunninghamia-lanceolata": {
-  "hash": "155edb3efbe498205a269aa332601faf5b02e8ed",
+  "hash": "04e294d85533b9cf8f49f24191d87bd38e3c2cc6",
   "date": "2026-11-28"
  },
  "/de/products/brad-fraser-abies-fraseri": {
-  "hash": "8625b32c4ddf383e6cbb68679c10a7e7565252aa",
+  "hash": "ab1aecb826595c32cf143df5ac13f5469008a66b",
   "date": "2026-11-28"
  },
  "/de/products/bujor-paeonia": {
@@ -272,15 +272,15 @@
   "date": "2026-10-19"
  },
  "/de/products/calin-viburnum": {
-  "hash": "bdda7d74261c2e21bd635cda6673b14b5c56d10c",
+  "hash": "e7de4b2bcf33ff53008d893f620a3994a33b0afe",
   "date": "2026-11-28"
  },
  "/de/products/calycanthus-floridus": {
-  "hash": "d84b6e8f7959358e968c55c6de60936825e08d6c",
+  "hash": "f648132590f1e5f95fd74087f8ec983b900fe54e",
   "date": "2026-11-28"
  },
  "/de/products/camassia-leichtlinii": {
-  "hash": "c13cd0e4c2d1345971f0df952f4ea0e8a30e9143",
+  "hash": "1678d182486ecfee733f6198482d2bce32e80e5d",
   "date": "2026-11-28"
  },
  "/de/products/carex-morrowii-ice-dance": {
@@ -288,19 +288,19 @@
   "date": "2026-10-19"
  },
  "/de/products/carpen-carpinus-betulus": {
-  "hash": "42307afbcee370c1e46ac697578ded88224acd0e",
+  "hash": "caea50b6723dca60bed0c8de2fa0bc5faf5965a8",
   "date": "2026-11-28"
  },
  "/de/products/carpen-columnar-carpinus-betulus-fastigiata": {
-  "hash": "e31c3b61e663530e52c64f110c200f271bbb790e",
+  "hash": "b0582eb6c9a333c7434f7a22770f5369a5acabb6",
   "date": "2026-11-28"
  },
  "/de/products/carpen-japonez-carpinus-japonica": {
-  "hash": "339da3501e20502f009133fea17d8a8f3efe56c0",
+  "hash": "da0ce7f703f2a02c10e6973b57a2ad2f20f67b5b",
   "date": "2026-11-28"
  },
  "/de/products/carpen-negru-ostrya-carpinifolia": {
-  "hash": "74409956a0bc998b7fd832eb6221c9c6d9eefe82",
+  "hash": "2c69fc4fc42e5d0bda667f7d604576460aabe5f0",
   "date": "2026-11-28"
  },
  "/de/products/caryopteris-clandonensis": {
@@ -308,39 +308,39 @@
   "date": "2026-10-19"
  },
  "/de/products/castan-comestibil-castanea-sativa": {
-  "hash": "0a3993e570914edf2ca6f9c380fe2b9ac48e52e0",
+  "hash": "6fe6e7c25ef12d952a6ef7c008b17cb9e0570c83",
   "date": "2026-11-28"
  },
  "/de/products/castan-salbatic-aesculus-hippocastanum": {
-  "hash": "16f7855a9a1c021c0dee1916addaf282da03c7b9",
+  "hash": "9a39f53b68e328c3097cfc8821ad9e1056845b28",
   "date": "2026-11-28"
  },
  "/de/products/catalpa-bignonioides": {
-  "hash": "a4966791965f94be39d4fe56e4283f547f29a162",
+  "hash": "5e8a8d1a6f55c682a0c8cc999cf060ea1e841f3e",
   "date": "2026-11-28"
  },
  "/de/products/cedru-albastru-cedrus-atlantica-glauca": {
-  "hash": "9750c7564bc2ef2adc4a070dc80a3dc45c485bef",
+  "hash": "f411bf11826437836c9c9cfcd280cd19a81af85a",
   "date": "2026-11-28"
  },
  "/de/products/cedru-japonez-cryptomeria-japonica": {
-  "hash": "d267d869eea37b36f82ed605fee04070aa6e4c57",
+  "hash": "05c3f9d00823d57fc9a7441eb5b024c5a961f79b",
   "date": "2026-11-28"
  },
  "/de/products/cer-quercus-cerris": {
-  "hash": "941c7ccc2522fac65122b14c03d54713ffa0b885",
+  "hash": "797b905c1cc574312e10827560be785c71ed97eb",
   "date": "2026-11-28"
  },
  "/de/products/cercidiphyllum-japonicum": {
-  "hash": "4046a809b05df61410b49528db809a7c53808f9c",
+  "hash": "ac494099026699962eec8d1054bc2968ece5509a",
   "date": "2026-11-28"
  },
  "/de/products/cercis-canadensis": {
-  "hash": "1402790c094f3bf0738d3736abc34232e8c0284e",
+  "hash": "7365868a6f393b3d2cbc9cdce5503e8163982b68",
   "date": "2026-11-28"
  },
  "/de/products/chimonanthus-praecox": {
-  "hash": "53d614884c3328afc3af7ed9383c10045f0d964a",
+  "hash": "2fcce4929a0e5b6b87b2e74a9828dc8a9a7eff8c",
   "date": "2026-11-28"
  },
  "/de/products/chiparos-italian-cupressus-sempervirens": {
@@ -348,11 +348,11 @@
   "date": "2026-10-19"
  },
  "/de/products/chiparos-lawson-chamaecyparis-lawsoniana": {
-  "hash": "1135d12073aa455c48f6d9bcf7906436a71868e8",
+  "hash": "57fdf574fb03ba0a22939961556ccb1a050cf1dc",
   "date": "2026-11-28"
  },
  "/de/products/chiparos-leyland": {
-  "hash": "3ace908d4c5c96bf88c9f45131cf13bc0fa2c4e2",
+  "hash": "b2d421eab09a781bcd840e9cfefafffb8ca357fb",
   "date": "2026-11-28"
  },
  "/de/products/cimisir-buxus-sempervirens": {
@@ -360,39 +360,39 @@
   "date": "2026-10-19"
  },
  "/de/products/cires-japonez-prunus-serrulata": {
-  "hash": "72d28cc14c3746d374e9536bed0a0a418ef0a446",
+  "hash": "10b4edd9dcd7283cf011f52cdf8b21aa100a6f34",
   "date": "2026-11-28"
  },
  "/de/products/cires-japonez-royal-burgundy-prunus-serrulata": {
-  "hash": "6f03c754c3a47a316137d82077172347bcdf7d38",
+  "hash": "ed17a4c0f86ba331e935f0949e81c721b41ae977",
   "date": "2026-11-28"
  },
  "/de/products/cires-prunus-avium": {
-  "hash": "13b32c1cc4ed16e3c148e575d43922cbd5d5668b",
+  "hash": "ed0b94b4f15dba26ccd8fd036eb58d72965169df",
   "date": "2026-11-28"
  },
  "/de/products/cladrastis-kentukea": {
-  "hash": "b2445e9eca7ceffcac7283509a0c7ea790476ca8",
+  "hash": "52b7b3cf85959c66d5c0e56da7183d170be1273b",
   "date": "2026-11-28"
  },
  "/de/products/clerodendrum-trichotomum": {
-  "hash": "93118ed9bec90e18e2c94a753703ccca907662c3",
+  "hash": "fbd1643fcec3c4c00081e04f47d9145a46cb4dc6",
   "date": "2026-11-28"
  },
  "/de/products/clocotis-staphylea-pinnata": {
-  "hash": "3829923c2e23a13c78f1642c85d9c73cb6636eb1",
+  "hash": "134a3f981d1ce7a0955d1a6b24f222e812aab42c",
   "date": "2026-11-28"
  },
  "/de/products/corn-american-cornus-florida": {
-  "hash": "3fa6c9d7206b81f7f6f18092525ce2e6f5693131",
+  "hash": "dbb793dafe5137789d6cdd37e7f516b6cdf637a3",
   "date": "2026-11-28"
  },
  "/de/products/corn-cornus-mas": {
-  "hash": "ad212db3d95ec7bc979cfa8224b59f8ae2103326",
+  "hash": "c5786f7c1ae5606a4dda7d4c2aebeafccf8a9477",
   "date": "2026-11-28"
  },
  "/de/products/corn-japonez-cornus-kousa": {
-  "hash": "6192a9b7c1dc25679cf0776215f2f1b5ca9830e7",
+  "hash": "376459aeb3d830d808a02cb0fa519c72ba5d8b39",
   "date": "2026-11-28"
  },
  "/de/products/crin-de-zi-hemerocallis": {
@@ -404,27 +404,27 @@
   "date": "2026-10-19"
  },
  "/de/products/dafin-laurus-nobilis": {
-  "hash": "717c689cb2efd1c876cc6058003ddcdbb31135ae",
+  "hash": "9d659cb73628b6383197c32539629308c92bb7fd",
   "date": "2026-11-28"
  },
  "/de/products/dud-alb-morus-alba": {
-  "hash": "42fabd005b7d11290a5130296ec4dd5bc348747b",
+  "hash": "7e5c719d18add6592abcff944e8261e8515fb933",
   "date": "2026-11-28"
  },
  "/de/products/eucalipt-eucalyptus-gunnii": {
-  "hash": "d0dd77cb23c19319f80b803bf6c68728349ed7f5",
+  "hash": "49f4e340d1a711acc67625fcfe8a9e6dbd583247",
   "date": "2026-11-28"
  },
  "/de/products/eucommia-ulmoides": {
-  "hash": "15107d56167fdb383ea43fb130ed1ef616764bba",
+  "hash": "fde003567f7a81982485a534d632ead65f67a823",
   "date": "2026-11-28"
  },
  "/de/products/euptelea-pleiosperma": {
-  "hash": "17beff36e65c09ae463e63bd53d6608181d8ad16",
+  "hash": "ec65ab56022b705b91e05bd2e870c2b0cb027948",
   "date": "2026-11-28"
  },
  "/de/products/fag-fagus-sylvatica": {
-  "hash": "39b84b3639dc2b5c5c266a553f2cdc7f6e50dad7",
+  "hash": "da5177977440fd0a447ac410fa2307eab19338c7",
   "date": "2026-11-28"
  },
  "/de/products/festuca-glauca": {
@@ -432,7 +432,7 @@
   "date": "2026-10-19"
  },
  "/de/products/fistic-chinezesc-pistacia-chinensis": {
-  "hash": "3bc544985f2c2ae19efbf72118e4f55cc8e18a1a",
+  "hash": "1c8e7a65cf36d42c7cea07800bef8949d31975f2",
   "date": "2026-11-28"
  },
  "/de/products/forsythia-intermedia": {
@@ -440,23 +440,23 @@
   "date": "2026-10-19"
  },
  "/de/products/frasin-american-fraxinus-americana": {
-  "hash": "682a0c712fcfe611e597034bfb67e511a85c1186",
+  "hash": "98c1083e6940ae36763f07a19d0e755caab12068",
   "date": "2026-11-28"
  },
  "/de/products/frasin-comun-fraxinus-excelsior": {
-  "hash": "807193c1104603d128e7a5fa8638ffebd114fff1",
+  "hash": "dc511d0b63e9cbd20689a0163efc4a348a01b588",
   "date": "2026-11-28"
  },
  "/de/products/frasin-cu-flori-fraxinus-ornus": {
-  "hash": "f802e70785ed961ed7c87bb6ceee06ef523cd875",
+  "hash": "0554e7db4a49acfd05977b8266e06e8fba5d3bd3",
   "date": "2026-11-28"
  },
  "/de/products/frasin-pennsylvanica-summit": {
-  "hash": "184257abca31a4bf293efd915a4de5f975b4e5b9",
+  "hash": "f3ec0d60dc92b490582bc4152ae2509a64a8d3bb",
   "date": "2026-11-28"
  },
  "/de/products/frasin-raywood-fraxinus-angustifolia": {
-  "hash": "19ac87d8f91a3e305321b519dc66e4525b5e3b40",
+  "hash": "80ce337ddf5ec6966c3473ed22ab07ce4dd0d3ea",
   "date": "2026-11-28"
  },
  "/de/products/gaura-lindheimeri": {
@@ -468,23 +468,23 @@
   "date": "2026-10-19"
  },
  "/de/products/ginkgo-biloba": {
-  "hash": "49093fe2744c32774d397f33324208d28f2ee4b9",
+  "hash": "70d47440b1ae79e1b1ac3282e29c25f6b946e3f1",
   "date": "2026-11-28"
  },
  "/de/products/gladita-gleditsia-triacanthos": {
-  "hash": "04cc75630aa138649f4ace2ac9dbe70c966a1eb9",
+  "hash": "03250614d5ee1aeeeaa37119fbd2cf08933d3e1e",
   "date": "2026-11-28"
  },
  "/de/products/gorun-quercus-petraea": {
-  "hash": "95fc5d56fbbff1e56432fbd3683f7bd380022e23",
+  "hash": "e1cf6dbee4e6e21e0ac50f4a75155a2cff95aa87",
   "date": "2026-11-28"
  },
  "/de/products/halesia-carolina": {
-  "hash": "f3d99a33946bf9e62f653ce5752601d4bbf093ae",
+  "hash": "b80c3dda88c891ea35c9a8081732b80200aa09f8",
   "date": "2026-11-28"
  },
  "/de/products/heptacodium-miconioides": {
-  "hash": "562a50f76136166ccbd39ef00a8b9f1ece2ecbed",
+  "hash": "ef8737efbc63aeea213b0162cd30278975c0e237",
   "date": "2026-11-28"
  },
  "/de/products/heuchera": {
@@ -492,11 +492,11 @@
   "date": "2026-10-19"
  },
  "/de/products/hibiscus-syriacus": {
-  "hash": "bd874efdd48b2694fa6f16a47b0a32669f4bec88",
+  "hash": "6668062c8c56f52c49843a5dd4d3e9fe7b57fa6f",
   "date": "2026-11-28"
  },
  "/de/products/hickory-carya-ovata": {
-  "hash": "b80b41681650741b6f7d45de22d2d10da2c0894a",
+  "hash": "1c26f5b86ade1a7fa39ba4579efae6a78339d680",
   "date": "2026-11-28"
  },
  "/de/products/hortensie-hydrangea": {
@@ -512,7 +512,7 @@
   "date": "2026-10-19"
  },
  "/de/products/idesia-polycarpa": {
-  "hash": "76f7c280332039632a7a5bbe455cd28b8ba75838",
+  "hash": "1782f799c12b087a925ff005eabf4ce18a7513a1",
   "date": "2026-11-28"
  },
  "/de/products/iedera-hedera-helix": {
@@ -524,7 +524,7 @@
   "date": "2026-10-19"
  },
  "/de/products/ilex-aquifolium": {
-  "hash": "140c8f4119c4d325883c37d204a9d9230ba1f8a5",
+  "hash": "f1b5f899ed79b5a88a363c516b8363bc2db27981",
   "date": "2026-11-28"
  },
  "/de/products/imperata-cylindrica-red-baron": {
@@ -532,7 +532,7 @@
   "date": "2026-10-19"
  },
  "/de/products/jugastru-acer-campestre": {
-  "hash": "6fe48e3176ec70eab412935722938b04a187cddb",
+  "hash": "b8623a3adbe7fc5fd458ad6cb11163ba9fb804e7",
   "date": "2026-11-28"
  },
  "/de/products/kerria-japonica": {
@@ -544,23 +544,23 @@
   "date": "2026-10-19"
  },
  "/de/products/koelreuteria-paniculata": {
-  "hash": "28e926836e7583107ab41e3322c8fc9d706e373d",
+  "hash": "e509d5cb5928344df18a7fd17c7c05f6089ca70c",
   "date": "2026-11-28"
  },
  "/de/products/lagerstroemia-indica": {
-  "hash": "7056466e4ba1a64c1dcb388f082f3557d5fea6d0",
+  "hash": "579b5daa8145c38625511d724afa7c50e666688c",
   "date": "2026-11-28"
  },
  "/de/products/larice-japonez-larix-kaempferi": {
-  "hash": "0a04055f51fc51cd1f4def75c2e48e109c4c1114",
-  "date": "2026-11-13"
+  "hash": "2096b8e7453e76a5a8e27dd708a26c2eaed40db2",
+  "date": "2026-11-28"
  },
  "/de/products/larice-larix-decidua": {
   "hash": "efadd4e5f77fccb98c7d8e1b6f12813edfc1ac74",
   "date": "2026-10-19"
  },
  "/de/products/laurocerasus-prunus-laurocerasus": {
-  "hash": "c4f4ff2e5bd9b5221e3f9a74d7be7fb211123971",
+  "hash": "c48fd7aaabfd778c81859abda90ff3c29da94e95",
   "date": "2026-11-28"
  },
  "/de/products/lavanda-lavandula-angustifolia": {
@@ -568,7 +568,7 @@
   "date": "2026-10-19"
  },
  "/de/products/lemn-cainesc-ligustrum": {
-  "hash": "4b976e5f258efbb1af47c90602b9acad2ca8d409",
+  "hash": "b86a728df1b58a91cc3089f31b117832ae9a6f32",
   "date": "2026-11-28"
  },
  "/de/products/liliac-syringa-vulgaris": {
@@ -576,11 +576,11 @@
   "date": "2026-10-19"
  },
  "/de/products/lindera-benzoin": {
-  "hash": "4d34f0debd868fc325aad33c775bd4bf903e239f",
+  "hash": "0afc4a15943f33c25d72afa8445c58f1dbf6b25b",
   "date": "2026-11-28"
  },
  "/de/products/liquidambar-styraciflua": {
-  "hash": "cd9996b1628e1c700594a5cf719256c664173865",
+  "hash": "25aa36be52b319bfb80a5ad7293df2c6a2915519",
   "date": "2026-11-28"
  },
  "/de/products/lonicera-nitida": {
@@ -588,91 +588,91 @@
   "date": "2026-10-19"
  },
  "/de/products/maclura-pomifera": {
-  "hash": "75836f40bae3343d30b109059532127c4b476163",
+  "hash": "ad6fd42f9708545eedf01f027e863730715c5f35",
   "date": "2026-11-28"
  },
  "/de/products/magnolia-grandiflora": {
-  "hash": "b84c593fd6b6f197184ca404f111c6485efcdbcd",
+  "hash": "9e9f97893dea34b153b88e50e3194eca42a4fbe5",
   "date": "2026-11-28"
  },
  "/de/products/magnolia-kobus": {
-  "hash": "67cd56be4cb029492abebebd9beec31732937cc7",
+  "hash": "c84ee7e4f449b8d71dd3f15b7c359c3b7c6b0b79",
   "date": "2026-11-28"
  },
  "/de/products/magnolia-soulangeana": {
-  "hash": "59b4bd4dc495b983d77ffd59d3803617a6b6158c",
+  "hash": "912ab6ed08bbe3d7f44c5f7dc40a9b29fdcfe209",
   "date": "2026-11-28"
  },
  "/de/products/magnolia-susan": {
-  "hash": "446f922c800e22f4789e1da95c09ddf4e1003ee1",
+  "hash": "a6dee926351990fd88dd1d396f5c630b0eca4500",
   "date": "2026-11-28"
  },
  "/de/products/magnolie-stelata-magnolia-stellata": {
-  "hash": "136f8325d0fb26dea8fd586a4b2d233fe3503804",
+  "hash": "e2f43c72215a0c84a1798eda15c653fae8a56361",
   "date": "2026-11-28"
  },
  "/de/products/magnolii-americane-magnolia-acuminata": {
-  "hash": "0f36b79b337a7dd779099280676e631e5b161da6",
+  "hash": "c58125f129435dfd48a5c7e2f0e8315e289bfb0f",
   "date": "2026-11-28"
  },
  "/de/products/mahonia-media-charity": {
-  "hash": "a3f535ee817589f58255a9e988045ac35f839440",
+  "hash": "5db3e965e9eb6d029933b45234bad9d6e5eaf28d",
   "date": "2026-11-28"
  },
  "/de/products/malin-prunus-padus": {
-  "hash": "6e8188e32a1f97b72b6cd3c8d727b827939822e8",
+  "hash": "e6ff0bd6556d575fa8d38c2400f6c856a87ff6d8",
   "date": "2026-11-28"
  },
  "/de/products/mar-decorativ-malus-floribunda": {
-  "hash": "6673e21ff3a7175c401cfb5911c6493391c2f8be",
+  "hash": "fb0df0a3d188347ca29ce7bdda0dbde5d23de237",
   "date": "2026-11-28"
  },
  "/de/products/mar-pom-fructifer-malus-domestica": {
-  "hash": "f180856749e6ca50024cf8740915fc225e15eede",
+  "hash": "f8b634b201f57a20935fb05689e7d8171d61b87b",
   "date": "2026-11-28"
  },
  "/de/products/maslin-olea-europaea": {
-  "hash": "81b799f00ed056c32d30a0e5d8d6bf3ce230a246",
+  "hash": "b322bd634dc9e04bc1c594fb602778943ba431fc",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-betula-pendula": {
-  "hash": "86b3849b5cccd0b982170d846f6a04f6ab7912a9",
+  "hash": "24b15076d70dbdddf3f52e0f7a8028bbceb07e46",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-chinezesc-betula-albosinensis-fascination": {
-  "hash": "89bf0b3d0a3a825efa820b5ead95b4b3d8eeedaf",
+  "hash": "af6eda8f13b5a36a91442b8573356f7559915c89",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-de-hartie-betula-papyrifera": {
-  "hash": "4b007b6b17b2bc62a88670ff1c05c5ba8887e8cc",
+  "hash": "643f458362e09795a4d8303ddf992a5c6c513b8d",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-de-rau-betula-nigra": {
-  "hash": "a1039fa4eb2f492d5a1790e82746fa4f0b239642",
+  "hash": "7784cde49b8874bfdaa30f372ce752227b20f47a",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-erman-betula-ermanii": {
-  "hash": "1391c856ed4da232deb76b7ab4c8037ba67b0213",
+  "hash": "17c4106716375c21c8b186a251126ecbc289257a",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-himalaya-betula-utilis-doorenbos": {
-  "hash": "73445d55ffde32c266571d029f3823b339ef4f1c",
+  "hash": "928d00b334efc3114a5ce6a9b6af5776268ee796",
   "date": "2026-11-28"
  },
  "/de/products/mesteacan-pufos-betula-pubescens": {
-  "hash": "c4adedafaa0a11cea5937ed4f89e8dc2ba0511f3",
+  "hash": "706342e5470ec415716f3ed844e03625886bc5b1",
   "date": "2026-11-28"
  },
  "/de/products/metasequoia-glyptostroboides": {
-  "hash": "fb7e037c818619c4211e16a4d2a06681379b6933",
+  "hash": "9f8338c623c73bb1184fa30fd372dcf2164f9ea7",
   "date": "2026-11-28"
  },
  "/de/products/migdal-prunus-dulcis": {
-  "hash": "820d0ffefe02279b200582d9926827a7c7c95718",
+  "hash": "07eb0647a8b6f081170ce788ff30ac360c0aa4e1",
   "date": "2026-11-28"
  },
  "/de/products/mimoza-acacia-dealbata": {
-  "hash": "6191e8255a3d2ab7b43b4335e95afd443d8804ea",
+  "hash": "4b0129734de4d3de0a854303f2716531e3d2b86b",
   "date": "2026-11-28"
  },
  "/de/products/molid-albastru-picea-pungens-glauca": {
@@ -688,11 +688,11 @@
   "date": "2026-10-19"
  },
  "/de/products/nuc-juglans-regia": {
-  "hash": "afb205ea910a61ca514ed64a58c6fc34429576bb",
+  "hash": "3e3e19681b49f2be86e602026f19c8f37c67495c",
   "date": "2026-11-28"
  },
  "/de/products/nuc-negru-juglans-nigra": {
-  "hash": "e909e4786bbd43d9500ee484a2a8a0a189b5f390",
+  "hash": "a131cb3e95f10d770196e7620006dd2f9d25182b",
   "date": "2026-11-28"
  },
  "/de/products/ophiopogon-japonicus": {
@@ -704,7 +704,7 @@
   "date": "2026-10-19"
  },
  "/de/products/paducel-decorativ-crataegus": {
-  "hash": "cb0281a44ce19434950cc07112068dee537b5b5a",
+  "hash": "684fade41ceab1e7208eab7564af7a2b008c62e5",
   "date": "2026-11-28"
  },
  "/de/products/palmier-trachycarpus-fortunei": {
@@ -712,23 +712,23 @@
   "date": "2026-10-19"
  },
  "/de/products/paltin-de-munte-acer-pseudoplatanus": {
-  "hash": "4237ed5152da58ed15a0bf42448c5149dad92bb0",
+  "hash": "6b039336e09927f9f73f4086e901eba5a6dbc71d",
   "date": "2026-11-28"
  },
  "/de/products/par-decorativ-pyrus-calleryana-chanticleer": {
-  "hash": "35cc29feb21217851dfb0072fc567b289690ac4a",
+  "hash": "ff97c20139d8531ddc69b915277a7d5c35bc1e07",
   "date": "2026-11-28"
  },
  "/de/products/par-pyrus-communis": {
-  "hash": "e512e0014415d79f82a8094ab6c5c6805034c4a9",
+  "hash": "517b3aea2edc9ee9e52b5fde8d1c29afbff0f0d8",
   "date": "2026-11-28"
  },
  "/de/products/par-pyrus-salicifolia-pendula": {
-  "hash": "80478215884db82c3dc410a11841fc7909eb8534",
+  "hash": "d75eb8be4b116c6a0a6f395ddc3ee55d3be377d4",
   "date": "2026-11-28"
  },
  "/de/products/parrotia-persica": {
-  "hash": "9ee96ebe4ad0c76140d500818fc3513670ac6370",
+  "hash": "352aa701fcd87ef3dd78eb63789457b3d0e51600",
   "date": "2026-11-28"
  },
  "/de/products/pennisetum-alopecuroides": {
@@ -736,15 +736,15 @@
   "date": "2026-10-19"
  },
  "/de/products/phellodendron-amurense": {
-  "hash": "01e96ccca01944b77469d435b8d0f7609d37f5ee",
+  "hash": "56d12033ee7c2d5890508e6d622fa6d48bacc2ab",
   "date": "2026-11-28"
  },
  "/de/products/photinia-red-robin": {
-  "hash": "ef44fa9ef6285fc1f7aeb88e81572d6a568fa603",
+  "hash": "e8ad2815432fe76c7700862b3fd456cd20e4d429",
   "date": "2026-11-28"
  },
  "/de/products/physocarpus-opulifolius-diabolo": {
-  "hash": "d2ad5e88ddb023b67cfeb324eef09db7595a0bb9",
+  "hash": "c827ca915ffd524dd33e041317fdd2dcd5c5fef7",
   "date": "2026-11-28"
  },
  "/de/products/physostegia-virginiana-alba": {
@@ -752,11 +752,11 @@
   "date": "2026-10-19"
  },
  "/de/products/pin-de-himalaya-pinus-wallichiana": {
-  "hash": "544dae52ae774a680d0015c4687f5654996b3e63",
+  "hash": "f97aafaad143751734ae358bf5ea1a011b61552a",
   "date": "2026-11-28"
  },
  "/de/products/pin-de-italia-pinus-pinea": {
-  "hash": "4f5981288a620d0e9e3be63d0aa05d44435f6fa8",
+  "hash": "3cf0ed33d4437ff199cb5dbbb2d021815abcec8b",
   "date": "2026-11-28"
  },
  "/de/products/pin-mugo-pe-tulpina": {
@@ -772,43 +772,43 @@
   "date": "2026-10-19"
  },
  "/de/products/pin-negru-pinus-nigra": {
-  "hash": "1f685e95e777de1b07f3a8fb734a569e8d2c4d57",
+  "hash": "602140c15dd46feeacbaf5031d2fbf6bae86ef6d",
   "date": "2026-11-28"
  },
  "/de/products/pin-silvestru-pinus-sylvestris": {
-  "hash": "1307379c8d2c85afa9b09f3e488c3b32a46e0d10",
+  "hash": "21bce79bde4148064151221e5771b92ac4636c93",
   "date": "2026-11-28"
  },
  "/de/products/pin-strob-columnar-pinus-strobus-fastigiata": {
-  "hash": "9928464f2a25dcccec8b3aa292397b3b454c7ebf",
+  "hash": "6bd9e6af5285d129b73968c57b0f533c3c7a5c1d",
   "date": "2026-11-28"
  },
  "/de/products/pin-umbrela-japonez-sciadopitys-verticillata": {
-  "hash": "6762ebcae9a2b888288754831efc73fc4645d342",
+  "hash": "3cd624f0c436380c10e4d8c2731e1cc7e0c2f154",
   "date": "2026-11-28"
  },
  "/de/products/piper-de-sichuan-zanthoxylum-simulans": {
-  "hash": "bdfc3226059a46dcc74a5c8eb11129bd01c3702a",
+  "hash": "cb91987dd522abc00003e469e805a8d475046ca9",
   "date": "2026-11-28"
  },
  "/de/products/platan-platanus-acerifolia": {
-  "hash": "a15f08800c4217f9eca8809a545f06fb6302ed4a",
+  "hash": "3701ae4a54d6d3dac4142d6dd994805d14cacbf7",
   "date": "2026-11-28"
  },
  "/de/products/plop-alb-populus-alba": {
-  "hash": "a7cfbbc4b707eabdae419157e918b85686ff01d2",
+  "hash": "7ffab648d0ff4aa22eec23c863d8e5f20fa38087",
   "date": "2026-11-28"
  },
  "/de/products/plop-canadian-robusta": {
-  "hash": "60275c5c554713dcc389001e49faf97afb587edb",
+  "hash": "d522c0986baa8df442813e3adec984885d1bb283",
   "date": "2026-11-28"
  },
  "/de/products/plop-piramidal-populus-nigra-italica": {
-  "hash": "f9ae4b09c5f9b97fd8df931166ee7c23dadfa559",
+  "hash": "1d91255603f59fdba90dec3e61166d65f9b7dfc1",
   "date": "2026-11-28"
  },
  "/de/products/plop-tremurator-populus-tremula": {
-  "hash": "f387b9fc4ad64d00275971ea94232ecd2964e647",
+  "hash": "fd78852484139e3095eb38578658fae1fec08f83",
   "date": "2026-11-28"
  },
  "/de/products/potentilla-fruticosa": {
@@ -816,67 +816,67 @@
   "date": "2026-10-19"
  },
  "/de/products/prun-prunus-domestica": {
-  "hash": "468b1726882e497bf9f0474ab3a86ae38098c8fd",
+  "hash": "04bdba43caa59aa029cf8bbf49dd5630100f64ef",
   "date": "2026-11-28"
  },
  "/de/products/prun-rosu-prunus-cerasifera-pissardii": {
-  "hash": "a5a880e25d3e4f970776a4cb9d1a48137ed701f2",
+  "hash": "f808b70c73768929336f192d66c432440fbef52e",
   "date": "2026-11-28"
  },
  "/de/products/prunus-virginiana-canada-red": {
-  "hash": "aa3194f91df4d3f7f05e4c46b311d4abd8276208",
-  "date": "2026-11-13"
+  "hash": "657b53c111412c8ca1a28982132d83da46297f1d",
+  "date": "2026-11-28"
  },
  "/de/products/pterocarya-fraxinifolia": {
-  "hash": "96e0b7b4a2f8454236f4fccb80eff0d6a921c397",
-  "date": "2026-11-13"
+  "hash": "d86d79f642d9feb6f0588efc53284cf43b9f5734",
+  "date": "2026-11-28"
  },
  "/de/products/pyracantha-red-column": {
   "hash": "0b67480a6d3728bd3676cd0a55ebc4938442f527",
   "date": "2026-10-19"
  },
  "/de/products/salba-moale-euonymus-europaeus": {
-  "hash": "c22cef2e69169c494b0c5d2a48b40eab8e50bb00",
+  "hash": "40d9b58d27d8d3a1e64b469a1cc70890a83577de",
   "date": "2026-11-28"
  },
  "/de/products/salcam-globular-robinia-umbraculifera": {
-  "hash": "b8d8301492f3e710a34a2dd8512329404b8c77b7",
+  "hash": "e6875ebc300963c20016a88a1de333e97f53ec62",
   "date": "2026-11-28"
  },
  "/de/products/salcam-japonez-styphnolobium-japonicum": {
-  "hash": "9f39041af1deb7dfd6e992c7f6b03a4b3986607c",
+  "hash": "96e8f340de1958b996f447c6b78b34f212c85a09",
   "date": "2026-11-28"
  },
  "/de/products/salcam-robinia-pseudoacacia": {
-  "hash": "ec730a4af1afb505b9e4e4a7e1533a03015d0147",
+  "hash": "90d85f7ad445d4931cc94402c8b1c4242d8762bb",
   "date": "2026-11-28"
  },
  "/de/products/salcie-alba-salix-alba": {
-  "hash": "4aecd421d89b71b5ee5e56db62fe35d181d256d9",
+  "hash": "284317bd673beb032188157c5606a1922391a183",
   "date": "2026-11-28"
  },
  "/de/products/salcie-capreasca-salix-caprea": {
-  "hash": "d9d63282189fdff2eaef12492fcbd305c9fd6e80",
+  "hash": "58396019ec6181b81fa855fabe944caba4957dbf",
   "date": "2026-11-28"
  },
  "/de/products/salcie-pletoasa-salix-chrysocoma": {
-  "hash": "4004a217b65d9e3f7983ef43b6c533d1e27eac33",
+  "hash": "88b1e55d9aff6e249c6a818883ffa83177979c58",
   "date": "2026-11-28"
  },
  "/de/products/salcie-salix-pentandra": {
-  "hash": "4351a603912d0df3a1ce167eba1e886eb98c3a92",
-  "date": "2026-11-13"
+  "hash": "5d1047784a823b615e63e2c1c1ada68c4d20652c",
+  "date": "2026-11-28"
  },
  "/de/products/salcioara-sempervirescenta-elaeagnus-ebbingei": {
-  "hash": "ae2c21dfc2ed90865ded45c2cd083478f08726da",
+  "hash": "c445d9e75ca3c97cf09b34bff3641e72bb67ba8e",
   "date": "2026-11-28"
  },
  "/de/products/sambovina-celtis": {
-  "hash": "bf28211878c3b897b181b4862dfcda0b983e7b70",
+  "hash": "bbb44ae0a5c332e20bdf532fc2395834dd53ff4e",
   "date": "2026-11-28"
  },
  "/de/products/sanger-decorativ-cornus-alba-sanguinea": {
-  "hash": "4d780c98461d1c03f2ea40ec3533852d4d7b923c",
+  "hash": "b382df23c144b1e9afd1e17517e0a83b2f18d133",
   "date": "2026-11-28"
  },
  "/de/products/santolina-chamaecyparissus": {
@@ -884,7 +884,7 @@
   "date": "2026-10-19"
  },
  "/de/products/scorus-sorbus": {
-  "hash": "6d79a2869a9afc77e063b1188c467f3892bde1b2",
+  "hash": "8c368c9e00900b0f0051147c0ea7945d2e1d53b2",
   "date": "2026-11-28"
  },
  "/de/products/sedum-angelina": {
@@ -920,43 +920,43 @@
   "date": "2026-10-19"
  },
  "/de/products/stejar-de-mlastina-quercus-palustris": {
-  "hash": "c9265671b2010509cc7e3e30f87c73e2e1e79581",
+  "hash": "e6b109828f873dfef9916b323468193c4618fbc9",
   "date": "2026-11-28"
  },
  "/de/products/stejar-de-pluta-quercus-suber": {
-  "hash": "63ce891933aa6c8b0647fbc79964af02412d44fa",
+  "hash": "9c862538ca9fa9779000dd67b9c6554405c673c9",
   "date": "2026-11-28"
  },
  "/de/products/stejar-pufos-quercus-pubescens": {
-  "hash": "5b63304c014ff484bb801c0872e90a5f041158fd",
+  "hash": "263dfb091f5575877611b6b13a915f3a7eefe5df",
   "date": "2026-11-28"
  },
  "/de/products/stejar-quercus-macrocarpa": {
-  "hash": "5535512884199143301cbaeeb89f0e46324388f5",
+  "hash": "98a8a429e343cfb8f7956469f0a72ea58ea3084d",
   "date": "2026-11-28"
  },
  "/de/products/stejar-quercus-robur": {
-  "hash": "e8b9b66e8216d69584db0e2a26695d72b5af99b3",
+  "hash": "988e0e321c486f4599c4af4e7a9854affe47791e",
   "date": "2026-11-28"
  },
  "/de/products/stejar-rosu-quercus-rubra": {
-  "hash": "fca6d71820a22812910983ec328e5dc1eea10e0e",
+  "hash": "0e8c822c4e896d6017a6495ec9b4e6ac7b2419a4",
   "date": "2026-11-28"
  },
  "/de/products/stejar-stacojiu-quercus-coccinea": {
-  "hash": "f8d5da11a2b128983be630eaf1fa55c2d91d2d05",
+  "hash": "6f5fd6239ad0e664bb31a0a2aeec8c6ffb26752b",
   "date": "2026-11-28"
  },
  "/de/products/stejar-verde-quercus-ilex": {
-  "hash": "295a71658d886fa65c132c79c4eefaf0371894ad",
+  "hash": "2d485fef808bed390cd397564bf62e9648109ab7",
   "date": "2026-11-28"
  },
  "/de/products/stejari-asiatici-quercus-acutissima": {
-  "hash": "e5634abd2b058ce404f77d2a9f9885063f57686e",
+  "hash": "f3e90870a9b55c979d85eccfb8c9257f8f1c4d65",
   "date": "2026-11-28"
  },
  "/de/products/styrax-japonicus": {
-  "hash": "ec87961f2589cf7054acbe89b650ec2741a38dac",
+  "hash": "c4d92f2bd36a4d14b52d3e962c511bf1f19e29c4",
   "date": "2026-11-28"
  },
  "/de/products/symphoricarpos-albus": {
@@ -964,35 +964,35 @@
   "date": "2026-10-19"
  },
  "/de/products/tamarix-gallica": {
-  "hash": "7064135bf91a2d8312d61e3a9db891cef01b9ea7",
+  "hash": "bfeab223f0309e70b9c3f49a7b98e939ddaca599",
   "date": "2026-11-28"
  },
  "/de/products/tei-argintiu-tilia-tomentosa": {
-  "hash": "9f072450c4ce5e4b49413e0b1c0b88d10bd7a862",
+  "hash": "7a5f85591d9b5a6df7e14ad56f235f9a4e141292",
   "date": "2026-11-28"
  },
  "/de/products/tei-cu-frunza-mare-tilia-platyphyllos": {
-  "hash": "7de9a262d05fb35eddb0826d987040926515e244",
+  "hash": "e8688e9c3ec3db071e8ade8973db6ff0dc0955cd",
   "date": "2026-11-28"
  },
  "/de/products/tei-mongol-tilia-mongolica": {
-  "hash": "f759e39b9846cd1baa4b798b6207139d160e637d",
+  "hash": "3b7360ce89289ec3d399580ded67e26388ba2d9f",
   "date": "2026-11-28"
  },
  "/de/products/tei-olandez-tilia-europaea": {
-  "hash": "0e60eea9f0dab17ba7635d73b433e947af154595",
+  "hash": "ab82b58944a08aa4424c88f282d49a7b8b22779b",
   "date": "2026-11-28"
  },
  "/de/products/tei-pucios-tilia-cordata": {
-  "hash": "dc8ca59692a890174830a9682a1b14d341e2fa3e",
+  "hash": "d101ffe4af5e8741e58e52513571267f5a75b5c2",
   "date": "2026-11-28"
  },
  "/de/products/tetradium-daniellii": {
-  "hash": "e2fd917078f2b281976ab9336bc150e2c9f12932",
+  "hash": "1f48cc6a4d7a0d1dc327524280fb193eb9667b0b",
   "date": "2026-11-28"
  },
  "/de/products/tisa-taxus-baccata": {
-  "hash": "2788ed431cb7856d049c97382406f0e745ddb26a",
+  "hash": "8108f0d44aafc4101569e27ddb32144eee36901a",
   "date": "2026-11-28"
  },
  "/de/products/trandafir-pe-tulpina-rosa": {
@@ -1004,11 +1004,11 @@
   "date": "2026-10-19"
  },
  "/de/products/tuia-brabant-thuja-occidentalis-brabant": {
-  "hash": "61f47133f72b642da1de063f993d8f16b10b53d9",
+  "hash": "2ffd9447271b9b13a8e576e3893993cdbe3d6582",
   "date": "2026-11-28"
  },
  "/de/products/tuia-gigantica-thuja-plicata": {
-  "hash": "c5771b6337021be41047a918713b328c628483f8",
+  "hash": "464a9d8e4ae2b9860faf13a5e3a986f4e009b366",
   "date": "2026-11-28"
  },
  "/de/products/tuia-orientala-platycladus-orientalis": {
@@ -1016,15 +1016,15 @@
   "date": "2026-10-19"
  },
  "/de/products/tuia-smaragd": {
-  "hash": "5e28c1146c4510d6f402bbb6dd88219bf9639d83",
+  "hash": "352d172769d68544256e824a600a5c46aeefbd85",
   "date": "2026-11-28"
  },
  "/de/products/tupelo-nyssa-sylvatica": {
-  "hash": "932d68e2fbf3c795dc1f8740ae547e17232d8db9",
+  "hash": "eef2b2609ab6e19837b452215c7ef9cc875ad036",
   "date": "2026-11-28"
  },
  "/de/products/ulm-ulmus": {
-  "hash": "527b1decd9e4e60d6959d2ecd993c82f0511f1d2",
+  "hash": "7ddad35f56146dddb3811cf6d8495e1a878114b1",
   "date": "2026-11-28"
  },
  "/de/products/viola-panseluta": {
@@ -1032,11 +1032,11 @@
   "date": "2026-10-19"
  },
  "/de/products/visin-globular-prunus-eminens-umbraculifera": {
-  "hash": "af75a8db546ad3ce69dc826a466ba1c342e1c76f",
+  "hash": "ce5b70328b079a0a0d746b81625660e5a6778502",
   "date": "2026-11-28"
  },
  "/de/products/zelkova-serrata": {
-  "hash": "b068314fd24c8ac55586b46202e5e2c84773bd94",
+  "hash": "9af2a96618026db4754e8721ccd63583750a0517",
   "date": "2026-11-28"
  },
  "/en": {
@@ -1044,8 +1044,8 @@
   "date": "2026-10-21"
  },
  "/en/about": {
-  "hash": "4e447f3592195d5e562427b16a6887b627ec8664",
-  "date": "2026-10-21"
+  "hash": "0f5e5740e477810bcfa7e45d2ae3f6275c5578f9",
+  "date": "2026-11-28"
  },
  "/en/arbori-ornamentali-en-gros": {
   "hash": "8560a45f3322298e2199028d24af88526827e4c0",
@@ -1084,8 +1084,8 @@
   "date": "2026-11-16"
  },
  "/en/ghiduri/arbori-cu-colorit-de-toamna": {
-  "hash": "5d224f995bce9023af737cb9efd348c1649374a1",
-  "date": "2026-11-16"
+  "hash": "2d060a152231368a8de99beeee8996c01c198d4e",
+  "date": "2026-11-28"
  },
  "/en/ghiduri/arbori-meliferi-pentru-albine": {
   "hash": "275959b6bbf7cf1fa3c75ca6c478605ebee689e3",
@@ -1152,115 +1152,115 @@
   "date": "2026-10-19"
  },
  "/en/products/albizia-julibrissin": {
-  "hash": "537cba43e8545de258424f18518de7ee30724ecc",
+  "hash": "cd6f7e8ab006395310fca36a2c876f6eeee69f3e",
   "date": "2026-11-28"
  },
  "/en/products/albizia-julibrissin-multitulpina": {
-  "hash": "69e8f637e17aec49194c99bdc4e9e65321f72b73",
+  "hash": "69f90e6339f1694d134999156bf3a1773887b38c",
   "date": "2026-11-28"
  },
  "/en/products/alun-corylus-avellana": {
-  "hash": "7a51e8a08913e18847b2d65dcb650d495be3bba0",
+  "hash": "1030fe418c4ab81c4ba5d9046a94425aab2aedd4",
   "date": "2026-11-28"
  },
  "/en/products/alun-turcesc-corylus-colurna": {
-  "hash": "c9f14f5566e30a7e33c3fc4c020905d915d12d24",
+  "hash": "e6de25b89cbd65b12436463814e70987ac55ec81",
   "date": "2026-11-28"
  },
  "/en/products/amelanchier-arbore": {
-  "hash": "fa676f79b64e6c4fca3c8e40eac5269b8b5b34c2",
+  "hash": "abd98bd407997763f0c925ef53147d3f3080f4db",
   "date": "2026-11-28"
  },
  "/en/products/arborele-batista-davidia-involucrata": {
-  "hash": "d1b7d7854737ce8b3a0685177b8dad076838d46c",
-  "date": "2026-11-13"
+  "hash": "515843734473dc1cf015bf1cae9648d187abffc9",
+  "date": "2026-11-28"
  },
  "/en/products/arborele-de-cafea-gymnocladus-dioica": {
-  "hash": "9956802d83a62c1c2299a0bbbd99ebffbaa8c64f",
+  "hash": "ba73ce2d18ad0ef754f3f382f792d28a732f767a",
   "date": "2026-11-28"
  },
  "/en/products/arborele-iudei-cercis-siliquastrum": {
-  "hash": "5b6dc0b957fa96cbc28fb91980fa2432dd819aa2",
+  "hash": "fcbe5ad38c424182cfa821afa0e3ca41f675e9ce",
   "date": "2026-11-28"
  },
  "/en/products/arborele-lalea-liriodendron-tulipifera": {
-  "hash": "6fecd5c29c677e9b847487f9d6568f7a355c2adc",
+  "hash": "e1e4d6bac1a07a755d68c620b314656d5fe87386",
   "date": "2026-11-28"
  },
  "/en/products/arin-alb-alnus-incana": {
-  "hash": "edd15564eb2a9ee1d73bbc7fdd03f99784427381",
+  "hash": "7f86fdef53b0cc44f739821557df0ab40b728801",
   "date": "2026-11-28"
  },
  "/en/products/arin-alnus-spaethii": {
-  "hash": "057c1502ddc0e9e9251d842a5b9a14bfc801a1e2",
+  "hash": "9f23bcbd3ece4a1664c5ef572dc5a1131d193ba6",
   "date": "2026-11-28"
  },
  "/en/products/arin-italian-alnus-cordata": {
-  "hash": "1a071964238d6b89aaabed82c80ec79961e45e00",
+  "hash": "2d7d42169039b40b61b4bb00abc5c8a4fe40bf86",
   "date": "2026-11-28"
  },
  "/en/products/arin-negru-alnus-glutinosa": {
-  "hash": "efc4f45f1bb1eac973f1948eca40bfb9f0fdd161",
+  "hash": "186793d3a0b402c54cdd9a809c7653044041e3e8",
   "date": "2026-11-28"
  },
  "/en/products/artar-acer-platanoides": {
-  "hash": "415fa6235d83e4800467721f5ef3a69c9ce3194a",
+  "hash": "aa941c15ab2330ed0e2d391b32ccce4d3ea20b57",
   "date": "2026-11-28"
  },
  "/en/products/artar-acer-zoeschense-annae": {
-  "hash": "90fefdfdecc04f9dba4cba9a3ef463c7625baddb",
+  "hash": "7ef0e0a62e0d452f39cf64efdd3f7eed0acc9d85",
   "date": "2026-11-28"
  },
  "/en/products/artar-argintiu-acer-saccharinum": {
-  "hash": "0a72d7958142e2ec59f1646476ff6754b0e02bd4",
+  "hash": "1c06b8bcbcee7ea2520fd435517ef66ac4324b2b",
   "date": "2026-11-28"
  },
  "/en/products/artar-crimson-king-acer-platanoides": {
-  "hash": "775cec7cbe262cab805a188af7e84d6fe5d1ead9",
+  "hash": "4272fdde1fbab7668e161dc01589a9e837b508ae",
   "date": "2026-11-28"
  },
  "/en/products/artar-cu-scoarta-de-hartie-acer-griseum": {
-  "hash": "3dfb0f172d5b13d044457515077a18dd9537d6f0",
+  "hash": "57917c32f64f8e3418b108e9b98884c60df1ef15",
   "date": "2026-11-28"
  },
  "/en/products/artar-de-montpellier-acer-monspessulanum": {
-  "hash": "546b0f313efd656895f1c4dda2bf12b5c37ee9a6",
+  "hash": "539fb7b0e63f386a43e323d4b9a0d6b1afb3cd53",
   "date": "2026-11-28"
  },
  "/en/products/artar-freeman-acer-freemanii": {
-  "hash": "76497d08634ff1acd9897468a0fc6776d49336d1",
+  "hash": "410ef464ca21df7574d3f26428a282334b627581",
   "date": "2026-11-28"
  },
  "/en/products/artar-ginnala-acer-tataricum": {
-  "hash": "a91c8a37cba3536f701eff8da8be50312d8073d0",
-  "date": "2026-11-16"
+  "hash": "aeb98afcaae64d0d7a8a0abfdf4a53580d0ad021",
+  "date": "2026-11-28"
  },
  "/en/products/artar-japonez-acer-palmatum": {
-  "hash": "604c2e066f30e3f5061c549a69cfe1d0bf038682",
+  "hash": "3ec74097dd9eb9571e2f70a1f9cad7f9aed4bbf6",
   "date": "2026-11-28"
  },
  "/en/products/artar-negundo-flamingo": {
-  "hash": "965324228e462a5717ba3ee803717f01dd0e38cc",
+  "hash": "5726dbf4d65f8413f3d66aeeddbc752a83ea612e",
   "date": "2026-11-28"
  },
  "/en/products/artar-pacific-sunset-norwegian-sunset": {
-  "hash": "0994a7e0477bafb17d769e66c82f4a4d6d5325a6",
-  "date": "2026-11-16"
+  "hash": "ef176f1c2da9f4e73bd91453ac7d969ce2eb2d3a",
+  "date": "2026-11-28"
  },
  "/en/products/artar-rosu-acer-rubrum": {
-  "hash": "6d39f9358cd34ed5274dac23dbb0fe7e19ac9c7d",
+  "hash": "fb7a247f612f79e504ff733c3cc4c655f89c55db",
   "date": "2026-11-28"
  },
  "/en/products/artar-scoarta-de-sarpe-acer-grosseri": {
-  "hash": "d5f7165e82b885eb09ed0ff2256bccac2dc13fce",
+  "hash": "705bfc4bc6a6540cdc5b3ba4b333f87d53e9ffdc",
   "date": "2026-11-28"
  },
  "/en/products/artar-trilobat-acer-buergerianum": {
-  "hash": "50bf5037a757eafd674a1fc3ca5075dffb8af44a",
-  "date": "2026-11-13"
+  "hash": "c4d48fd7d00d06334a196a7730c4757efe5ed57d",
+  "date": "2026-11-28"
  },
  "/en/products/astilbe": {
-  "hash": "a8360d391642da3814cee91299bdd6e2f974572b",
+  "hash": "126e90846d1d900920cad69178bd6f82082a9709",
   "date": "2026-11-28"
  },
  "/en/products/bambus": {
@@ -1268,7 +1268,7 @@
   "date": "2026-10-19"
  },
  "/en/products/bambus-sacru-nandina-domestica": {
-  "hash": "60b154f9bde91aa411440e9ea91216c6075dd277",
+  "hash": "dd8a2f6cd2972ae44a00287272e090dc72455549",
   "date": "2026-11-28"
  },
  "/en/products/bonsai": {
@@ -1276,11 +1276,11 @@
   "date": "2026-10-19"
  },
  "/en/products/brad-chinezesc-cunninghamia-lanceolata": {
-  "hash": "ffd215b52d7da0644a9c36e13c4261fabd5c0a57",
+  "hash": "6a364acd576a8e4585680589077077d778e11ff9",
   "date": "2026-11-28"
  },
  "/en/products/brad-fraser-abies-fraseri": {
-  "hash": "60527816e6db2d44f9dd964fc580ea0d2339e7a4",
+  "hash": "92284d830e564724eb70ccba322bb890c1a3fa14",
   "date": "2026-11-28"
  },
  "/en/products/bujor-paeonia": {
@@ -1288,15 +1288,15 @@
   "date": "2026-10-19"
  },
  "/en/products/calin-viburnum": {
-  "hash": "10b18c43706231abb5a5f246a5529759411f4f04",
+  "hash": "2f1be875db66350da8cb58f8293a7a193a579ce9",
   "date": "2026-11-28"
  },
  "/en/products/calycanthus-floridus": {
-  "hash": "707c66a755258da899b27cc0ee930d6383a0c3f4",
+  "hash": "a8471c73953849a17a4662f96c331e8c5b67e97f",
   "date": "2026-11-28"
  },
  "/en/products/camassia-leichtlinii": {
-  "hash": "1bc9e9ee2594376d127e53a05e7e87650e713ab4",
+  "hash": "1fd64cc06f757142690f40f7be5087a6f8bb3c14",
   "date": "2026-11-28"
  },
  "/en/products/carex-morrowii-ice-dance": {
@@ -1304,19 +1304,19 @@
   "date": "2026-10-19"
  },
  "/en/products/carpen-carpinus-betulus": {
-  "hash": "99a4ca74761a85970ec4688b5a2e2ba696cd4723",
+  "hash": "23663bba705aab51927c2c7c778e1f1dec867df1",
   "date": "2026-11-28"
  },
  "/en/products/carpen-columnar-carpinus-betulus-fastigiata": {
-  "hash": "1a5003031b1f3c77093656b73a4446631e377b99",
+  "hash": "c4b63da559f846329462415991c718b5120b0232",
   "date": "2026-11-28"
  },
  "/en/products/carpen-japonez-carpinus-japonica": {
-  "hash": "6ba7dc27ecd9ba4c72b06e77333765c68527e857",
+  "hash": "2d6bf4d8c9c188dfc5556b21be8132cb4ae17db9",
   "date": "2026-11-28"
  },
  "/en/products/carpen-negru-ostrya-carpinifolia": {
-  "hash": "398887e92b84d744c47f532b6c67c78d4fad658b",
+  "hash": "e7cf0129f2daf72402cc8ea2f3d59d66428351a5",
   "date": "2026-11-28"
  },
  "/en/products/caryopteris-clandonensis": {
@@ -1324,39 +1324,39 @@
   "date": "2026-10-19"
  },
  "/en/products/castan-comestibil-castanea-sativa": {
-  "hash": "7a2831fdde84a1f07653707c7e8a040aac2d4282",
+  "hash": "66b1f8cb9521003fcb28c9733eb18bd8dd457448",
   "date": "2026-11-28"
  },
  "/en/products/castan-salbatic-aesculus-hippocastanum": {
-  "hash": "f5c541f57f30820655ac7dc9144887c3c3516137",
+  "hash": "b8894b52512230c2f51ad53ddb44c324df05fe2f",
   "date": "2026-11-28"
  },
  "/en/products/catalpa-bignonioides": {
-  "hash": "092aa87148ea781c936217d8d9be0d343928e73f",
+  "hash": "104a3eddc44146f57bcd306e1090e7fd99d8d972",
   "date": "2026-11-28"
  },
  "/en/products/cedru-albastru-cedrus-atlantica-glauca": {
-  "hash": "54ce69905f6467fc657de168f17209aad279b762",
+  "hash": "a963c12e62f20d6e99f0b272572acaa510214666",
   "date": "2026-11-28"
  },
  "/en/products/cedru-japonez-cryptomeria-japonica": {
-  "hash": "27de0b7ea304d6b850c02ba800275715410e0a23",
+  "hash": "630b0b49e98f1c106350761101e7160525da5925",
   "date": "2026-11-28"
  },
  "/en/products/cer-quercus-cerris": {
-  "hash": "71eed1478a039f9c9862ed070ff719d6df1b4a77",
+  "hash": "ed32b5f26ab28efc7555b2b975702d102e7b6200",
   "date": "2026-11-28"
  },
  "/en/products/cercidiphyllum-japonicum": {
-  "hash": "0cf174a5bc917ede0822aecbf43a292397a10a2f",
+  "hash": "99eccbd839ddad243edb385a8306567466e87d8a",
   "date": "2026-11-28"
  },
  "/en/products/cercis-canadensis": {
-  "hash": "acf60adec50e04e9f9bc0e920247a484170646d3",
+  "hash": "7c4bb39df3565f4409b793537cb2ac6f8bed2eed",
   "date": "2026-11-28"
  },
  "/en/products/chimonanthus-praecox": {
-  "hash": "a0d367d64c3cd48806918c301008ced17f746bf9",
+  "hash": "a1799dfb32f959f991d9b69d16c1c09b7e20a15d",
   "date": "2026-11-28"
  },
  "/en/products/chiparos-italian-cupressus-sempervirens": {
@@ -1364,11 +1364,11 @@
   "date": "2026-10-19"
  },
  "/en/products/chiparos-lawson-chamaecyparis-lawsoniana": {
-  "hash": "eed20fed23ca342457e7953e53d6be6f469c1fb0",
+  "hash": "79bdf96494b276784ba13fd473c8dceb70da52d5",
   "date": "2026-11-28"
  },
  "/en/products/chiparos-leyland": {
-  "hash": "fcf8c44251cfca4a1f802925b3a37d51ab655210",
+  "hash": "e8ad11875dd4b27f8d75c0c4b4d214e5412d17ef",
   "date": "2026-11-28"
  },
  "/en/products/cimisir-buxus-sempervirens": {
@@ -1376,39 +1376,39 @@
   "date": "2026-10-19"
  },
  "/en/products/cires-japonez-prunus-serrulata": {
-  "hash": "caac6c27737bccdd2e1c5e5e5e9aa0000c667316",
+  "hash": "224f4f87ca4b5eada3d77e027c6aa15480d82f4d",
   "date": "2026-11-28"
  },
  "/en/products/cires-japonez-royal-burgundy-prunus-serrulata": {
-  "hash": "0eba1072a71aae6e8986c8b616071ee703fcbc98",
+  "hash": "c4cd75e4df630bff4ac22491f2b7c815f232bd9d",
   "date": "2026-11-28"
  },
  "/en/products/cires-prunus-avium": {
-  "hash": "4bb75044c2303e690fa76f56ff4f39da19e81f70",
+  "hash": "591cdd25c028e23dce580a11275f93232e888db6",
   "date": "2026-11-28"
  },
  "/en/products/cladrastis-kentukea": {
-  "hash": "1c3fe260b974fff9b3b4e2f8535cb254ba91475f",
+  "hash": "9a2f64d29211627986c110b312c815e4ff3b8326",
   "date": "2026-11-28"
  },
  "/en/products/clerodendrum-trichotomum": {
-  "hash": "e33e706cf793d2d46f04daffb11908ab6f932be8",
+  "hash": "2b1ca8a94e28d78803db9449afbddb30ea4216e5",
   "date": "2026-11-28"
  },
  "/en/products/clocotis-staphylea-pinnata": {
-  "hash": "a4ffd2e0f82f39066efa29361478aa8df722e860",
+  "hash": "b62320d9eb8383edd91c30b8bd6a776142d42bc9",
   "date": "2026-11-28"
  },
  "/en/products/corn-american-cornus-florida": {
-  "hash": "29b3ca63acb4eedabd163805d9e8cb0218f775f4",
+  "hash": "37f45c67ce6dd9b89d1be9c40a9106998c7a11fe",
   "date": "2026-11-28"
  },
  "/en/products/corn-cornus-mas": {
-  "hash": "562eb0fca7ea5a46b75627cc46f84c975b3275ab",
+  "hash": "957df9b3405f1bdbff7dc4e258f0b369f12f9eaa",
   "date": "2026-11-28"
  },
  "/en/products/corn-japonez-cornus-kousa": {
-  "hash": "11b70bc78422c5bc3663927336a6b5b4af1447c1",
+  "hash": "af7dc8cf6830b4e664cd14e44cf95848ff1d8cf0",
   "date": "2026-11-28"
  },
  "/en/products/crin-de-zi-hemerocallis": {
@@ -1420,27 +1420,27 @@
   "date": "2026-10-19"
  },
  "/en/products/dafin-laurus-nobilis": {
-  "hash": "6ef5752424f9178aad6babc57d5d3c5fcb9f589c",
+  "hash": "f46a6bdb63e667ed8fba9464adc3a023f4fb73b3",
   "date": "2026-11-28"
  },
  "/en/products/dud-alb-morus-alba": {
-  "hash": "6c2da0ffe23c388d2e8635757d6d283edbae3624",
+  "hash": "01f3bd2a84bfc90584604a9978616b5db9623d3c",
   "date": "2026-11-28"
  },
  "/en/products/eucalipt-eucalyptus-gunnii": {
-  "hash": "498513ea046e55a54690365cb87205fad35f5484",
+  "hash": "caa9f0a75684260416e2a1d58983dd2fa6c7c356",
   "date": "2026-11-28"
  },
  "/en/products/eucommia-ulmoides": {
-  "hash": "4b301cd8d6ca0bcf2b0b2d79b814a4e4449005af",
+  "hash": "6a341bf23b9edf674b58aba4edd9411d2b358d82",
   "date": "2026-11-28"
  },
  "/en/products/euptelea-pleiosperma": {
-  "hash": "b67f387945e877e34c928fb758ddcac801a3d6a0",
+  "hash": "71c389eb6e9db1f04d7c860131a1c2c3ae6579d5",
   "date": "2026-11-28"
  },
  "/en/products/fag-fagus-sylvatica": {
-  "hash": "53994434118667aa665b41deb165a48d51002136",
+  "hash": "7971a56740ebd24e40fc28188ccaaf1d92a7eec5",
   "date": "2026-11-28"
  },
  "/en/products/festuca-glauca": {
@@ -1448,7 +1448,7 @@
   "date": "2026-10-19"
  },
  "/en/products/fistic-chinezesc-pistacia-chinensis": {
-  "hash": "d5ce448cd630e9362d8daade6708bc950006c959",
+  "hash": "23060e3bbd470502bbcdc2b3d5dda01231095c89",
   "date": "2026-11-28"
  },
  "/en/products/forsythia-intermedia": {
@@ -1456,23 +1456,23 @@
   "date": "2026-10-19"
  },
  "/en/products/frasin-american-fraxinus-americana": {
-  "hash": "dab177d41221a2b88467fdc7a989a7f773c9e4bb",
+  "hash": "5b0be6911c8fa4cc41042902312386d81250dfb4",
   "date": "2026-11-28"
  },
  "/en/products/frasin-comun-fraxinus-excelsior": {
-  "hash": "a7df094cc806b942b874e07889b28d07988b24a4",
+  "hash": "e7e984fc82ad689dd113f7473bf2777edec62dc5",
   "date": "2026-11-28"
  },
  "/en/products/frasin-cu-flori-fraxinus-ornus": {
-  "hash": "8bbea4ab24cedb218752fff99a0f98e5d3505dc0",
+  "hash": "b0d41947660ee88dc287d7fa2d7f51036c8fd6e5",
   "date": "2026-11-28"
  },
  "/en/products/frasin-pennsylvanica-summit": {
-  "hash": "989adc4b74d73ca00d09b8d75b9bad9fdd74069d",
+  "hash": "492375f866c77f3e70712dba1ce4cb794f2da39f",
   "date": "2026-11-28"
  },
  "/en/products/frasin-raywood-fraxinus-angustifolia": {
-  "hash": "fb109a1f7f887a04054f9f852d87217ed9337bd6",
+  "hash": "55557f2ef19031131974442b23d9c7386c18cc06",
   "date": "2026-11-28"
  },
  "/en/products/gaura-lindheimeri": {
@@ -1484,23 +1484,23 @@
   "date": "2026-10-19"
  },
  "/en/products/ginkgo-biloba": {
-  "hash": "e03efb31e9945135604b95d4dbd04773a9a1738a",
+  "hash": "95049c3229d73578dbc562783db081a284306e97",
   "date": "2026-11-28"
  },
  "/en/products/gladita-gleditsia-triacanthos": {
-  "hash": "ed628ce2f4be96c3e3cdb727dcba2e8d2be81621",
+  "hash": "2eb238192198742a9113c3a724a7b96e0a7d1b46",
   "date": "2026-11-28"
  },
  "/en/products/gorun-quercus-petraea": {
-  "hash": "f525bec9273f65dbb6cdee019b7ac02dc6a28a4c",
+  "hash": "400c7343974a2d0538bb749cfec6e8d9ad563c2b",
   "date": "2026-11-28"
  },
  "/en/products/halesia-carolina": {
-  "hash": "b7a1fe6f03e9753daefd424a2323ac52642787f2",
+  "hash": "9d9beca170ea2b2d1f901897841cad3b51245483",
   "date": "2026-11-28"
  },
  "/en/products/heptacodium-miconioides": {
-  "hash": "ff79438851669756a85ab44bd5256b0bd5c3094d",
+  "hash": "cab5a4475770c278fbe3a504fbe68ae8ed256532",
   "date": "2026-11-28"
  },
  "/en/products/heuchera": {
@@ -1508,11 +1508,11 @@
   "date": "2026-10-19"
  },
  "/en/products/hibiscus-syriacus": {
-  "hash": "3f731938819ee2d73a7a9805e015ba30e11ad1cb",
+  "hash": "040722d3be0d561b0776c978628c2f0270f504e6",
   "date": "2026-11-28"
  },
  "/en/products/hickory-carya-ovata": {
-  "hash": "a5ff9d9c0b1e600f5f3c7725ebf16fa924a1c751",
+  "hash": "dd93c8913d58d4913d582533733c6faf6e5f9dac",
   "date": "2026-11-28"
  },
  "/en/products/hortensie-hydrangea": {
@@ -1528,7 +1528,7 @@
   "date": "2026-10-19"
  },
  "/en/products/idesia-polycarpa": {
-  "hash": "c10af7fa34f95871b8863cfb86364bc0323c26ee",
+  "hash": "0802b027aa5c77b0d6dd47f20497a7c26fb7ff7f",
   "date": "2026-11-28"
  },
  "/en/products/iedera-hedera-helix": {
@@ -1540,7 +1540,7 @@
   "date": "2026-10-19"
  },
  "/en/products/ilex-aquifolium": {
-  "hash": "92f653737120783d4b62338aa5f0d52a36c9ee11",
+  "hash": "cddda721245b9803221dc9c4fa19d5b0d3f3a8de",
   "date": "2026-11-28"
  },
  "/en/products/imperata-cylindrica-red-baron": {
@@ -1548,7 +1548,7 @@
   "date": "2026-10-19"
  },
  "/en/products/jugastru-acer-campestre": {
-  "hash": "a992f17fed337a303b5199e8de264ac586694883",
+  "hash": "639918e21dd9a95477b470d82400301c4165315a",
   "date": "2026-11-28"
  },
  "/en/products/kerria-japonica": {
@@ -1560,23 +1560,23 @@
   "date": "2026-10-19"
  },
  "/en/products/koelreuteria-paniculata": {
-  "hash": "42b7dcba43bb5078189a1817db2eee30b1f29ff7",
+  "hash": "58dfe00f6f821bceb68719aa48626ee727da70de",
   "date": "2026-11-28"
  },
  "/en/products/lagerstroemia-indica": {
-  "hash": "9c0791ad86491bd140b61d16f6682264894c3493",
+  "hash": "532fe43c5a4861df9616b9248aedec8b536bc4a4",
   "date": "2026-11-28"
  },
  "/en/products/larice-japonez-larix-kaempferi": {
-  "hash": "612d80f8254ad614e48638cb653d415320fd3995",
-  "date": "2026-11-13"
+  "hash": "39b1b61d979dffbf2207899a2d16babc44903503",
+  "date": "2026-11-28"
  },
  "/en/products/larice-larix-decidua": {
   "hash": "a0ba7cc6526f1a7a3633d91737fd9a931c698b2a",
   "date": "2026-10-19"
  },
  "/en/products/laurocerasus-prunus-laurocerasus": {
-  "hash": "c40fb53149dd12944013ab7c0e814a9034edbcbd",
+  "hash": "da5573321bbcc3ae1abdef2ee2420985faaa0af0",
   "date": "2026-11-28"
  },
  "/en/products/lavanda-lavandula-angustifolia": {
@@ -1584,7 +1584,7 @@
   "date": "2026-10-19"
  },
  "/en/products/lemn-cainesc-ligustrum": {
-  "hash": "ab4cf4727fea54d0cef64fe450778278220e0bdb",
+  "hash": "037e874c013e4f8433e333b9f68ac02968c6bfbf",
   "date": "2026-11-28"
  },
  "/en/products/liliac-syringa-vulgaris": {
@@ -1592,11 +1592,11 @@
   "date": "2026-10-19"
  },
  "/en/products/lindera-benzoin": {
-  "hash": "5f825c986230d856640f245a2d29fe40f4c72546",
+  "hash": "f1c022fe80e658d0b64f0198d9bf27411cccb2a2",
   "date": "2026-11-28"
  },
  "/en/products/liquidambar-styraciflua": {
-  "hash": "8c69c207b7f1f245485071ad4c92775d9800b25a",
+  "hash": "98c118b6b48146ca60c09d795234f7c14c6b7e9f",
   "date": "2026-11-28"
  },
  "/en/products/lonicera-nitida": {
@@ -1604,91 +1604,91 @@
   "date": "2026-10-19"
  },
  "/en/products/maclura-pomifera": {
-  "hash": "b48d9ae61ed624b991721c75fcba6e2ecd48f678",
+  "hash": "5348a5623509a541eaa057b60d411a4954c3911d",
   "date": "2026-11-28"
  },
  "/en/products/magnolia-grandiflora": {
-  "hash": "b9619328c393e38afc6edef7d3d7e957f5c16fe2",
+  "hash": "86f5d3aa904ce852e1aff020d873753321bfd67c",
   "date": "2026-11-28"
  },
  "/en/products/magnolia-kobus": {
-  "hash": "89117d935e1445819c438df78cd8e0aa0336995e",
+  "hash": "24e743a7b9976b6667165f30c4b956798dfb7b8a",
   "date": "2026-11-28"
  },
  "/en/products/magnolia-soulangeana": {
-  "hash": "0f4d3b0d3f914512d0f094d5c39255ef819e3217",
+  "hash": "baf3b770e2b3a86163937bc628e7cc5250ce6c57",
   "date": "2026-11-28"
  },
  "/en/products/magnolia-susan": {
-  "hash": "3b44cb17a8ed6a170d8a9a479b8d28561a8ed00f",
+  "hash": "26fec199b751976a283a3982a9f09ca387a14dac",
   "date": "2026-11-28"
  },
  "/en/products/magnolie-stelata-magnolia-stellata": {
-  "hash": "03052e0dd3d305c9adaed42c2c42e026548a7e7c",
+  "hash": "520c8370a2aeefcc7c4921227603dcdd305ee365",
   "date": "2026-11-28"
  },
  "/en/products/magnolii-americane-magnolia-acuminata": {
-  "hash": "9d859876a7af1c2a6f102638710980571496b082",
+  "hash": "5cc2dc6c135d8060834fd4525c825cb56990fddd",
   "date": "2026-11-28"
  },
  "/en/products/mahonia-media-charity": {
-  "hash": "a39e5b0a360a7762db281819ea23992b5acb089d",
+  "hash": "c6553fd85a826542c7f7407ff168712f95cf395a",
   "date": "2026-11-28"
  },
  "/en/products/malin-prunus-padus": {
-  "hash": "eee1b967bfd3d27aeab27effd84e3d45ab09be38",
+  "hash": "d54858e83d56a9bb16c558a6a470a9c23632bf8b",
   "date": "2026-11-28"
  },
  "/en/products/mar-decorativ-malus-floribunda": {
-  "hash": "cc30d702ad175e9339495b151b84aceb1ec5fa73",
+  "hash": "03335d911169f1c49a2dcfa71927b24cbace2fa1",
   "date": "2026-11-28"
  },
  "/en/products/mar-pom-fructifer-malus-domestica": {
-  "hash": "bfe6591b04032c9fb1172aef485c38f9e6aaa44c",
+  "hash": "90007452735b1681ab398a594f7d1a8a9e70a1f2",
   "date": "2026-11-28"
  },
  "/en/products/maslin-olea-europaea": {
-  "hash": "bd2ad9f1289d60be88be98f6a4b4a47fe454bf04",
+  "hash": "e16cd8f6d3cebc6ff8296e84033f2f16128c8dd2",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-betula-pendula": {
-  "hash": "3d8ed9512d612fdcfea8db681e7d7cff790ef3a1",
+  "hash": "7e0fe4c6592bb62027fe9e94e83a0d8f335eb148",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-chinezesc-betula-albosinensis-fascination": {
-  "hash": "ff7c4c9a5b1077f9c670c61de2612fba67e1c6dc",
+  "hash": "caf3b02abf2bd0aadf26c6754676295179ee38a5",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-de-hartie-betula-papyrifera": {
-  "hash": "08206d5842e9cd72e57d40ab2387da2b5ae1de8b",
+  "hash": "b2520d1e57eabc1370b853299c636077b2457361",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-de-rau-betula-nigra": {
-  "hash": "dccd7c866fbe222d662410a6fdfe979b133836cc",
+  "hash": "6e879981b435612c8a60f4232f33b6075bc54c4d",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-erman-betula-ermanii": {
-  "hash": "9c4ac180c3f3406a30b506e1049cbd324ac9a3d8",
+  "hash": "71d91d40b2b88a7edc3aa7bd288608bcf8559cb8",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-himalaya-betula-utilis-doorenbos": {
-  "hash": "014528a722528b088760d2a392995b02e443a828",
+  "hash": "7f3581a2998194b78f7be41a37d22ed89236a092",
   "date": "2026-11-28"
  },
  "/en/products/mesteacan-pufos-betula-pubescens": {
-  "hash": "75b303c80144f085db4e485694841f12d7e18437",
+  "hash": "d1c154104cd1576430a2fdffac83fd457d3eebb3",
   "date": "2026-11-28"
  },
  "/en/products/metasequoia-glyptostroboides": {
-  "hash": "59d3699ba64145841f284271f61b612fe07b4127",
+  "hash": "d0f95a6e8ca767d59234128a0ac5553a840204bf",
   "date": "2026-11-28"
  },
  "/en/products/migdal-prunus-dulcis": {
-  "hash": "095de6f8414b9a781d74421113b39c6558de1131",
+  "hash": "f2845afc3000e927df9a183212b08bd4c6ef7e2a",
   "date": "2026-11-28"
  },
  "/en/products/mimoza-acacia-dealbata": {
-  "hash": "b036271b689a702588981e98a03ed0c8581fb83a",
+  "hash": "37e27a72e1cd68a5cc74e6d2d12888c78186bbb2",
   "date": "2026-11-28"
  },
  "/en/products/molid-albastru-picea-pungens-glauca": {
@@ -1704,11 +1704,11 @@
   "date": "2026-10-19"
  },
  "/en/products/nuc-juglans-regia": {
-  "hash": "9f1bbbf7a9febc9ed2f7cc634afb02f3c833a914",
+  "hash": "628b410876d14fdb37c7b56c21137d9d4f8b0e40",
   "date": "2026-11-28"
  },
  "/en/products/nuc-negru-juglans-nigra": {
-  "hash": "902ce4774ffe203bdcc3ee5e2b14a3ceaf2bc2e7",
+  "hash": "82a4eef136244601ba58d0d83baff7125da76dac",
   "date": "2026-11-28"
  },
  "/en/products/ophiopogon-japonicus": {
@@ -1720,7 +1720,7 @@
   "date": "2026-10-19"
  },
  "/en/products/paducel-decorativ-crataegus": {
-  "hash": "d31e50a9fd3fda9fb8bf9dc88b5ec9fb4721d1d4",
+  "hash": "8cdfcf5792e0bf0a03703fbba2905440615499d1",
   "date": "2026-11-28"
  },
  "/en/products/palmier-trachycarpus-fortunei": {
@@ -1728,23 +1728,23 @@
   "date": "2026-10-19"
  },
  "/en/products/paltin-de-munte-acer-pseudoplatanus": {
-  "hash": "ba4d6e04b2918bb13589846fc123e0e2957558fb",
+  "hash": "2bbcd4a47bdd8fe4181e5135137b7dd4b80627c3",
   "date": "2026-11-28"
  },
  "/en/products/par-decorativ-pyrus-calleryana-chanticleer": {
-  "hash": "010de714879405b1aa0e861902ea502f9f9f3d20",
+  "hash": "1a78cc8d092ab04742d8fdd7f7baa9a75eeaec81",
   "date": "2026-11-28"
  },
  "/en/products/par-pyrus-communis": {
-  "hash": "bcfd9cd5df318e6336013df0b6687353ba23c447",
+  "hash": "31e321d191e5fa36dc394ae9dd01a939dcc642f8",
   "date": "2026-11-28"
  },
  "/en/products/par-pyrus-salicifolia-pendula": {
-  "hash": "dc7fd0fbe5b9e9a32f2d87dd702375854985a42b",
+  "hash": "9b1b999cfd4795968c54812c080d751a3c42aa0d",
   "date": "2026-11-28"
  },
  "/en/products/parrotia-persica": {
-  "hash": "86fe317ad04ec294801d3b75ea6d443142422602",
+  "hash": "3bfc0d22a4ef44e1b1009a2514fb9210180ffbf4",
   "date": "2026-11-28"
  },
  "/en/products/pennisetum-alopecuroides": {
@@ -1752,15 +1752,15 @@
   "date": "2026-10-19"
  },
  "/en/products/phellodendron-amurense": {
-  "hash": "5a1e43e17048e31278e5ec15750c93ecd5ef7acd",
+  "hash": "65838bafeb1936a085f95fc3de3ef829c3d7c5ba",
   "date": "2026-11-28"
  },
  "/en/products/photinia-red-robin": {
-  "hash": "81fce52f023fdce5622e4985f2220308f62be884",
+  "hash": "9ed270f8f156fcce6aba0eb438efbd63ab293d0f",
   "date": "2026-11-28"
  },
  "/en/products/physocarpus-opulifolius-diabolo": {
-  "hash": "fcabc7479215bfb947bc4b6abd0225fbfe4daf23",
+  "hash": "852ec7371205d94e6917380c4527bb962af6d966",
   "date": "2026-11-28"
  },
  "/en/products/physostegia-virginiana-alba": {
@@ -1768,11 +1768,11 @@
   "date": "2026-10-19"
  },
  "/en/products/pin-de-himalaya-pinus-wallichiana": {
-  "hash": "49603c59dee5c769067956526d5f0fc628273b12",
+  "hash": "5510f64c28a30886369318ddf7c92a22ccca9bd3",
   "date": "2026-11-28"
  },
  "/en/products/pin-de-italia-pinus-pinea": {
-  "hash": "be1a21d6a635f00b6c43e6fa7804a8f25ed37b8a",
+  "hash": "748e8ca50aa9c6117c50bdb5a4441d16b6a089de",
   "date": "2026-11-28"
  },
  "/en/products/pin-mugo-pe-tulpina": {
@@ -1788,43 +1788,43 @@
   "date": "2026-10-19"
  },
  "/en/products/pin-negru-pinus-nigra": {
-  "hash": "d1894ccd3b5b2ffb33d68c2a9b648766951ad756",
+  "hash": "6e59dfd129c8c91cf75342a4c0c65bc60767e1ac",
   "date": "2026-11-28"
  },
  "/en/products/pin-silvestru-pinus-sylvestris": {
-  "hash": "7fe5eb6123fe8853d1cd4ef4c74fe791dfce9a01",
+  "hash": "2bded8e5941daa3228dc9c27a79892f31dddc2c2",
   "date": "2026-11-28"
  },
  "/en/products/pin-strob-columnar-pinus-strobus-fastigiata": {
-  "hash": "9c70d18ac510812d4bb92d42d8e814ac8b66de81",
+  "hash": "0f7cfb5387f1796ff12975f093e25470d000f9a0",
   "date": "2026-11-28"
  },
  "/en/products/pin-umbrela-japonez-sciadopitys-verticillata": {
-  "hash": "62bffd1790401beaa4f93f521ffc801fcf1e83a9",
+  "hash": "0cece4c9143b49516938a4cc3459635d02a52549",
   "date": "2026-11-28"
  },
  "/en/products/piper-de-sichuan-zanthoxylum-simulans": {
-  "hash": "9fc5b26064fe1ac663a78b82e24193148db920b6",
+  "hash": "ab2fc7e8ae5f2b776921ea42f81a29fbaef565b7",
   "date": "2026-11-28"
  },
  "/en/products/platan-platanus-acerifolia": {
-  "hash": "f161e965dcf5493de63fc48dbeb71a41023088bb",
+  "hash": "7b08ee1623f7e7a7979736a5fe3070109b15dd9a",
   "date": "2026-11-28"
  },
  "/en/products/plop-alb-populus-alba": {
-  "hash": "97945d71053fe38aba0e274479e2def5541b9864",
+  "hash": "17d380b9a0b275c3d662b3a44619d8f4b4e50cc3",
   "date": "2026-11-28"
  },
  "/en/products/plop-canadian-robusta": {
-  "hash": "42ba39fc67ba8159cace6105dbc2017cbba448b1",
+  "hash": "77e24ab35a576134c355d5969b6527367e8e82bd",
   "date": "2026-11-28"
  },
  "/en/products/plop-piramidal-populus-nigra-italica": {
-  "hash": "db261342f2c7f9bb672c153f237a708cac2f2187",
+  "hash": "4073d81643bb10570885c37d56a1ab30c4879d41",
   "date": "2026-11-28"
  },
  "/en/products/plop-tremurator-populus-tremula": {
-  "hash": "0606989bc694594f7c0ae7264ef5dd29300525a1",
+  "hash": "844bd6d9bf09e2d1430fe1b0ca888760ae5c577a",
   "date": "2026-11-28"
  },
  "/en/products/potentilla-fruticosa": {
@@ -1832,67 +1832,67 @@
   "date": "2026-10-19"
  },
  "/en/products/prun-prunus-domestica": {
-  "hash": "31082a5ae3168300dac3e30690881dd70c8ac21d",
+  "hash": "7e8f579cf909ca187e0dac49d708248d8b9bec18",
   "date": "2026-11-28"
  },
  "/en/products/prun-rosu-prunus-cerasifera-pissardii": {
-  "hash": "72b2c1127e21d2d15eabd6b2c386b30660ed99cb",
+  "hash": "c0dbf3535ba16efd4cbb191fabbbb54bd777c85c",
   "date": "2026-11-28"
  },
  "/en/products/prunus-virginiana-canada-red": {
-  "hash": "16c6750e2171f31c4b61b159bf37e628b3f6adef",
-  "date": "2026-11-13"
+  "hash": "82773de21f4705edaaf273a6335edae1e9d870a6",
+  "date": "2026-11-28"
  },
  "/en/products/pterocarya-fraxinifolia": {
-  "hash": "42ec1bfbcb6bd681af1bee6505263ad4b980efe9",
-  "date": "2026-11-13"
+  "hash": "6d6db00616c00bd6449d79521b9be387f792f266",
+  "date": "2026-11-28"
  },
  "/en/products/pyracantha-red-column": {
   "hash": "e77e73ce472ccf46ac521ab248d4b20dab8f9e33",
   "date": "2026-10-19"
  },
  "/en/products/salba-moale-euonymus-europaeus": {
-  "hash": "ec03ed66894adac15d502814b62dc9d892f27c28",
+  "hash": "586df18d34e92e7f5587a3d96597c940df5be935",
   "date": "2026-11-28"
  },
  "/en/products/salcam-globular-robinia-umbraculifera": {
-  "hash": "d004082c61c456827b7aebbadefefbe5ee096ed5",
+  "hash": "eb249940e4a2cae6c12755977129f3b459b7288f",
   "date": "2026-11-28"
  },
  "/en/products/salcam-japonez-styphnolobium-japonicum": {
-  "hash": "1c82081add201083b1f21bf4229168b726d6e906",
+  "hash": "c49ad7d536c1b18cf38c9291188d2ff0d2b25715",
   "date": "2026-11-28"
  },
  "/en/products/salcam-robinia-pseudoacacia": {
-  "hash": "827774336d2acfad12c5016753fb8767f10b30c7",
+  "hash": "ae132d932460eb0f11908717f28b590881d44f65",
   "date": "2026-11-28"
  },
  "/en/products/salcie-alba-salix-alba": {
-  "hash": "0028a6fd093b14cb521f9dd7064637fe82cfe341",
+  "hash": "e49e561b6333c14e7de4538188d2d95c7d570291",
   "date": "2026-11-28"
  },
  "/en/products/salcie-capreasca-salix-caprea": {
-  "hash": "95c87c98cdc7d9054fe2de4059a6f2fdcef91ec0",
+  "hash": "928dceddd0f6905e3794dc66a512eda7a6aebacd",
   "date": "2026-11-28"
  },
  "/en/products/salcie-pletoasa-salix-chrysocoma": {
-  "hash": "2ce490c209d3ae0ef63884801496046238319474",
+  "hash": "b0ad18a80e8b1d4e767f0c502db47bbab09a717b",
   "date": "2026-11-28"
  },
  "/en/products/salcie-salix-pentandra": {
-  "hash": "c924c3e79bef96d582291aa75d25be7cb4fda32b",
-  "date": "2026-11-13"
+  "hash": "b284463301db550e946e23ae376aa27edd07a244",
+  "date": "2026-11-28"
  },
  "/en/products/salcioara-sempervirescenta-elaeagnus-ebbingei": {
-  "hash": "387bf94899bf291f72421469d508003d9cbf0bb0",
+  "hash": "f179f52177b7944866b3a1dd978489a90535f16b",
   "date": "2026-11-28"
  },
  "/en/products/sambovina-celtis": {
-  "hash": "c36f45cc923b9d57039b9cb26b2e9f2b91dd22b4",
+  "hash": "bf6e594125900778def81776bd98256c15d0eaae",
   "date": "2026-11-28"
  },
  "/en/products/sanger-decorativ-cornus-alba-sanguinea": {
-  "hash": "20b5b1575b818788de0b0b7afa80bf7490120586",
+  "hash": "de9d1d34c233a2e2d325a4974adca203170d43c3",
   "date": "2026-11-28"
  },
  "/en/products/santolina-chamaecyparissus": {
@@ -1900,7 +1900,7 @@
   "date": "2026-10-19"
  },
  "/en/products/scorus-sorbus": {
-  "hash": "78752ec3a788f57cfc4fb1942c636d4be6d0cb51",
+  "hash": "e4efed38fe1eaaf235e3a1a78c7411e62669a6ca",
   "date": "2026-11-28"
  },
  "/en/products/sedum-angelina": {
@@ -1936,43 +1936,43 @@
   "date": "2026-10-19"
  },
  "/en/products/stejar-de-mlastina-quercus-palustris": {
-  "hash": "8379e204dad87073d4e9f9731c8fa26b48601692",
+  "hash": "5b9de43eed80a15ab445fc458e8aeca6cf260e48",
   "date": "2026-11-28"
  },
  "/en/products/stejar-de-pluta-quercus-suber": {
-  "hash": "6d3b66161949c8a2eb8ed6dbf804176da6793e49",
+  "hash": "a00531ba843ddeee7292e5ce047a1d0dad7b3fae",
   "date": "2026-11-28"
  },
  "/en/products/stejar-pufos-quercus-pubescens": {
-  "hash": "f3c9a10a295a0a3373654be7a5af094109770670",
+  "hash": "e5e45cfc73190b8c47f567ab4bed9debac7510e5",
   "date": "2026-11-28"
  },
  "/en/products/stejar-quercus-macrocarpa": {
-  "hash": "613f03ae5357b6952ff4260297394979f726c961",
+  "hash": "087afe866c756d413ab2aff6ba9da5a1815f1bbc",
   "date": "2026-11-28"
  },
  "/en/products/stejar-quercus-robur": {
-  "hash": "84570069632b450c398d36189384c82b91cb9a6f",
+  "hash": "578533ebad301b6aa90adc9138ddd9ee1d7652c7",
   "date": "2026-11-28"
  },
  "/en/products/stejar-rosu-quercus-rubra": {
-  "hash": "79d06c7d24a47186821d63fb8be38c751fa7c650",
+  "hash": "50e8b6090ae223dc1aaf382296f8271654587246",
   "date": "2026-11-28"
  },
  "/en/products/stejar-stacojiu-quercus-coccinea": {
-  "hash": "b7aba64a00f3469b5af3e74b3ab336e3795a2395",
+  "hash": "94ef9a6e4bca77f32bee0dcbf987f6925cb93f3d",
   "date": "2026-11-28"
  },
  "/en/products/stejar-verde-quercus-ilex": {
-  "hash": "a794f88bd4d89b2d97b586fa4d4470559cd9de01",
+  "hash": "7e5aa97de6ab01466a70f4583bb2c7b5346552fb",
   "date": "2026-11-28"
  },
  "/en/products/stejari-asiatici-quercus-acutissima": {
-  "hash": "0af3661d92140936ca9f513b80cfda47aa266f07",
+  "hash": "e44872b9100b5ae97875c4c676f937e56598689b",
   "date": "2026-11-28"
  },
  "/en/products/styrax-japonicus": {
-  "hash": "d5406258af27c51f13b2267c091951b872c25682",
+  "hash": "c17e21042f804c89fa5cff09ae8bcbf3c81e4bd4",
   "date": "2026-11-28"
  },
  "/en/products/symphoricarpos-albus": {
@@ -1980,35 +1980,35 @@
   "date": "2026-10-19"
  },
  "/en/products/tamarix-gallica": {
-  "hash": "f36b44121e5fbb1ee16311f1f06f3b94c105e539",
+  "hash": "6df0912eb8b5d6cbc4b264f3b5836e6456a3cd8f",
   "date": "2026-11-28"
  },
  "/en/products/tei-argintiu-tilia-tomentosa": {
-  "hash": "f8eb4547f96cca96a9bbd6ceefd2e394e4f06f28",
+  "hash": "aca141b80e834ab619aabd7ab47882674c790da3",
   "date": "2026-11-28"
  },
  "/en/products/tei-cu-frunza-mare-tilia-platyphyllos": {
-  "hash": "6be561b7aea721333aaa013a3fc5d3edf756e542",
+  "hash": "dd06928c13729e76aead8d15538e39cc54a5fa85",
   "date": "2026-11-28"
  },
  "/en/products/tei-mongol-tilia-mongolica": {
-  "hash": "764d0059fe13a0565b05030ee1f038472f5a0b40",
+  "hash": "5b71bff2d30cb4207527783997e264d45b14e4b6",
   "date": "2026-11-28"
  },
  "/en/products/tei-olandez-tilia-europaea": {
-  "hash": "718830f41d99b6a69f800d8833e274d764af1586",
+  "hash": "d6584509adc0ef1dae5ef9dd49373a65d97cc90a",
   "date": "2026-11-28"
  },
  "/en/products/tei-pucios-tilia-cordata": {
-  "hash": "407111721fc2ff235001c5ebb42cd411c2b23c69",
+  "hash": "a294170229e882407f0504190f949f0ba514d851",
   "date": "2026-11-28"
  },
  "/en/products/tetradium-daniellii": {
-  "hash": "6182a9eea83d4d9df8d175a8158fe6a9a4dafc67",
+  "hash": "d8f432485f6c281413b4529af0a62f0a916ddc10",
   "date": "2026-11-28"
  },
  "/en/products/tisa-taxus-baccata": {
-  "hash": "08e9bcce8305e7e1ec6874720ef6db45faa4d3ad",
+  "hash": "f6dd078504125b1ff595a831840860e88df158c2",
   "date": "2026-11-28"
  },
  "/en/products/trandafir-pe-tulpina-rosa": {
@@ -2020,11 +2020,11 @@
   "date": "2026-10-19"
  },
  "/en/products/tuia-brabant-thuja-occidentalis-brabant": {
-  "hash": "f8270d4432d08fb3cb10df0ef6ba574d53db7f36",
+  "hash": "49126b36b05726e2c095ddf98371e09026639686",
   "date": "2026-11-28"
  },
  "/en/products/tuia-gigantica-thuja-plicata": {
-  "hash": "782d36a909a0fa386b7ca977e2f8372873e2ef4f",
+  "hash": "ef4bc61c20da35e34d0cd84314fd8b356f798fc1",
   "date": "2026-11-28"
  },
  "/en/products/tuia-orientala-platycladus-orientalis": {
@@ -2032,15 +2032,15 @@
   "date": "2026-10-19"
  },
  "/en/products/tuia-smaragd": {
-  "hash": "7c8f37855ddded98c35e5259b3b872979971103c",
+  "hash": "1b6a093f3d5f2d4551262b7d65b8398f8e3618cd",
   "date": "2026-11-28"
  },
  "/en/products/tupelo-nyssa-sylvatica": {
-  "hash": "5fda775e8158362622f83547a9e890ff487384ea",
+  "hash": "bbe32aed27d1b892226132d0832a9523a3f7d54d",
   "date": "2026-11-28"
  },
  "/en/products/ulm-ulmus": {
-  "hash": "0f4a9892ced076156af8c36c1b0b0af44032bd4b",
+  "hash": "aaf97b2b1bb34ac17629fa6eb6e48094b43c439a",
   "date": "2026-11-28"
  },
  "/en/products/viola-panseluta": {
@@ -2048,11 +2048,11 @@
   "date": "2026-10-19"
  },
  "/en/products/visin-globular-prunus-eminens-umbraculifera": {
-  "hash": "44e6c3807b37551ded74ab5166358a31996a9701",
+  "hash": "a9dc0b88aa65f23df01f606fdd5e1e4d47abdcae",
   "date": "2026-11-28"
  },
  "/en/products/zelkova-serrata": {
-  "hash": "a7981b282a1313e6e8855ed9ee41f77f848e3ab8",
+  "hash": "5440846d8697ffe1aaaed1aa646bc3d90edd7f53",
   "date": "2026-11-28"
  },
  "/export-plante-europa": {
@@ -2076,8 +2076,8 @@
   "date": "2026-11-16"
  },
  "/ghiduri/arbori-cu-colorit-de-toamna": {
-  "hash": "730415c7c1715ba2b708f2bdb5af06cad64e6fc3",
-  "date": "2026-11-16"
+  "hash": "b000c95b7eedac0063578c26d53f5ba8dad8da23",
+  "date": "2026-11-28"
  },
  "/ghiduri/arbori-meliferi-pentru-albine": {
   "hash": "e640c4157e48b1e9e9654a75446cf17367f8364c",
@@ -2144,115 +2144,115 @@
   "date": "2026-10-19"
  },
  "/products/albizia-julibrissin": {
-  "hash": "792c4c8c57cd38720226cb681cc33f6aba6dbf11",
+  "hash": "e474fc689f2baf07b2a1ec62d14947dfa250a4b7",
   "date": "2026-11-28"
  },
  "/products/albizia-julibrissin-multitulpina": {
-  "hash": "8088348934b52281fe468a043e63bb57af0139eb",
+  "hash": "48412d1defa6134732463668c95a82607c3f3eb2",
   "date": "2026-11-28"
  },
  "/products/alun-corylus-avellana": {
-  "hash": "2d8e90f84b2a8c838c97c3fa1b35e902f79ec6c5",
+  "hash": "e7be61e34e36eeb98843e9b162204c17b19cb8f8",
   "date": "2026-11-28"
  },
  "/products/alun-turcesc-corylus-colurna": {
-  "hash": "6c10aeb7ddc24bd2e03a6a69c55e38d3cefbc9b2",
+  "hash": "89a6fb62064e645b0a37ebffdb30e82e74e1c59e",
   "date": "2026-11-28"
  },
  "/products/amelanchier-arbore": {
-  "hash": "b5dceedb1b63d1a2733b987bf2b125611ace475a",
+  "hash": "9ef25f98a2a911e8eb818939b65ae2610111e073",
   "date": "2026-11-28"
  },
  "/products/arborele-batista-davidia-involucrata": {
-  "hash": "88064ff334bbe960bfb11124ed753cdefd6d5f63",
-  "date": "2026-11-13"
+  "hash": "0a1b12c27929176b4740ae39b678b618c41fa37d",
+  "date": "2026-11-28"
  },
  "/products/arborele-de-cafea-gymnocladus-dioica": {
-  "hash": "f2925a079dcc5f69f33de4fa73f88fa6b11bb669",
+  "hash": "45c531cdde0bb9dbca413844e8ffcc3407b3ba45",
   "date": "2026-11-28"
  },
  "/products/arborele-iudei-cercis-siliquastrum": {
-  "hash": "b280c6509c28313d897081e8bb1a20e0cf6ad999",
+  "hash": "b272f49214e64095fd1b4ca2d4503a31fdf6dd63",
   "date": "2026-11-28"
  },
  "/products/arborele-lalea-liriodendron-tulipifera": {
-  "hash": "dccd8cc7d7d319fbc6ea4f61e45344c1526ac82d",
+  "hash": "e46c3ad3d894ca6f167ccbcb657aa1a1e8178f97",
   "date": "2026-11-28"
  },
  "/products/arin-alb-alnus-incana": {
-  "hash": "18a78b769f55b931f45dcde737f1c762ec457487",
+  "hash": "859198b2c23262b4649f3483d001053975fee2f7",
   "date": "2026-11-28"
  },
  "/products/arin-alnus-spaethii": {
-  "hash": "c0fe03027806f79b502d8ae6332f9117eea8faa8",
+  "hash": "c8b318eb71a7ec4d32cb6b5a5781670551eaa9bd",
   "date": "2026-11-28"
  },
  "/products/arin-italian-alnus-cordata": {
-  "hash": "dc0ead50a4d81eec2155891eeaee223bd9beddfb",
+  "hash": "b3a51d38aa4dbd9fa7fdb37ca64ec064c31dd698",
   "date": "2026-11-28"
  },
  "/products/arin-negru-alnus-glutinosa": {
-  "hash": "26cad8d28a7bffd93bb4be6d60f2a183b46dbecb",
+  "hash": "a5c361ad93b5e807532099cc896facbe0bf1be6c",
   "date": "2026-11-28"
  },
  "/products/artar-acer-platanoides": {
-  "hash": "a0a390a50e3f1d62d8105f229bcd8a33e8ea4072",
+  "hash": "cfdfd45700059b973113dd42b00b9050dcd34608",
   "date": "2026-11-28"
  },
  "/products/artar-acer-zoeschense-annae": {
-  "hash": "cf4057433805320a92af9dfa9d020f0af9c76503",
+  "hash": "0370a495f0588e15ccc00b94f3fa3a26bf2fb0a6",
   "date": "2026-11-28"
  },
  "/products/artar-argintiu-acer-saccharinum": {
-  "hash": "44f75cf5c8006f6ea8d3b2e86fa3669b1810cee6",
+  "hash": "691fbca889492ced9c435068226a71cc718a9320",
   "date": "2026-11-28"
  },
  "/products/artar-crimson-king-acer-platanoides": {
-  "hash": "d2e3d9216d32c90d9f937deda774a931a58d4dd8",
+  "hash": "7a8bfe906a18a88de1c7b3bc728c8000aaa459a3",
   "date": "2026-11-28"
  },
  "/products/artar-cu-scoarta-de-hartie-acer-griseum": {
-  "hash": "0f709920d732a85954f72d9155ab50520057bd94",
+  "hash": "afb8d4da767369b15170bdb8b090adf50d6b7d15",
   "date": "2026-11-28"
  },
  "/products/artar-de-montpellier-acer-monspessulanum": {
-  "hash": "c5b7ff10a1ec9071e6419a402373ee783449eff8",
+  "hash": "14df61c2b0fc7b0fa58739b0ff369eb917fe7353",
   "date": "2026-11-28"
  },
  "/products/artar-freeman-acer-freemanii": {
-  "hash": "8f9e1c072be53466d4c8c2c5ff36144c98c6c3f5",
+  "hash": "24dc7e62e434b67bd3b785b02aadec786963522a",
   "date": "2026-11-28"
  },
  "/products/artar-ginnala-acer-tataricum": {
-  "hash": "0c4f7ca6854a7121ea04e7417b138e474ff89188",
-  "date": "2026-11-16"
+  "hash": "9cc38ee0011e426512569d43700f24874a1713ce",
+  "date": "2026-11-28"
  },
  "/products/artar-japonez-acer-palmatum": {
-  "hash": "91721691c93e3267bd57154454656d58b290e453",
+  "hash": "34ed62c07110c3b079d7004b3f2e398d56e5ec53",
   "date": "2026-11-28"
  },
  "/products/artar-negundo-flamingo": {
-  "hash": "5d7c877e2c1fa61779c9b2e5bb91678ad90d512d",
+  "hash": "0ce27925632959765bf7c061efd9024d00dde75b",
   "date": "2026-11-28"
  },
  "/products/artar-pacific-sunset-norwegian-sunset": {
-  "hash": "ccaf9258aedba99edb88ce9e71f8e64e8ae18e74",
-  "date": "2026-11-16"
+  "hash": "b3add0cb47cf51c68b2d79857cfaac3228ffedd5",
+  "date": "2026-11-28"
  },
  "/products/artar-rosu-acer-rubrum": {
-  "hash": "c3e4a08feaeaf8979c0163abdc010f5d31094fbf",
+  "hash": "66eb529f454091dae24a5b9d5dfbb3a553132814",
   "date": "2026-11-28"
  },
  "/products/artar-scoarta-de-sarpe-acer-grosseri": {
-  "hash": "975ab3eeb0c75972ab8cfa4a9931f203b7f1f420",
+  "hash": "fdda1e02d8b2611dac904c84d6ea836f6071808c",
   "date": "2026-11-28"
  },
  "/products/artar-trilobat-acer-buergerianum": {
-  "hash": "f92a21b8cfbd2b7a36e80cda35c62f238fbd00ba",
-  "date": "2026-11-13"
+  "hash": "e5ea2a698f7f12331483b0c1735edff5bc0dbee3",
+  "date": "2026-11-28"
  },
  "/products/astilbe": {
-  "hash": "690df1a92de3a3ed130994c1bae59aa81c7a325a",
+  "hash": "b784e7edbeb476d274412f84332493edc9c2824d",
   "date": "2026-11-28"
  },
  "/products/bambus": {
@@ -2260,7 +2260,7 @@
   "date": "2026-10-19"
  },
  "/products/bambus-sacru-nandina-domestica": {
-  "hash": "beb379c0c3bb05e3d3799952b657dacc99f93f3f",
+  "hash": "ebed26805dd887f2480743ba61267aed542d2d22",
   "date": "2026-11-28"
  },
  "/products/bonsai": {
@@ -2268,11 +2268,11 @@
   "date": "2026-10-19"
  },
  "/products/brad-chinezesc-cunninghamia-lanceolata": {
-  "hash": "94777852cb255cdfff048165b7ce3cfb9091c8c0",
+  "hash": "ecd88fd65efdaf41d7ace2d1df68335c08bbd8bc",
   "date": "2026-11-28"
  },
  "/products/brad-fraser-abies-fraseri": {
-  "hash": "875dfdf05d6fb2da08278ff7f16e91ce226551a1",
+  "hash": "19198a580e5b2d62ea3fa8da036b4d9774dcc330",
   "date": "2026-11-28"
  },
  "/products/bujor-paeonia": {
@@ -2280,15 +2280,15 @@
   "date": "2026-10-19"
  },
  "/products/calin-viburnum": {
-  "hash": "0dce1efa7138ec0c28a55eea2f35e4f8be2fc0d8",
+  "hash": "4de8ab7d5667a9fba39b8f4172a1d50c1b80b119",
   "date": "2026-11-28"
  },
  "/products/calycanthus-floridus": {
-  "hash": "253d0e4941ca792ab12936867b6e0fcfacc1e66f",
+  "hash": "5d20caa00b4dcc177513751a775a9cd9fc55bc57",
   "date": "2026-11-28"
  },
  "/products/camassia-leichtlinii": {
-  "hash": "77c0382e3bbe7ea2c983742c13dcb766c337001c",
+  "hash": "33b85cefe653eddfb972620213b6b0aca1d57dda",
   "date": "2026-11-28"
  },
  "/products/carex-morrowii-ice-dance": {
@@ -2296,19 +2296,19 @@
   "date": "2026-10-19"
  },
  "/products/carpen-carpinus-betulus": {
-  "hash": "023b70f76df4c7f93d34bad00c8fd91df631a65e",
+  "hash": "7cf1bc38412e0b7095b0bba947648e0123f2a4b2",
   "date": "2026-11-28"
  },
  "/products/carpen-columnar-carpinus-betulus-fastigiata": {
-  "hash": "dddd46c53084bbd491415abdd4b2ec9e1eae7b98",
+  "hash": "bec2b9430159ada4d176b2a006c28854f9efcea2",
   "date": "2026-11-28"
  },
  "/products/carpen-japonez-carpinus-japonica": {
-  "hash": "b3fc8608b7e116ea61c91973a038d2f9779cd1f6",
+  "hash": "fc515de2cc58f11eb1c195c2d4f685ee9144a196",
   "date": "2026-11-28"
  },
  "/products/carpen-negru-ostrya-carpinifolia": {
-  "hash": "2f3c4b30aa3b7cd0cf3cd1fe1fd28b02f5b809be",
+  "hash": "d24347356271e91bf7195f699b307cd95bd6a663",
   "date": "2026-11-28"
  },
  "/products/caryopteris-clandonensis": {
@@ -2316,39 +2316,39 @@
   "date": "2026-10-19"
  },
  "/products/castan-comestibil-castanea-sativa": {
-  "hash": "162b6a298a7a5932d5305d0cc021f13922c76b11",
+  "hash": "2d7374cc07924f57aee711ce334a5b38b878a215",
   "date": "2026-11-28"
  },
  "/products/castan-salbatic-aesculus-hippocastanum": {
-  "hash": "fde19b26c7f128bae7a7f0d6df87e43627fe5ff7",
+  "hash": "aca0de681882be8a2588bb3f036262f7042b91c0",
   "date": "2026-11-28"
  },
  "/products/catalpa-bignonioides": {
-  "hash": "e0d4947bd66f1962275e4980fbd6f3047716fe62",
+  "hash": "074d5c262100cee0b166f644aae277e88d4ff379",
   "date": "2026-11-28"
  },
  "/products/cedru-albastru-cedrus-atlantica-glauca": {
-  "hash": "fa212d2bd2af389452e4a57d4a5b0c2625ac4818",
+  "hash": "a4b9e2984979f7e486c73f9346c7482f5c4b9898",
   "date": "2026-11-28"
  },
  "/products/cedru-japonez-cryptomeria-japonica": {
-  "hash": "8be6cdb8fb169487251ab3c684dad15cc2405c5c",
+  "hash": "63d8ce41d7e5012e9f62a362f5394c5e4926f67a",
   "date": "2026-11-28"
  },
  "/products/cer-quercus-cerris": {
-  "hash": "f8655984e3069175ce8ab9244bbc8382763ab1a3",
+  "hash": "ba805ccda72c87a90804242a4cc01747597053fe",
   "date": "2026-11-28"
  },
  "/products/cercidiphyllum-japonicum": {
-  "hash": "e12a83c15788ba5bbed98b30ce80542cc27f53c9",
+  "hash": "57d93a78a5f7c7217cf58bea0d32b5beb90dc68a",
   "date": "2026-11-28"
  },
  "/products/cercis-canadensis": {
-  "hash": "ece1a0ebb6802a4cac17d3a33e7f3e64227e9e4e",
+  "hash": "941c047db3ec315d39c30cfacf3876acd1b9ecd4",
   "date": "2026-11-28"
  },
  "/products/chimonanthus-praecox": {
-  "hash": "617bced4978e79d253b3213950885f549f62522d",
+  "hash": "11f83c0fbc1d4002c9da6c311ad631fb75a42002",
   "date": "2026-11-28"
  },
  "/products/chiparos-italian-cupressus-sempervirens": {
@@ -2356,11 +2356,11 @@
   "date": "2026-10-19"
  },
  "/products/chiparos-lawson-chamaecyparis-lawsoniana": {
-  "hash": "3830fd9e7f6a7650e712a7e796d6be700ce92db6",
+  "hash": "1bc469838a6798db2c29f46746c806d4f2f12637",
   "date": "2026-11-28"
  },
  "/products/chiparos-leyland": {
-  "hash": "0e72bbf39d797a5d2fc5fb1ff90ea783802d2556",
+  "hash": "05cbcb5ba76ae1743862c404d65a3e6ae8193ac6",
   "date": "2026-11-28"
  },
  "/products/cimisir-buxus-sempervirens": {
@@ -2368,39 +2368,39 @@
   "date": "2026-10-19"
  },
  "/products/cires-japonez-prunus-serrulata": {
-  "hash": "3557b8211293c77cc74a0257ce28dd5115bdaff9",
+  "hash": "48e8c96b87d324b795ec895855cec18d7c6ca1ca",
   "date": "2026-11-28"
  },
  "/products/cires-japonez-royal-burgundy-prunus-serrulata": {
-  "hash": "845b4d57f9925ca00fc8698b290dd203fec76349",
+  "hash": "1b11a0e56759e572353839da6f538fab94eee26f",
   "date": "2026-11-28"
  },
  "/products/cires-prunus-avium": {
-  "hash": "bb5334aef3042e410aba80d625a48be86c4aa674",
+  "hash": "d107f5ed2ef54ec0614eda16429dbf35986a5519",
   "date": "2026-11-28"
  },
  "/products/cladrastis-kentukea": {
-  "hash": "023186d53dacffcc11d9a182713f046417f3b385",
+  "hash": "98a92840697eeda78526cbd7926ded1a4bbb702a",
   "date": "2026-11-28"
  },
  "/products/clerodendrum-trichotomum": {
-  "hash": "6910a39c8e83a9a4474705a074d2daa0cef27afe",
+  "hash": "96bb676338bce55be3b7b15df00ffeb1d452b431",
   "date": "2026-11-28"
  },
  "/products/clocotis-staphylea-pinnata": {
-  "hash": "538851381dc4b628c086a5e73421bc7850a84489",
+  "hash": "7ee0266558eb2e5749a410951156e42438ab5936",
   "date": "2026-11-28"
  },
  "/products/corn-american-cornus-florida": {
-  "hash": "336cf12b59702a45ab3ef5f48e3a844e5e06e57d",
+  "hash": "89227b4ad91ee597c1d6765b2c910f5acc8dc852",
   "date": "2026-11-28"
  },
  "/products/corn-cornus-mas": {
-  "hash": "10d2ce754ce2e4e69e365b2b7442e509ed1d3354",
+  "hash": "57efd0a1a07aa804cfd1296a280d7be884b97bbb",
   "date": "2026-11-28"
  },
  "/products/corn-japonez-cornus-kousa": {
-  "hash": "d7970d6be9ee1999eeb73aa799a07dc91c5db593",
+  "hash": "9d1dddaf6b629f7ba13d1004dc270339e370e8eb",
   "date": "2026-11-28"
  },
  "/products/crin-de-zi-hemerocallis": {
@@ -2412,27 +2412,27 @@
   "date": "2026-10-19"
  },
  "/products/dafin-laurus-nobilis": {
-  "hash": "6b59aebaeee3bda7854f030022d96efda08773b5",
+  "hash": "303bfb3847a3f273a8bc1bfd807e0f4729c4dcd6",
   "date": "2026-11-28"
  },
  "/products/dud-alb-morus-alba": {
-  "hash": "0441aaccd6dd104d0254bddfce77a9ca74768c9e",
+  "hash": "6170e883c298e8920fcebb54e79789357e66eba4",
   "date": "2026-11-28"
  },
  "/products/eucalipt-eucalyptus-gunnii": {
-  "hash": "077027c21067288e4893fa5caebf391895c3e402",
+  "hash": "02b83ec1c77a12db5be473396b12c1c52560cd73",
   "date": "2026-11-28"
  },
  "/products/eucommia-ulmoides": {
-  "hash": "dbc0b911d0cdb98c0f80125b0802106e0f276d75",
+  "hash": "c4b7259cbd5b9eea56070a218e0611dd17e93a3e",
   "date": "2026-11-28"
  },
  "/products/euptelea-pleiosperma": {
-  "hash": "12844288b8b4e57acbed134002e220e9967cd090",
+  "hash": "6f81040255b0340a09664beb73af3b24fdb8054a",
   "date": "2026-11-28"
  },
  "/products/fag-fagus-sylvatica": {
-  "hash": "8ddd0e45330464553886a1e0968b1a7137398cda",
+  "hash": "f443f145b4fa1fbedc714a75138920ed5dab195f",
   "date": "2026-11-28"
  },
  "/products/festuca-glauca": {
@@ -2440,7 +2440,7 @@
   "date": "2026-10-19"
  },
  "/products/fistic-chinezesc-pistacia-chinensis": {
-  "hash": "0a777db37c27287d1be99a34f88a35f42ba270b7",
+  "hash": "714d586d0cd47a11120286b43dc20ea25292e919",
   "date": "2026-11-28"
  },
  "/products/forsythia-intermedia": {
@@ -2448,23 +2448,23 @@
   "date": "2026-10-19"
  },
  "/products/frasin-american-fraxinus-americana": {
-  "hash": "959762cfb435cf8c4b18dd347f462993cc6027fb",
+  "hash": "ee5536e729fbe162411a1daf22a403cb7b2173c7",
   "date": "2026-11-28"
  },
  "/products/frasin-comun-fraxinus-excelsior": {
-  "hash": "25253265204e13abd5e3999bafb420dcf4710d1a",
+  "hash": "2aaca341f99dbca764cfa6dc991f3b4846f824bc",
   "date": "2026-11-28"
  },
  "/products/frasin-cu-flori-fraxinus-ornus": {
-  "hash": "ff183ce2c443cfc6b5ec32991dffe3033dea9b8c",
+  "hash": "1602f9e1740c7f3a0fffa6e77c85319190e44592",
   "date": "2026-11-28"
  },
  "/products/frasin-pennsylvanica-summit": {
-  "hash": "cec3ad243258f275f7795fc17d7e93609145705f",
+  "hash": "f2ba8a74cdc5dcdd02d1ad939e55e7189431782c",
   "date": "2026-11-28"
  },
  "/products/frasin-raywood-fraxinus-angustifolia": {
-  "hash": "5a4e5f3492d8a0a4cd95cc2d621fe940157c7958",
+  "hash": "ab601f54f7fd17ba9d2e4a62e060b037a3896aa5",
   "date": "2026-11-28"
  },
  "/products/gaura-lindheimeri": {
@@ -2476,23 +2476,23 @@
   "date": "2026-10-19"
  },
  "/products/ginkgo-biloba": {
-  "hash": "d20f62f022c06126d7acad32d1f531968646599b",
+  "hash": "8f429ecd65732a21e911b8239bb11fee86422610",
   "date": "2026-11-28"
  },
  "/products/gladita-gleditsia-triacanthos": {
-  "hash": "d717cb6f8a6408952245468aeb19a6d0944df197",
+  "hash": "565e52ee79b042911d11a624a38221751c576397",
   "date": "2026-11-28"
  },
  "/products/gorun-quercus-petraea": {
-  "hash": "5e753b08e781ed93365442b57bfdaf9fd2f490fa",
+  "hash": "363c401cfa1300fdc5681083f136af1a0f8b32cf",
   "date": "2026-11-28"
  },
  "/products/halesia-carolina": {
-  "hash": "7cdc5f21ba91229dfa7218f3dc3eacaa7e97e290",
+  "hash": "5c314ec54670e1065ed798ace9552d113127b2a2",
   "date": "2026-11-28"
  },
  "/products/heptacodium-miconioides": {
-  "hash": "8c05121f04d382c45ae6c6b167bf8a961a782cf1",
+  "hash": "9f49fc2c544b4d87734af8be850322a513c6bf12",
   "date": "2026-11-28"
  },
  "/products/heuchera": {
@@ -2500,11 +2500,11 @@
   "date": "2026-10-19"
  },
  "/products/hibiscus-syriacus": {
-  "hash": "a5c2ec5504723829009a61244666dea400d99496",
+  "hash": "896cc4781ce0b72804fd8c490cc0989cac9688c7",
   "date": "2026-11-28"
  },
  "/products/hickory-carya-ovata": {
-  "hash": "23a9d9cbde4f56f3abc3f3853239fd767d3d6d3d",
+  "hash": "3b6328422330821ad52425de441d281a23fb1c9d",
   "date": "2026-11-28"
  },
  "/products/hortensie-hydrangea": {
@@ -2520,7 +2520,7 @@
   "date": "2026-10-19"
  },
  "/products/idesia-polycarpa": {
-  "hash": "b7fd80ebe87bb138ceb0314c6994b50b9bfbdf79",
+  "hash": "376dc163b04fe12d5bbaf2c367f4da4a4421c09d",
   "date": "2026-11-28"
  },
  "/products/iedera-hedera-helix": {
@@ -2532,7 +2532,7 @@
   "date": "2026-10-19"
  },
  "/products/ilex-aquifolium": {
-  "hash": "05dd975f7667e7b523e9c3d9354640a8bbcacecf",
+  "hash": "c433239f830fe8098482b4e57aef57c41ac64a4d",
   "date": "2026-11-28"
  },
  "/products/imperata-cylindrica-red-baron": {
@@ -2540,7 +2540,7 @@
   "date": "2026-10-19"
  },
  "/products/jugastru-acer-campestre": {
-  "hash": "94be9160636ac57a4da0119dd634282ca7824326",
+  "hash": "5bc19c0ebfdd9914291f65a64935a6cde17bc94d",
   "date": "2026-11-28"
  },
  "/products/kerria-japonica": {
@@ -2552,23 +2552,23 @@
   "date": "2026-10-19"
  },
  "/products/koelreuteria-paniculata": {
-  "hash": "7d9b89c4d63ec6d990f109fbdb28c723fe1f5367",
+  "hash": "6487575590168e7f99cc664e3f16d7426ff74320",
   "date": "2026-11-28"
  },
  "/products/lagerstroemia-indica": {
-  "hash": "072d7bea78867ead8b415e9f272d945478ef0916",
+  "hash": "07dc865c503949323fbfa200062a6c02942c87b8",
   "date": "2026-11-28"
  },
  "/products/larice-japonez-larix-kaempferi": {
-  "hash": "940acc63b8b08d1739ec0321f451d4ab4477320b",
-  "date": "2026-11-13"
+  "hash": "3fd470a4ee7006f48766b5cafe252e6cfcee1895",
+  "date": "2026-11-28"
  },
  "/products/larice-larix-decidua": {
   "hash": "939a35a4257f6d835fc6abd95f953bd6c6b9470c",
   "date": "2026-10-19"
  },
  "/products/laurocerasus-prunus-laurocerasus": {
-  "hash": "ef4de99869dae4a634b8416978e853afc82b6c0b",
+  "hash": "8b778320977b4aeba41ffaf42c730d12c1e050f8",
   "date": "2026-11-28"
  },
  "/products/lavanda-lavandula-angustifolia": {
@@ -2576,7 +2576,7 @@
   "date": "2026-10-19"
  },
  "/products/lemn-cainesc-ligustrum": {
-  "hash": "eab610e6973f8175db7f6db322069e697f028f22",
+  "hash": "1966ebbd9989d258b32586f5d89620aa3ebe09b4",
   "date": "2026-11-28"
  },
  "/products/liliac-syringa-vulgaris": {
@@ -2584,11 +2584,11 @@
   "date": "2026-10-19"
  },
  "/products/lindera-benzoin": {
-  "hash": "fe482843f82a8081e6638b3ae0af63cd085a7edf",
+  "hash": "47f6375bb7edbabe87a8919ff7292d9960971f57",
   "date": "2026-11-28"
  },
  "/products/liquidambar-styraciflua": {
-  "hash": "d57aa5213c1e6a62d41e8028112e40253a8ec9c5",
+  "hash": "0a32ef5be62cc9f14d8c8cc8f4b5ce88f7d94810",
   "date": "2026-11-28"
  },
  "/products/lonicera-nitida": {
@@ -2596,91 +2596,91 @@
   "date": "2026-10-19"
  },
  "/products/maclura-pomifera": {
-  "hash": "a4922e9ea61272ede59b58c90b23639503a51d7e",
+  "hash": "d898c88c23d3149ec30b6cf79997b9a854cf4cd8",
   "date": "2026-11-28"
  },
  "/products/magnolia-grandiflora": {
-  "hash": "302512db9f4062fdd7b85212ddb6b983a08529e4",
+  "hash": "619fe2d2c57a20c79e00a5618d0a5c50ef7d3147",
   "date": "2026-11-28"
  },
  "/products/magnolia-kobus": {
-  "hash": "bfa3d46955972f26d3718f9730b23c6c4a422ff8",
+  "hash": "bb7d332999c09bac77ab49f1090e0706b9479495",
   "date": "2026-11-28"
  },
  "/products/magnolia-soulangeana": {
-  "hash": "3ea1a1e1e4bc0ffa7d535f9a5ca7d5bd29208923",
+  "hash": "8f38f5feae1258f38158a9b693bf86ada9d4b10d",
   "date": "2026-11-28"
  },
  "/products/magnolia-susan": {
-  "hash": "40f6b734c9aa7d5767d685a789776b1f29fe4879",
+  "hash": "dc48ca362165fa19e16ece7ce3e6ec9c0a27d6cb",
   "date": "2026-11-28"
  },
  "/products/magnolie-stelata-magnolia-stellata": {
-  "hash": "2e04187281e0af736ec01e0fc688def4e03955ed",
+  "hash": "dbcc5f5ecb5282e1f2e5dca34812b025b064ea3e",
   "date": "2026-11-28"
  },
  "/products/magnolii-americane-magnolia-acuminata": {
-  "hash": "847702a4216045f705527b02deb4a9c6de5291ec",
+  "hash": "908183ae7645e7ee90528774fccba3f82547803f",
   "date": "2026-11-28"
  },
  "/products/mahonia-media-charity": {
-  "hash": "53e80fa9e6cd5db382e4987590370719f635bd8c",
+  "hash": "1949172cd135f4bcffac1dd61b4acbdd439ef8b1",
   "date": "2026-11-28"
  },
  "/products/malin-prunus-padus": {
-  "hash": "3f36808e29e025f05bb34859aec665eadfbdf62d",
+  "hash": "8a290c1305cdc0f954a903209e80adc2bda0624c",
   "date": "2026-11-28"
  },
  "/products/mar-decorativ-malus-floribunda": {
-  "hash": "8582c089fd250d5951f0de81137d2113b4bfe043",
+  "hash": "dda6e1e71c252eab8a236381373776fffa82841d",
   "date": "2026-11-28"
  },
  "/products/mar-pom-fructifer-malus-domestica": {
-  "hash": "888a28d1b74ca66d1588eb87a5c3293543df4301",
+  "hash": "b67f98767eaf9b0d6b39419d6a573fbe62bbe61d",
   "date": "2026-11-28"
  },
  "/products/maslin-olea-europaea": {
-  "hash": "f53e8bb211236d09057f6a5a312284810d82f9da",
+  "hash": "dbf47e9068cecd957406279a951c43287730a5ae",
   "date": "2026-11-28"
  },
  "/products/mesteacan-betula-pendula": {
-  "hash": "58447adb5ac791d1db0e178180436e1c0060ef8b",
+  "hash": "625c48fa2561a8086a0fd7f4baac5e45e7f4d11f",
   "date": "2026-11-28"
  },
  "/products/mesteacan-chinezesc-betula-albosinensis-fascination": {
-  "hash": "78378622c62bd544bee56d2fd394928e1cee07d4",
+  "hash": "263ebefed09980b3ae743f6f9c295bff91f8df43",
   "date": "2026-11-28"
  },
  "/products/mesteacan-de-hartie-betula-papyrifera": {
-  "hash": "874c2dd15e53b9a61179038432366fb49bccd44d",
+  "hash": "c51b4665cbfc47253c6b791776d8b780e1ff8f99",
   "date": "2026-11-28"
  },
  "/products/mesteacan-de-rau-betula-nigra": {
-  "hash": "2d7c6000a306f96792bdacadd4174a9eca6c176a",
+  "hash": "238668819f4ddacd0aa6e3963b36cd00e7f59eb9",
   "date": "2026-11-28"
  },
  "/products/mesteacan-erman-betula-ermanii": {
-  "hash": "41517c079cf5a68a780e7242b374f64fe886c63b",
+  "hash": "a7d1c252674d5b9668733cd80abd0d89f51f8253",
   "date": "2026-11-28"
  },
  "/products/mesteacan-himalaya-betula-utilis-doorenbos": {
-  "hash": "3e574a18fb7c0937e8dd4d577c98f17b79127da4",
+  "hash": "018ead9f511f3e62f12f3fff54869a4ffc6ba9a5",
   "date": "2026-11-28"
  },
  "/products/mesteacan-pufos-betula-pubescens": {
-  "hash": "13f7988de40583362c30dba7aef0083448688059",
+  "hash": "56561bb9ecac4e4d129283d30a4bf310d0993ed6",
   "date": "2026-11-28"
  },
  "/products/metasequoia-glyptostroboides": {
-  "hash": "8e4c54239f762752de7d933a214a368322c1001b",
+  "hash": "7ce280a476b79d7682f6bbfb717cc0985ff1cfd8",
   "date": "2026-11-28"
  },
  "/products/migdal-prunus-dulcis": {
-  "hash": "f568dbf404da95db45b26e815102f7c1b602a7a0",
+  "hash": "41df39ee300467b9b5fff1ff9b143221a322ba48",
   "date": "2026-11-28"
  },
  "/products/mimoza-acacia-dealbata": {
-  "hash": "2de61f041face79f8eb39a2e422cd9cfdb7aca9f",
+  "hash": "a65bb8bca071f2a4e1af36de0012fc5e41aa1594",
   "date": "2026-11-28"
  },
  "/products/molid-albastru-picea-pungens-glauca": {
@@ -2696,11 +2696,11 @@
   "date": "2026-10-19"
  },
  "/products/nuc-juglans-regia": {
-  "hash": "6a47912ab35d034cbbde7cbb5ba151088bef2b7d",
+  "hash": "90930bb5c7be5e07e1c2a0c927f06f4d233c8f8a",
   "date": "2026-11-28"
  },
  "/products/nuc-negru-juglans-nigra": {
-  "hash": "73f5ffca40034291449459ae9b5c83fda2d30725",
+  "hash": "3fdb171cbedbca943759f4c55be8e99624db69dc",
   "date": "2026-11-28"
  },
  "/products/ophiopogon-japonicus": {
@@ -2712,7 +2712,7 @@
   "date": "2026-10-19"
  },
  "/products/paducel-decorativ-crataegus": {
-  "hash": "af1d601a58331abba665f25a2768c16d93f92b95",
+  "hash": "2786ef16fec14ce7ddbfbc714b0846408d8767ef",
   "date": "2026-11-28"
  },
  "/products/palmier-trachycarpus-fortunei": {
@@ -2720,23 +2720,23 @@
   "date": "2026-10-19"
  },
  "/products/paltin-de-munte-acer-pseudoplatanus": {
-  "hash": "2606afa3528fb2531e99b47c700adf62139866dd",
+  "hash": "cdf50fcbe809850d54e89148c1f8c45f616da0c9",
   "date": "2026-11-28"
  },
  "/products/par-decorativ-pyrus-calleryana-chanticleer": {
-  "hash": "4953eeeec2ac460dba04af65114c124cfd87e903",
+  "hash": "112beaee472e8f8ca5da4e32ca298489e80d4f9f",
   "date": "2026-11-28"
  },
  "/products/par-pyrus-communis": {
-  "hash": "f60197fccbfc238a0c1e6d3b257bb26bae3e56ed",
+  "hash": "6afb78b2bf020de554ac3eda8e7a14d7aad0b09d",
   "date": "2026-11-28"
  },
  "/products/par-pyrus-salicifolia-pendula": {
-  "hash": "fdae91adc55e43ec6f53eb6ab560e11f97f353f0",
+  "hash": "65f577af8cd206c4317046c4e6d538173c022adb",
   "date": "2026-11-28"
  },
  "/products/parrotia-persica": {
-  "hash": "77e4a1d1395b1de613211e313ee2cd0f0d630cc3",
+  "hash": "fce91df8b8b8f0ce80dd1724ba32c8e91b4ac6e0",
   "date": "2026-11-28"
  },
  "/products/pennisetum-alopecuroides": {
@@ -2744,15 +2744,15 @@
   "date": "2026-10-19"
  },
  "/products/phellodendron-amurense": {
-  "hash": "3399315da27b6a88b6fe8d083801dd4a6101ebaa",
+  "hash": "c79bab23872f6817d997465bff13841f8eb9a6ca",
   "date": "2026-11-28"
  },
  "/products/photinia-red-robin": {
-  "hash": "5476ed9c3ace631d3efde2dc44841070fcc9994d",
+  "hash": "c6ceef0ab79fb53b0791a70ff52fbb31550978d2",
   "date": "2026-11-28"
  },
  "/products/physocarpus-opulifolius-diabolo": {
-  "hash": "da9d8ffce628daa260bd8edd6cfcec7097612667",
+  "hash": "7846e0c88e772c5a87a2322034a5fa9203efeef9",
   "date": "2026-11-28"
  },
  "/products/physostegia-virginiana-alba": {
@@ -2760,11 +2760,11 @@
   "date": "2026-10-19"
  },
  "/products/pin-de-himalaya-pinus-wallichiana": {
-  "hash": "610d916e2fa38a9d9ea5a27115e566364f7c972d",
+  "hash": "bf60e88d7a8d1e28c28a2fe1945b2054e74c7815",
   "date": "2026-11-28"
  },
  "/products/pin-de-italia-pinus-pinea": {
-  "hash": "0148090afdb25a5dba5987406333e43b1a00a06f",
+  "hash": "f68eaf7c83690fca55687b4887129775f9a8b6cd",
   "date": "2026-11-28"
  },
  "/products/pin-mugo-pe-tulpina": {
@@ -2780,43 +2780,43 @@
   "date": "2026-10-19"
  },
  "/products/pin-negru-pinus-nigra": {
-  "hash": "f897db104c712f1115f35d7c0d336ce9b10b6a88",
+  "hash": "f76668ea5de95ffe75506af82ab860f87d5e46b9",
   "date": "2026-11-28"
  },
  "/products/pin-silvestru-pinus-sylvestris": {
-  "hash": "4d78b615f4dd9f583680b0f9950f7e45a7efea72",
+  "hash": "89a180f10850e6a5608d40c0b8e9a0eccb894a40",
   "date": "2026-11-28"
  },
  "/products/pin-strob-columnar-pinus-strobus-fastigiata": {
-  "hash": "fa6a91888f7dd0d2bc8c1f0f39274ef3302bdeee",
+  "hash": "48f1da6efc5ef6d9344c0ac4c32e15bb0f014905",
   "date": "2026-11-28"
  },
  "/products/pin-umbrela-japonez-sciadopitys-verticillata": {
-  "hash": "3c95b184b9296dafa4d55bf99fe5bca349f73814",
+  "hash": "ed15a8f1a7d9b45f4fce769241d905fffffb8b67",
   "date": "2026-11-28"
  },
  "/products/piper-de-sichuan-zanthoxylum-simulans": {
-  "hash": "8853a0f6226dbe849a27a20c733b7517086c0ba7",
+  "hash": "b993f4c968dd1b4228d60b70f5438738050728ee",
   "date": "2026-11-28"
  },
  "/products/platan-platanus-acerifolia": {
-  "hash": "d08cea76730582be22081ac9c46985af4f38e8ac",
+  "hash": "2359fe049b3bd2a1c2a39be2132b5ebbbeb43861",
   "date": "2026-11-28"
  },
  "/products/plop-alb-populus-alba": {
-  "hash": "4ae936aa6ca0f665867088a004bb9da7c2f6d89e",
+  "hash": "5bfdad1cc34c088c147f476b35f37cd2b52bb4e2",
   "date": "2026-11-28"
  },
  "/products/plop-canadian-robusta": {
-  "hash": "7afcc2a717fa65bc43f4f14ba603a2b4b6997115",
+  "hash": "a1d173c58eef17cc989d3d1c227c96150d8fc8c2",
   "date": "2026-11-28"
  },
  "/products/plop-piramidal-populus-nigra-italica": {
-  "hash": "0709dce8c4bc9c245ff0ae7ffd0a03758d6c5c25",
+  "hash": "c98c74decf0bf9737a35034079a5b8ceb7f9e5ac",
   "date": "2026-11-28"
  },
  "/products/plop-tremurator-populus-tremula": {
-  "hash": "1ee999e2107b84b896c00be7f63dafc76c7bc502",
+  "hash": "d47e6b3c9c590dcd618279c8850e85b01fd73953",
   "date": "2026-11-28"
  },
  "/products/potentilla-fruticosa": {
@@ -2824,67 +2824,67 @@
   "date": "2026-10-19"
  },
  "/products/prun-prunus-domestica": {
-  "hash": "6e2c540b58d30ca579198c9ddfbd3442cbdd189b",
+  "hash": "c041cf5e7991920c42ee916260db2a5109230c45",
   "date": "2026-11-28"
  },
  "/products/prun-rosu-prunus-cerasifera-pissardii": {
-  "hash": "6f7e1072793799c7e64191483ad6c00227246d40",
+  "hash": "65ace3f33c0f1f4cc93c63a419dc124a8fdca181",
   "date": "2026-11-28"
  },
  "/products/prunus-virginiana-canada-red": {
-  "hash": "33d897964a7c44da2b86dda93780ddd7f8941dd7",
-  "date": "2026-11-13"
+  "hash": "7246601a0dd5fba9858f41effe419dc33f09d14d",
+  "date": "2026-11-28"
  },
  "/products/pterocarya-fraxinifolia": {
-  "hash": "f3af435772bc688edf40709e43ce881c962f72cf",
-  "date": "2026-11-13"
+  "hash": "3e370cfa24aaf381ea14aefe97bc0f21f1e469c4",
+  "date": "2026-11-28"
  },
  "/products/pyracantha-red-column": {
   "hash": "07f9b675b0efe4530221f21ffc366503c8d0ddc1",
   "date": "2026-10-19"
  },
  "/products/salba-moale-euonymus-europaeus": {
-  "hash": "242d54cb050d800be33b37eebbef3b1d9e4aa337",
+  "hash": "4fcf2ed47dbb1c353e3ec648073f6f278f013e4b",
   "date": "2026-11-28"
  },
  "/products/salcam-globular-robinia-umbraculifera": {
-  "hash": "952643f07dba6cd62e69d6a5417040fe0359e966",
+  "hash": "1594791a666c72a8af3a76b0d70de0cc23292b2f",
   "date": "2026-11-28"
  },
  "/products/salcam-japonez-styphnolobium-japonicum": {
-  "hash": "a88d62d4a3940f47de60d914e1e9e3ca1df0b5dd",
+  "hash": "3d19d55ebf9b3e43827ef65e00e4303200a25203",
   "date": "2026-11-28"
  },
  "/products/salcam-robinia-pseudoacacia": {
-  "hash": "18bb9434c3ef5c1d739087551b5e62498d236d76",
+  "hash": "d4b58fcf62305606289ea6d04cdae33739672bb4",
   "date": "2026-11-28"
  },
  "/products/salcie-alba-salix-alba": {
-  "hash": "5d0aabea159518866514d4cddaa0ebf1f59a115f",
+  "hash": "7c42eaf66859e4a359078be88bdf298349d824f7",
   "date": "2026-11-28"
  },
  "/products/salcie-capreasca-salix-caprea": {
-  "hash": "8d977cee67a945337f724695e638e1bf2a5d2de5",
+  "hash": "f535503e334c94f026bdd3e9e29240106e5a30a2",
   "date": "2026-11-28"
  },
  "/products/salcie-pletoasa-salix-chrysocoma": {
-  "hash": "b66dd19c4db91e2a07c4f2079b89a33c44bd6132",
+  "hash": "a6be5b7362c14f19ea263f6009168ba816fc9744",
   "date": "2026-11-28"
  },
  "/products/salcie-salix-pentandra": {
-  "hash": "574e7cf1dcfa5d6f86c10f6a60b6398e6f4f8253",
-  "date": "2026-11-13"
+  "hash": "006fa9ba16330a28d57a6b22a5c62c02a413ee5e",
+  "date": "2026-11-28"
  },
  "/products/salcioara-sempervirescenta-elaeagnus-ebbingei": {
-  "hash": "d9d4e078562401209cbae96fed3bb11378e96f3c",
+  "hash": "886f693a1fb9af7ba685f93fbfbcea2c30c3c155",
   "date": "2026-11-28"
  },
  "/products/sambovina-celtis": {
-  "hash": "78d92c2524687367b2fe5c37833c033d75a3acea",
+  "hash": "e7ac19f0fba81a858553b6b24c8bf00305352411",
   "date": "2026-11-28"
  },
  "/products/sanger-decorativ-cornus-alba-sanguinea": {
-  "hash": "93fbae0f397ef59614d7f0d5a21248dc42f6eee4",
+  "hash": "367e145368886ed6684f4eff6fe31b39b6c68966",
   "date": "2026-11-28"
  },
  "/products/santolina-chamaecyparissus": {
@@ -2892,7 +2892,7 @@
   "date": "2026-10-19"
  },
  "/products/scorus-sorbus": {
-  "hash": "98832f2793986b69ed057fd1bbca76f2364b1b35",
+  "hash": "0a051053bcd805f0801b0ac267590e2abd6f58ab",
   "date": "2026-11-28"
  },
  "/products/sedum-angelina": {
@@ -2928,43 +2928,43 @@
   "date": "2026-10-19"
  },
  "/products/stejar-de-mlastina-quercus-palustris": {
-  "hash": "835e69cf77ac914af80fd2638ee1c18404612195",
+  "hash": "b5a276344cc681e78ea0124e48c3e712be17dd8a",
   "date": "2026-11-28"
  },
  "/products/stejar-de-pluta-quercus-suber": {
-  "hash": "90a0c795f6fcd20b816689c1d7a97baafb577e95",
+  "hash": "8246f91bd085fe8e23fdee2fcb17498b52c71b76",
   "date": "2026-11-28"
  },
  "/products/stejar-pufos-quercus-pubescens": {
-  "hash": "3173c017b79c7762f06535fce977d7ee9ea7387c",
+  "hash": "25286104d86f3904b559a7cd834cc4b541e4d364",
   "date": "2026-11-28"
  },
  "/products/stejar-quercus-macrocarpa": {
-  "hash": "0cb55733b38e6bc00ec875b7ccc446791f882f0e",
+  "hash": "f75d258cd9adce4153155ebc1c2f702d8ab17407",
   "date": "2026-11-28"
  },
  "/products/stejar-quercus-robur": {
-  "hash": "0185df0753b17f430711207df9d0a177b1e50e61",
+  "hash": "e3b40a17895b4c035a9614b32f53211441c259a0",
   "date": "2026-11-28"
  },
  "/products/stejar-rosu-quercus-rubra": {
-  "hash": "d3c426fb76ee74107ddcaf0eb293d4465cc3f9ce",
+  "hash": "f8b12458995c8ab2d1fdb5b902ee62133f3fee8b",
   "date": "2026-11-28"
  },
  "/products/stejar-stacojiu-quercus-coccinea": {
-  "hash": "e19e705cb4f17c2f973a96607ba58711c743defd",
+  "hash": "f11925e3d82b8add1d2ba373c60a81e853bdacf2",
   "date": "2026-11-28"
  },
  "/products/stejar-verde-quercus-ilex": {
-  "hash": "6c5e5515c7e1723546f16d80759c82b3f95f0758",
+  "hash": "02bbd2c7851a0cdf6b33da52fb09518b38dc3b22",
   "date": "2026-11-28"
  },
  "/products/stejari-asiatici-quercus-acutissima": {
-  "hash": "c056d292e00e2640c562e6b2cd89cefb7fd064f9",
+  "hash": "3ec68359f7fc06af579a63cd2808d4021ec5bdf6",
   "date": "2026-11-28"
  },
  "/products/styrax-japonicus": {
-  "hash": "27ddb39b1ecbbb621c6e34a8fb5b6d63c85bb639",
+  "hash": "5554fec621f732722f85360293d7ea3ee8751119",
   "date": "2026-11-28"
  },
  "/products/symphoricarpos-albus": {
@@ -2972,35 +2972,35 @@
   "date": "2026-10-19"
  },
  "/products/tamarix-gallica": {
-  "hash": "1881e42f9aa184e4cfe251f491709762a56b4b63",
+  "hash": "9633d9925a664b52976df480d0383b0baa58a597",
   "date": "2026-11-28"
  },
  "/products/tei-argintiu-tilia-tomentosa": {
-  "hash": "26dd86e136e67cc58b7458eeef24a9f6c3f1e933",
+  "hash": "9eff43b7c719d81c45b332795fdc32aacec2d866",
   "date": "2026-11-28"
  },
  "/products/tei-cu-frunza-mare-tilia-platyphyllos": {
-  "hash": "e18ec47eab0efa32e5e19a9a8ef43dd516033402",
+  "hash": "2d82bbe98f98a6f899732e2d9115a02588a76781",
   "date": "2026-11-28"
  },
  "/products/tei-mongol-tilia-mongolica": {
-  "hash": "5538a1b0cf0db416ba56ba303eeeecf28899afea",
+  "hash": "375d70a86ebac63d814e150095a62fe59718a8c8",
   "date": "2026-11-28"
  },
  "/products/tei-olandez-tilia-europaea": {
-  "hash": "928bf915b832c794772f2b3d0747053142843077",
+  "hash": "c1ec29d2d67c3fe1103e03f87bb5bd2fc8e3844f",
   "date": "2026-11-28"
  },
  "/products/tei-pucios-tilia-cordata": {
-  "hash": "19c32df0f25779168a33eaad55e279a396fd2bf7",
+  "hash": "241901c4ba295f9ac3662855d2e66b08cf8ef7a1",
   "date": "2026-11-28"
  },
  "/products/tetradium-daniellii": {
-  "hash": "f06eedc1b2a8ca4eb88303e35e5e11a41bccb89e",
+  "hash": "5e276eaadbaff610cc643a2e2be6ce9601548dcc",
   "date": "2026-11-28"
  },
  "/products/tisa-taxus-baccata": {
-  "hash": "87893e025f1c81f7cfef75c53c94c0a7c262451e",
+  "hash": "724bce025bb5058e9c078c49ae6bdc71f048cfa7",
   "date": "2026-11-28"
  },
  "/products/trandafir-pe-tulpina-rosa": {
@@ -3012,11 +3012,11 @@
   "date": "2026-10-19"
  },
  "/products/tuia-brabant-thuja-occidentalis-brabant": {
-  "hash": "c8a5164d363ed4b806226ae84bdb491fd1ff4069",
+  "hash": "da700b25f6dce40dd9abf449dddb52161f77f9a9",
   "date": "2026-11-28"
  },
  "/products/tuia-gigantica-thuja-plicata": {
-  "hash": "38c549857c3c1d47f97ce6eb5da0bcf865552a71",
+  "hash": "92a58791eb632e6fed5e1baeea2422f5965cc0f6",
   "date": "2026-11-28"
  },
  "/products/tuia-orientala-platycladus-orientalis": {
@@ -3024,15 +3024,15 @@
   "date": "2026-10-19"
  },
  "/products/tuia-smaragd": {
-  "hash": "4a8974bad3836dd94a218d69e95e2d2e3a6c3831",
+  "hash": "70e5d6ac762dc19567615ec9fcad81d61906ec62",
   "date": "2026-11-28"
  },
  "/products/tupelo-nyssa-sylvatica": {
-  "hash": "0bb67f85b719fb0a8ca827cc1f8154b1669e9b4d",
+  "hash": "8bfe97383a08bed6e87bf269327c306514aa1314",
   "date": "2026-11-28"
  },
  "/products/ulm-ulmus": {
-  "hash": "ef0f618d0f0eb00680a6884e7768c48edc9ff834",
+  "hash": "e2554dc2d396950423fbd0d0d475931f7eed8d86",
   "date": "2026-11-28"
  },
  "/products/viola-panseluta": {
@@ -3040,11 +3040,11 @@
   "date": "2026-10-19"
  },
  "/products/visin-globular-prunus-eminens-umbraculifera": {
-  "hash": "893271ffa580fc11c7d16c9294ec75fc1222cee8",
+  "hash": "17dc95689a4f89ee0b04ec520a97974b6c4588cc",
   "date": "2026-11-28"
  },
  "/products/zelkova-serrata": {
-  "hash": "5d0a06753b46563c90f57c4932714c08bad13286",
+  "hash": "1647fb2aa68eed93386343d556191cc2cefbc44b",
   "date": "2026-11-28"
  }
 }

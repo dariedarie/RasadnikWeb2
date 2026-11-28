@@ -1959,6 +1959,710 @@
         "soil": "Diverse tipuri de sol",
         "hardiness": "Rezistentă la ger până la -25°C"
       }
+    },
+    "164": {
+      "name": "Brad Fraser (Abies fraseri)",
+      "description": "Bradul Fraser (Abies fraseri) din Munții Apalași are coroana conică deasă, regulată, și ace moi, parfumate, care nu cad ușor. Exemplare mari pentru parcuri și grădini de reprezentare.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "165": {
+      "name": "Arțar cu scoarță de șarpe (Acer grosseri, Acer rufinerve)",
+      "description": "Arțarii cu scoarță de șarpe (Acer grosseri, Acer rufinerve, Acer conspicuum 'Red Flamingo') au scoarța verde dungată cu alb și colorit de toamnă portocaliu-roșu. În ofertă și Acer carpinifolium, arțarul cu frunze de carpen.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol umed, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "166": {
+      "name": "Arțar de Montpellier (Acer monspessulanum)",
+      "description": "Arțarul de Montpellier (Acer monspessulanum) este un arțar mediteranean cu frunze mici, trilobate, foarte rezistent la secetă, căldură și soluri calcaroase. Un excelent „arbore climatic” pentru orașe.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol uscat, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "167": {
+      "name": "Castan sălbatic (Aesculus hippocastanum, Aesculus × carnea)",
+      "description": "Castanul sălbatic (Aesculus hippocastanum) este arborele clasic de parc, cu „lumânări” de flori albe în mai și coroană largă, umbroasă. Aesculus × carnea 'Briotii' are flori roșii, rămâne mai mic și este mai puțin atacat de molia minieră.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol fertil, bine drenat",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "168": {
+      "name": "Arin alb (Alnus incana)",
+      "description": "Arinul alb (Alnus incana) este un arbore pionier extrem de rezistent, care fixează azotul și crește și pe soluri sărace sau umede. Soiul 'Aurea' are frunze galben-aurii și amenți portocalii iarna.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -40°C"
+      }
+    },
+    "169": {
+      "name": "Mesteacăn Erman (Betula ermanii)",
+      "description": "Mesteacănul Erman (Betula ermanii) din nord-estul Asiei are scoarța crem-rozalie care se exfoliază în foițe subțiri și colorit de toamnă galben-auriu. 'Holland' este o selecție cu scoarță deosebit de decorativă.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "170": {
+      "name": "Mesteacăn de hârtie (Betula papyrifera)",
+      "description": "Mesteacănul de hârtie (Betula papyrifera) din America de Nord are scoarța albă ca zăpada, care se exfoliază ca hârtia, frunze mai mari decât mesteacănul european și colorit galben-auriu toamna.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -40°C"
+      }
+    },
+    "171": {
+      "name": "Camassia (Camassia leichtlinii 'Caerulea')",
+      "description": "Camassia (Camassia leichtlinii 'Caerulea') este o plantă perenă cu bulb, cu flori albastre în formă de stea pe tije de 60–90 cm, în mai–iunie. Ideală pentru pajiști naturale și margini de apă.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol umed, fertil",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "172": {
+      "name": "Cedru albastru al Atlasului (Cedrus atlantica 'Glauca')",
+      "description": "Cedrul albastru al Atlasului (Cedrus atlantica 'Glauca') are ace albastru-argintii și o coroană largă, etajată. Un solitar de prestigiu pentru parcuri și grădini mari, rezistent la secetă după înrădăcinare.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "173": {
+      "name": "Chiparos de Lawson (Chamaecyparis lawsoniana)",
+      "description": "Chiparosul de Lawson 'Ivonne' (Chamaecyparis lawsoniana) are frunziș solzos galben-auriu, moale, și formă conică îngustă. Disponibil ca exemplare solitare mari, de 4–4,5 m.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol umed, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "174": {
+      "name": "Lemn galben american (Cladrastis kentukea)",
+      "description": "Lemnul galben american (Cladrastis kentukea) înflorește în iunie cu ciorchini albi, parfumați, asemănători glicinei, iar toamna devine galben-auriu. Un arbore rar și elegant de parc, de talie medie.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "175": {
+      "name": "Corn japonez (Cornus kousa)",
+      "description": "Cornul japonez (Cornus kousa) este acoperit în iunie de flori albe în formă de stea, iar toamna are fructe comestibile asemănătoare căpșunilor și frunziș roșu. Cornus kousa var. chinensis are flori mai mari; disponibil cu tulpină și multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "176": {
+      "name": "Corn (Cornus mas, Cornus officinalis)",
+      "description": "Cornul (Cornus mas) înflorește cu flori mici galbene încă din februarie–martie, înainte de înfrunzire, și dă fructe roșii comestibile pentru gem și sucuri. În ofertă și cornul japonez (Cornus officinalis), cu tulpină și multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare redusă",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "177": {
+      "name": "Alun (Corylus avellana)",
+      "description": "Alunul (Corylus avellana) este disponibil cu tulpină, multitulpină și ca arbust, inclusiv soiurile decorative 'Purple Umbrella', 'Scooter' și 'Red Majestic', cu ramuri răsucite și frunze roșii.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "178": {
+      "name": "Cedru japonez (Cryptomeria japonica)",
+      "description": "Cedrul japonez (Cryptomeria japonica) este un conifer conic cu ace moi și scoarță roșiatică fibroasă, care iarna capătă nuanțe bronz. Exemplare mari, ramificate de la bază.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "179": {
+      "name": "Brad chinezesc (Cunninghamia lanceolata)",
+      "description": "Bradul chinezesc (Cunninghamia lanceolata) este un conifer exotic cu ace lucioase, lanceolate, și coroană conică. O specie rară pentru parcuri și colecții, disponibilă ca exemplare mari cu tulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -18°C"
+      }
+    },
+    "180": {
+      "name": "Sălcioară sempervirescentă (Elaeagnus × ebbingei)",
+      "description": "Sălcioara sempervirescentă (Elaeagnus × ebbingei) are frunze pieloase cu reversul argintiu și flori parfumate în octombrie–noiembrie. Rezistentă la vânt și sare; disponibilă ca arbust, cu tulpină, multitulpină, spalier, sferă și gard viu gata format.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare redusă",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -18°C"
+      }
+    },
+    "181": {
+      "name": "Eucalipt (Eucalyptus gunnii)",
+      "description": "Eucaliptul (Eucalyptus gunnii) este cea mai rezistentă specie de eucalipt, sempervirescent, cu frunze albastru-argintii, aromate, și creștere rapidă. Disponibil cu tulpină, în container.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -15°C"
+      }
+    },
+    "182": {
+      "name": "Arborele de cafea din Kentucky (Gymnocladus dioica)",
+      "description": "Arborele de cafea din Kentucky (Gymnocladus dioica) are frunze uriașe, dublu penate, înfrunzește târziu și are o siluetă de iarnă spectaculoasă. Foarte rezistent la secetă și la condițiile urbane.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "183": {
+      "name": "Lemn câinesc (Ligustrum vulgare, Ligustrum japonicum)",
+      "description": "Lemnul câinesc (Ligustrum vulgare) este un arbust autohton foarte rezistent pentru garduri vii, iar Ligustrum japonicum este un arbore sempervirescent cu frunze lucioase, pe tulpină, pentru terase și grădini mediteraneene.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "184": {
+      "name": "Lindera (Lindera benzoin)",
+      "description": "Lindera (Lindera benzoin) înflorește cu flori mici galbene la începutul primăverii, are frunze aromate și colorit de toamnă galben-auriu. O specie rară, disponibilă cu tulpină, în container.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "185": {
+      "name": "Maclura (Maclura pomifera)",
+      "description": "Maclura (Maclura pomifera) este un arbore extrem de rezistent la secetă și căldură, cu frunze lucioase, colorit galben-auriu toamna și fructe mari, verzi, zbârcite. Istoric folosit pentru garduri vii impenetrabile.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "186": {
+      "name": "Magnolii americane (Magnolia acuminata, M. tripetala, M. virginiana)",
+      "description": "Magnolii americane: Magnolia acuminata (magnolia castravete) este un arbore înalt, foarte rezistent, M. tripetala are frunze uriașe de până la 50 cm, iar M. virginiana are flori crem, parfumate, vara.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol umed, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "187": {
+      "name": "Tupelo (Nyssa sylvatica)",
+      "description": "Tupelo (Nyssa sylvatica) are unul dintre cele mai spectaculoase colorite de toamnă: frunzele devin roșu-aprins, portocalii și purpurii. Tolerează și solurile umede.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "188": {
+      "name": "Pin de Italia și pin de Alep (Pinus pinea, Pinus halepensis)",
+      "description": "Pinul de Italia (Pinus pinea), cu coroana caracteristică în formă de umbrelă și semințe comestibile, și pinul de Alep (Pinus halepensis), extrem de rezistent la secetă. Pini mediteraneeni pentru regiuni calde și litoral.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol uscat, bine drenat",
+        "hardiness": "Rezistentă la ger până la -15°C"
+      }
+    },
+    "189": {
+      "name": "Pin strob columnar (Pinus strobus 'Fastigiata')",
+      "description": "Pinul strob columnar (Pinus strobus 'Fastigiata') are coroană îngustă, erectă, și ace lungi, moi, verde-albăstrui. Un accent vertical elegant pentru grădini și parcuri.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "190": {
+      "name": "Plop alb și plop cenușiu (Populus alba, Populus × canescens)",
+      "description": "Plopul alb (Populus alba) și plopul cenușiu (Populus × canescens) au frunze cu reversul alb-argintiu și cresc repede. Soiurile 'Raket', 'De Moffart' și 'Witte van Haamstede' pentru aliniamente și perdele de protecție.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "191": {
+      "name": "Migdal (Prunus dulcis)",
+      "description": "Migdalul (Prunus dulcis) înflorește printre primii primăvara, cu flori roz-albe înainte de înfrunzire, și dă migdale comestibile. Exemplare cu tulpină, în container, pentru locuri calde și însorite.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol uscat, bine drenat",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "192": {
+      "name": "Vișin globular (Prunus × eminens 'Umbraculifera')",
+      "description": "Vișinul globular (Prunus × eminens 'Umbraculifera') are o coroană deasă, natural rotundă, pe tulpină, și flori albe în aprilie. Rămâne mic, ideal pentru străzi înguste și grădini mici.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "193": {
+      "name": "Stejari asiatici (Quercus acutissima, Quercus dentata)",
+      "description": "Stejari asiatici: Quercus acutissima are frunze lucioase asemănătoare castanului comestibil și colorit de toamnă auriu-brun, iar Quercus dentata are frunze uriașe, de până la 30 cm. Specii rare pentru parcuri și arboretumuri.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "194": {
+      "name": "Stejar stacojiu (Quercus coccinea, Quercus shumardii)",
+      "description": "Stejarul stacojiu (Quercus coccinea) are unul dintre cele mai intense colorite roșii de toamnă dintre stejari. Stejarul Shumard (Quercus shumardii) este asemănător, dar tolerează mai bine solurile calcaroase și seceta.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "195": {
+      "name": "Stejar verde (Quercus ilex)",
+      "description": "Stejarul verde (Quercus ilex) este un stejar mediteranean sempervirescent, cu frunze pieloase verde-închis, rezistent la secetă, vânt și sare. Se poate modela prin tăieri; disponibil cu tulpină și multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare redusă",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -15°C"
+      }
+    },
+    "196": {
+      "name": "Stejar de plută (Quercus suber)",
+      "description": "Stejarul de plută (Quercus suber) este un stejar mediteranean sempervirescent, cu scoarță groasă, moale, de plută. Un arbore impresionant și longeviv pentru regiuni calde, rezistent la secetă.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -12°C"
+      }
+    },
+    "197": {
+      "name": "Salcie căprească (Salix caprea)",
+      "description": "Salcia căprească (Salix caprea) este acoperită în martie de mâțișori argintii, apoi galben-aurii – una dintre cele mai importante plante melifere timpurii. Arbore pionier rezistent pentru grădini naturale și parcuri.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "198": {
+      "name": "Pin umbrelă japonez (Sciadopitys verticillata)",
+      "description": "Pinul umbrelă japonez (Sciadopitys verticillata) are ace lucioase, groase, dispuse în verticile ca spițele unei umbrele. Un conifer exclusivist, cu creștere lentă; disponibil ca exemplare solitare de 80–250 cm.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "199": {
+      "name": "Tamarix (Tamarix gallica)",
+      "description": "Tamarixul (Tamarix gallica) are frunziș fin, ca de pene, și nori de flori roz vara. Extrem de rezistent la sare, vânt și secetă – ideal pentru litoral și locuri expuse.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "200": {
+      "name": "Tuia 'Brabant' (Thuja occidentalis 'Brabant')",
+      "description": "Tuia 'Brabant' (Thuja occidentalis 'Brabant') este tuia cu cea mai rapidă creștere pentru garduri vii – până la 30–40 cm pe an, formă conică largă, verde și iarna. Disponibilă în exemplare mari și solitari de până la 4,5 m.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "201": {
+      "name": "Tuia gigantică (Thuja plicata)",
+      "description": "Tuia gigantică (Thuja plicata) are ramuri lucioase, aromate, și creștere rapidă; soiurile 'Martin' și 'Gelderland' sunt excelente pentru garduri vii înalte și exemplare solitare. Tolerează umbra și tunderile mai bine decât alte tuia.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "202": {
+      "name": "Tei mongol (Tilia mongolica)",
+      "description": "Teiul mongol (Tilia mongolica 'Buda') are frunze mici, adânc dințate, coroană compactă și colorit galben-auriu toamna. Un tei de talie mai mică pentru străzi, piețe și grădini; melifer.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "203": {
+      "name": "Mimoză (Acacia dealbata, Acacia pravissima)",
+      "description": "Mimoza (Acacia dealbata) înflorește la sfârșitul iernii cu pompoane galbene, parfumate, pe fondul frunzișului sempervirescent argintiu, penat. Acacia pravissima are frunzulițe triunghiulare și ramuri curgătoare. Exemplare mari multitulpină pentru climat blând.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -10°C"
+      }
+    },
+    "204": {
+      "name": "Arțar cu scoarță de hârtie (Acer griseum)",
+      "description": "Arțarul cu scoarță de hârtie (Acer griseum) are scoarța de culoarea scorțișoarei, care se exfoliază în foițe subțiri, și colorit de toamnă roșu-aprins. Unul dintre cei mai frumoși arțari mici; multitulpină, în container.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "205": {
+      "name": "Calycanthus (Calycanthus floridus)",
+      "description": "Calycanthus (Calycanthus floridus) înflorește din mai până în iulie cu flori roșu-închis, parfumate, cu aromă de căpșuni și condimente. Scoarță aromată și colorit galben-auriu toamna; multitulpină, cu balot.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "206": {
+      "name": "Hickory (Carya ovata)",
+      "description": "Hickory (Carya ovata) are o scoarță spectaculoasă, care se desprinde în fâșii lungi, nuci comestibile și colorit de toamnă galben-auriu. Un arbore rar și longeviv pentru parcuri; multitulpină, cu balot.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Sol fertil, bine drenat",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "207": {
+      "name": "Chimonanthus / Floare de iarnă (Chimonanthus praecox)",
+      "description": "Chimonanthus (Chimonanthus praecox) înflorește în mijlocul iernii, din decembrie până în februarie, cu flori galben-pal, extrem de parfumate, pe ramuri goale. Multitulpină, cu balot, pentru intrări și terase.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "208": {
+      "name": "Clerodendrum (Clerodendrum trichotomum)",
+      "description": "Clerodendrum (Clerodendrum trichotomum) înflorește în august–septembrie cu flori albe parfumate, urmate de bace turcoaz în caliciu roșu. Un accent spectaculos la sfârșitul sezonului; multitulpină, cu balot.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "209": {
+      "name": "Sânger decorativ (Cornus alba, Cornus sanguinea)",
+      "description": "Sânger decorativ: Cornus alba 'Aurea' are frunze galben-aurii și ramuri roșii iarna, iar Cornus sanguinea 'Midwinter Fire' are lăstari portocaliu-roșii ca flacăra. Exemplare multitulpină foarte rezistente, pentru culoare iarna.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "210": {
+      "name": "Corn american (Cornus florida, C. alternifolia, C. wilsoniana)",
+      "description": "Cornul american (Cornus florida) este acoperit primăvara de bractee albe mari, iar toamna are frunziș roșu. În ofertă și cornul pagodă (Cornus alternifolia), cu ramuri etajate, și Cornus wilsoniana. Exemplare multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "211": {
+      "name": "Eucommia (Eucommia ulmoides)",
+      "description": "Arborele de cauciuc (Eucommia ulmoides) este singurul arbore de climat temperat care conține latex – o frunză ruptă rămâne unită prin fire elastice. Frunze lucioase, rezistență la condiții urbane și secetă; multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "212": {
+      "name": "Salbă moale (Euonymus europaeus)",
+      "description": "Salba moale (Euonymus europaeus) este un arbust autohton ale cărui capsule roz-roșii cu semințe portocalii și frunziș roșu decorează toamna. Excelentă pentru garduri vii naturale și grădini pentru păsări.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "213": {
+      "name": "Euptelea (Euptelea pleiosperma)",
+      "description": "Euptelea (Euptelea pleiosperma) este un arbore rar din China, care la începutul primăverii înflorește cu ciorchini de stamine roșii înainte de înfrunzire, iar frunzele tinere sunt roșiatice. O specie de colecție pentru parcuri și arboretumuri.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol fertil, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "214": {
+      "name": "Arborele clopoțel (Halesia carolina)",
+      "description": "Arborele clopoțel (Halesia carolina) poartă în aprilie–mai nenumărate flori albe, pendente, în formă de clopoțel, de-a lungul ramurilor. Un arbore mic, elegant, pentru grădini și parcuri; multitulpină, cu balot.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "215": {
+      "name": "Heptacodium (Heptacodium miconioides)",
+      "description": "Heptacodium (Heptacodium miconioides) înflorește în august–septembrie cu flori albe parfumate, urmate de calicii roșii decorative, iar scoarța se exfoliază în fâșii deschise la culoare. O sursă importantă de hrană târzie pentru albine și fluturi.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "216": {
+      "name": "Idesia (Idesia polycarpa)",
+      "description": "Idesia (Idesia polycarpa) are frunze mari, cordate, și flori parfumate, iar exemplarele femele poartă toamna și iarna ciorchini pendenți de bace roșu-aprins. Un arbore de parc rar, cu aspect exotic.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol fertil, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "217": {
+      "name": "Dafin (Laurus nobilis)",
+      "description": "Dafinul (Laurus nobilis) este o plantă mediteraneeană sempervirescentă, cu frunze aromate folosite drept condiment. Se modelează ușor; disponibil multitulpină, în container, pentru terase, curți și climat blând.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -12°C"
+      }
+    },
+    "218": {
+      "name": "Magnolie stelată (Magnolia stellata)",
+      "description": "Magnolia stelată (Magnolia stellata) este acoperită în martie–aprilie, înainte de înfrunzire, de flori albe parfumate, în formă de stea. O magnolie compactă pentru grădini mici, intrări și terase.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "219": {
+      "name": "Physocarpus 'Diabolo' (Physocarpus opulifolius)",
+      "description": "Physocarpus 'Diabolo' (Physocarpus opulifolius) are frunziș purpuriu-închis, aproape negru, și flori alb-rozalii în iunie. Foarte rezistent; disponibil ca exemplare mari multitulpină, de 2–3,5 m.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -35°C"
+      }
+    },
+    "220": {
+      "name": "Fistic chinezesc (Pistacia chinensis)",
+      "description": "Fisticul chinezesc (Pistacia chinensis) are frunze penate care toamna devin portocaliu-roșii ca flacăra. Foarte rezistent la secetă și căldură – un excelent arbore climatic pentru orașe.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "221": {
+      "name": "Stejar pufos (Quercus pubescens)",
+      "description": "Stejarul pufos (Quercus pubescens) este un stejar autohton al zonelor calde și uscate din sud-estul Europei, cu frunze tinere pufoase. Un excelent arbore climatic pentru terenuri uscate și calcaroase; multitulpină.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin",
+        "watering": "Udare redusă",
+        "soil": "Sol uscat, bine drenat",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "222": {
+      "name": "Clocotiș (Staphylea pinnata)",
+      "description": "Clocotișul (Staphylea pinnata) înflorește în mai cu ciorchini albi, parfumați, pendenți, urmați de fructe neobișnuite, umflate ca niște bășici. Un arbust autohton, rar întâlnit, pentru grădini naturale.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "223": {
+      "name": "Styrax japonez (Styrax japonicus)",
+      "description": "Styraxul japonez (Styrax japonicus) poartă în iunie nenumărate flori albe, parfumate, în formă de clopoțel, care atârnă sub ramuri. Un arbore mic, elegant, pentru grădini și terase; multitulpină, cu balot.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare regulată",
+        "soil": "Sol acid până la neutru",
+        "hardiness": "Rezistentă la ger până la -25°C"
+      }
+    },
+    "224": {
+      "name": "Călin (Viburnum opulus, V. lantana, V. tinus, V. × bodnantense)",
+      "description": "Călin și alte viburnum: Viburnum opulus cu flori albe și bace roșii, soiul 'Roseum' cu flori albe sferice, dârmoxul (V. lantana), sempervirescentul V. tinus și V. × bodnantense 'Dawn', care înflorește roz iarna.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -30°C"
+      }
+    },
+    "225": {
+      "name": "Piper de Sichuan (Zanthoxylum simulans)",
+      "description": "Piperul de Sichuan (Zanthoxylum simulans) este un arbust sau arbore mic aromat, cu ramuri spinoase și fructe roșii folosite drept condiment. O specie neobișnuită pentru grădini comestibile și de colecție.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -20°C"
+      }
+    },
+    "226": {
+      "name": "Mahonia 'Charity' (Mahonia × media)",
+      "description": "Mahonia 'Charity' (Mahonia × media) este un arbust sempervirescent cu frunze asemănătoare ilexului și ciorchini erecți de flori galbene parfumate din noiembrie până în ianuarie. Excelentă pentru umbră și hrană de iarnă pentru bondari.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Semiumbră până la umbră",
+        "watering": "Udare moderată",
+        "soil": "Diverse tipuri de sol",
+        "hardiness": "Rezistentă la ger până la -15°C"
+      }
+    },
+    "227": {
+      "name": "Bambus sacru (Nandina domestica)",
+      "description": "Bambusul sacru (Nandina domestica) este un arbust sempervirescent cu frunziș fin, penat, care iarna devine roșu, cu flori albe vara și bace roșii toamna. Pentru grădini moderne, ghivece și terase.",
+      "details": {
+        "height": "Disponibil în toate înălțimile",
+        "sunlight": "Soare deplin până la semiumbră",
+        "watering": "Udare moderată",
+        "soil": "Sol bine drenat",
+        "hardiness": "Rezistentă la ger până la -15°C"
+      }
     }
   }
 }

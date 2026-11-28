@@ -2461,6 +2461,966 @@
       "permanent": true
     },
     {
+      "source": "/products/164",
+      "destination": "/products/brad-fraser-abies-fraseri",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/164",
+      "destination": "/en/products/brad-fraser-abies-fraseri",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/164",
+      "destination": "/de/products/brad-fraser-abies-fraseri",
+      "permanent": true
+    },
+    {
+      "source": "/products/165",
+      "destination": "/products/artar-scoarta-de-sarpe-acer-grosseri",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/165",
+      "destination": "/en/products/artar-scoarta-de-sarpe-acer-grosseri",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/165",
+      "destination": "/de/products/artar-scoarta-de-sarpe-acer-grosseri",
+      "permanent": true
+    },
+    {
+      "source": "/products/166",
+      "destination": "/products/artar-de-montpellier-acer-monspessulanum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/166",
+      "destination": "/en/products/artar-de-montpellier-acer-monspessulanum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/166",
+      "destination": "/de/products/artar-de-montpellier-acer-monspessulanum",
+      "permanent": true
+    },
+    {
+      "source": "/products/167",
+      "destination": "/products/castan-salbatic-aesculus-hippocastanum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/167",
+      "destination": "/en/products/castan-salbatic-aesculus-hippocastanum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/167",
+      "destination": "/de/products/castan-salbatic-aesculus-hippocastanum",
+      "permanent": true
+    },
+    {
+      "source": "/products/168",
+      "destination": "/products/arin-alb-alnus-incana",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/168",
+      "destination": "/en/products/arin-alb-alnus-incana",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/168",
+      "destination": "/de/products/arin-alb-alnus-incana",
+      "permanent": true
+    },
+    {
+      "source": "/products/169",
+      "destination": "/products/mesteacan-erman-betula-ermanii",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/169",
+      "destination": "/en/products/mesteacan-erman-betula-ermanii",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/169",
+      "destination": "/de/products/mesteacan-erman-betula-ermanii",
+      "permanent": true
+    },
+    {
+      "source": "/products/170",
+      "destination": "/products/mesteacan-de-hartie-betula-papyrifera",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/170",
+      "destination": "/en/products/mesteacan-de-hartie-betula-papyrifera",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/170",
+      "destination": "/de/products/mesteacan-de-hartie-betula-papyrifera",
+      "permanent": true
+    },
+    {
+      "source": "/products/171",
+      "destination": "/products/camassia-leichtlinii",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/171",
+      "destination": "/en/products/camassia-leichtlinii",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/171",
+      "destination": "/de/products/camassia-leichtlinii",
+      "permanent": true
+    },
+    {
+      "source": "/products/172",
+      "destination": "/products/cedru-albastru-cedrus-atlantica-glauca",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/172",
+      "destination": "/en/products/cedru-albastru-cedrus-atlantica-glauca",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/172",
+      "destination": "/de/products/cedru-albastru-cedrus-atlantica-glauca",
+      "permanent": true
+    },
+    {
+      "source": "/products/173",
+      "destination": "/products/chiparos-lawson-chamaecyparis-lawsoniana",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/173",
+      "destination": "/en/products/chiparos-lawson-chamaecyparis-lawsoniana",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/173",
+      "destination": "/de/products/chiparos-lawson-chamaecyparis-lawsoniana",
+      "permanent": true
+    },
+    {
+      "source": "/products/174",
+      "destination": "/products/cladrastis-kentukea",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/174",
+      "destination": "/en/products/cladrastis-kentukea",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/174",
+      "destination": "/de/products/cladrastis-kentukea",
+      "permanent": true
+    },
+    {
+      "source": "/products/175",
+      "destination": "/products/corn-japonez-cornus-kousa",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/175",
+      "destination": "/en/products/corn-japonez-cornus-kousa",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/175",
+      "destination": "/de/products/corn-japonez-cornus-kousa",
+      "permanent": true
+    },
+    {
+      "source": "/products/176",
+      "destination": "/products/corn-cornus-mas",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/176",
+      "destination": "/en/products/corn-cornus-mas",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/176",
+      "destination": "/de/products/corn-cornus-mas",
+      "permanent": true
+    },
+    {
+      "source": "/products/177",
+      "destination": "/products/alun-corylus-avellana",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/177",
+      "destination": "/en/products/alun-corylus-avellana",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/177",
+      "destination": "/de/products/alun-corylus-avellana",
+      "permanent": true
+    },
+    {
+      "source": "/products/178",
+      "destination": "/products/cedru-japonez-cryptomeria-japonica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/178",
+      "destination": "/en/products/cedru-japonez-cryptomeria-japonica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/178",
+      "destination": "/de/products/cedru-japonez-cryptomeria-japonica",
+      "permanent": true
+    },
+    {
+      "source": "/products/179",
+      "destination": "/products/brad-chinezesc-cunninghamia-lanceolata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/179",
+      "destination": "/en/products/brad-chinezesc-cunninghamia-lanceolata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/179",
+      "destination": "/de/products/brad-chinezesc-cunninghamia-lanceolata",
+      "permanent": true
+    },
+    {
+      "source": "/products/180",
+      "destination": "/products/salcioara-sempervirescenta-elaeagnus-ebbingei",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/180",
+      "destination": "/en/products/salcioara-sempervirescenta-elaeagnus-ebbingei",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/180",
+      "destination": "/de/products/salcioara-sempervirescenta-elaeagnus-ebbingei",
+      "permanent": true
+    },
+    {
+      "source": "/products/181",
+      "destination": "/products/eucalipt-eucalyptus-gunnii",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/181",
+      "destination": "/en/products/eucalipt-eucalyptus-gunnii",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/181",
+      "destination": "/de/products/eucalipt-eucalyptus-gunnii",
+      "permanent": true
+    },
+    {
+      "source": "/products/182",
+      "destination": "/products/arborele-de-cafea-gymnocladus-dioica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/182",
+      "destination": "/en/products/arborele-de-cafea-gymnocladus-dioica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/182",
+      "destination": "/de/products/arborele-de-cafea-gymnocladus-dioica",
+      "permanent": true
+    },
+    {
+      "source": "/products/183",
+      "destination": "/products/lemn-cainesc-ligustrum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/183",
+      "destination": "/en/products/lemn-cainesc-ligustrum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/183",
+      "destination": "/de/products/lemn-cainesc-ligustrum",
+      "permanent": true
+    },
+    {
+      "source": "/products/184",
+      "destination": "/products/lindera-benzoin",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/184",
+      "destination": "/en/products/lindera-benzoin",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/184",
+      "destination": "/de/products/lindera-benzoin",
+      "permanent": true
+    },
+    {
+      "source": "/products/185",
+      "destination": "/products/maclura-pomifera",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/185",
+      "destination": "/en/products/maclura-pomifera",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/185",
+      "destination": "/de/products/maclura-pomifera",
+      "permanent": true
+    },
+    {
+      "source": "/products/186",
+      "destination": "/products/magnolii-americane-magnolia-acuminata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/186",
+      "destination": "/en/products/magnolii-americane-magnolia-acuminata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/186",
+      "destination": "/de/products/magnolii-americane-magnolia-acuminata",
+      "permanent": true
+    },
+    {
+      "source": "/products/187",
+      "destination": "/products/tupelo-nyssa-sylvatica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/187",
+      "destination": "/en/products/tupelo-nyssa-sylvatica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/187",
+      "destination": "/de/products/tupelo-nyssa-sylvatica",
+      "permanent": true
+    },
+    {
+      "source": "/products/188",
+      "destination": "/products/pin-de-italia-pinus-pinea",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/188",
+      "destination": "/en/products/pin-de-italia-pinus-pinea",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/188",
+      "destination": "/de/products/pin-de-italia-pinus-pinea",
+      "permanent": true
+    },
+    {
+      "source": "/products/189",
+      "destination": "/products/pin-strob-columnar-pinus-strobus-fastigiata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/189",
+      "destination": "/en/products/pin-strob-columnar-pinus-strobus-fastigiata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/189",
+      "destination": "/de/products/pin-strob-columnar-pinus-strobus-fastigiata",
+      "permanent": true
+    },
+    {
+      "source": "/products/190",
+      "destination": "/products/plop-alb-populus-alba",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/190",
+      "destination": "/en/products/plop-alb-populus-alba",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/190",
+      "destination": "/de/products/plop-alb-populus-alba",
+      "permanent": true
+    },
+    {
+      "source": "/products/191",
+      "destination": "/products/migdal-prunus-dulcis",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/191",
+      "destination": "/en/products/migdal-prunus-dulcis",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/191",
+      "destination": "/de/products/migdal-prunus-dulcis",
+      "permanent": true
+    },
+    {
+      "source": "/products/192",
+      "destination": "/products/visin-globular-prunus-eminens-umbraculifera",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/192",
+      "destination": "/en/products/visin-globular-prunus-eminens-umbraculifera",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/192",
+      "destination": "/de/products/visin-globular-prunus-eminens-umbraculifera",
+      "permanent": true
+    },
+    {
+      "source": "/products/193",
+      "destination": "/products/stejari-asiatici-quercus-acutissima",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/193",
+      "destination": "/en/products/stejari-asiatici-quercus-acutissima",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/193",
+      "destination": "/de/products/stejari-asiatici-quercus-acutissima",
+      "permanent": true
+    },
+    {
+      "source": "/products/194",
+      "destination": "/products/stejar-stacojiu-quercus-coccinea",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/194",
+      "destination": "/en/products/stejar-stacojiu-quercus-coccinea",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/194",
+      "destination": "/de/products/stejar-stacojiu-quercus-coccinea",
+      "permanent": true
+    },
+    {
+      "source": "/products/195",
+      "destination": "/products/stejar-verde-quercus-ilex",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/195",
+      "destination": "/en/products/stejar-verde-quercus-ilex",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/195",
+      "destination": "/de/products/stejar-verde-quercus-ilex",
+      "permanent": true
+    },
+    {
+      "source": "/products/196",
+      "destination": "/products/stejar-de-pluta-quercus-suber",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/196",
+      "destination": "/en/products/stejar-de-pluta-quercus-suber",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/196",
+      "destination": "/de/products/stejar-de-pluta-quercus-suber",
+      "permanent": true
+    },
+    {
+      "source": "/products/197",
+      "destination": "/products/salcie-capreasca-salix-caprea",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/197",
+      "destination": "/en/products/salcie-capreasca-salix-caprea",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/197",
+      "destination": "/de/products/salcie-capreasca-salix-caprea",
+      "permanent": true
+    },
+    {
+      "source": "/products/198",
+      "destination": "/products/pin-umbrela-japonez-sciadopitys-verticillata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/198",
+      "destination": "/en/products/pin-umbrela-japonez-sciadopitys-verticillata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/198",
+      "destination": "/de/products/pin-umbrela-japonez-sciadopitys-verticillata",
+      "permanent": true
+    },
+    {
+      "source": "/products/199",
+      "destination": "/products/tamarix-gallica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/199",
+      "destination": "/en/products/tamarix-gallica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/199",
+      "destination": "/de/products/tamarix-gallica",
+      "permanent": true
+    },
+    {
+      "source": "/products/200",
+      "destination": "/products/tuia-brabant-thuja-occidentalis-brabant",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/200",
+      "destination": "/en/products/tuia-brabant-thuja-occidentalis-brabant",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/200",
+      "destination": "/de/products/tuia-brabant-thuja-occidentalis-brabant",
+      "permanent": true
+    },
+    {
+      "source": "/products/201",
+      "destination": "/products/tuia-gigantica-thuja-plicata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/201",
+      "destination": "/en/products/tuia-gigantica-thuja-plicata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/201",
+      "destination": "/de/products/tuia-gigantica-thuja-plicata",
+      "permanent": true
+    },
+    {
+      "source": "/products/202",
+      "destination": "/products/tei-mongol-tilia-mongolica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/202",
+      "destination": "/en/products/tei-mongol-tilia-mongolica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/202",
+      "destination": "/de/products/tei-mongol-tilia-mongolica",
+      "permanent": true
+    },
+    {
+      "source": "/products/203",
+      "destination": "/products/mimoza-acacia-dealbata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/203",
+      "destination": "/en/products/mimoza-acacia-dealbata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/203",
+      "destination": "/de/products/mimoza-acacia-dealbata",
+      "permanent": true
+    },
+    {
+      "source": "/products/204",
+      "destination": "/products/artar-cu-scoarta-de-hartie-acer-griseum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/204",
+      "destination": "/en/products/artar-cu-scoarta-de-hartie-acer-griseum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/204",
+      "destination": "/de/products/artar-cu-scoarta-de-hartie-acer-griseum",
+      "permanent": true
+    },
+    {
+      "source": "/products/205",
+      "destination": "/products/calycanthus-floridus",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/205",
+      "destination": "/en/products/calycanthus-floridus",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/205",
+      "destination": "/de/products/calycanthus-floridus",
+      "permanent": true
+    },
+    {
+      "source": "/products/206",
+      "destination": "/products/hickory-carya-ovata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/206",
+      "destination": "/en/products/hickory-carya-ovata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/206",
+      "destination": "/de/products/hickory-carya-ovata",
+      "permanent": true
+    },
+    {
+      "source": "/products/207",
+      "destination": "/products/chimonanthus-praecox",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/207",
+      "destination": "/en/products/chimonanthus-praecox",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/207",
+      "destination": "/de/products/chimonanthus-praecox",
+      "permanent": true
+    },
+    {
+      "source": "/products/208",
+      "destination": "/products/clerodendrum-trichotomum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/208",
+      "destination": "/en/products/clerodendrum-trichotomum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/208",
+      "destination": "/de/products/clerodendrum-trichotomum",
+      "permanent": true
+    },
+    {
+      "source": "/products/209",
+      "destination": "/products/sanger-decorativ-cornus-alba-sanguinea",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/209",
+      "destination": "/en/products/sanger-decorativ-cornus-alba-sanguinea",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/209",
+      "destination": "/de/products/sanger-decorativ-cornus-alba-sanguinea",
+      "permanent": true
+    },
+    {
+      "source": "/products/210",
+      "destination": "/products/corn-american-cornus-florida",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/210",
+      "destination": "/en/products/corn-american-cornus-florida",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/210",
+      "destination": "/de/products/corn-american-cornus-florida",
+      "permanent": true
+    },
+    {
+      "source": "/products/211",
+      "destination": "/products/eucommia-ulmoides",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/211",
+      "destination": "/en/products/eucommia-ulmoides",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/211",
+      "destination": "/de/products/eucommia-ulmoides",
+      "permanent": true
+    },
+    {
+      "source": "/products/212",
+      "destination": "/products/salba-moale-euonymus-europaeus",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/212",
+      "destination": "/en/products/salba-moale-euonymus-europaeus",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/212",
+      "destination": "/de/products/salba-moale-euonymus-europaeus",
+      "permanent": true
+    },
+    {
+      "source": "/products/213",
+      "destination": "/products/euptelea-pleiosperma",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/213",
+      "destination": "/en/products/euptelea-pleiosperma",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/213",
+      "destination": "/de/products/euptelea-pleiosperma",
+      "permanent": true
+    },
+    {
+      "source": "/products/214",
+      "destination": "/products/halesia-carolina",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/214",
+      "destination": "/en/products/halesia-carolina",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/214",
+      "destination": "/de/products/halesia-carolina",
+      "permanent": true
+    },
+    {
+      "source": "/products/215",
+      "destination": "/products/heptacodium-miconioides",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/215",
+      "destination": "/en/products/heptacodium-miconioides",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/215",
+      "destination": "/de/products/heptacodium-miconioides",
+      "permanent": true
+    },
+    {
+      "source": "/products/216",
+      "destination": "/products/idesia-polycarpa",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/216",
+      "destination": "/en/products/idesia-polycarpa",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/216",
+      "destination": "/de/products/idesia-polycarpa",
+      "permanent": true
+    },
+    {
+      "source": "/products/217",
+      "destination": "/products/dafin-laurus-nobilis",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/217",
+      "destination": "/en/products/dafin-laurus-nobilis",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/217",
+      "destination": "/de/products/dafin-laurus-nobilis",
+      "permanent": true
+    },
+    {
+      "source": "/products/218",
+      "destination": "/products/magnolie-stelata-magnolia-stellata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/218",
+      "destination": "/en/products/magnolie-stelata-magnolia-stellata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/218",
+      "destination": "/de/products/magnolie-stelata-magnolia-stellata",
+      "permanent": true
+    },
+    {
+      "source": "/products/219",
+      "destination": "/products/physocarpus-opulifolius-diabolo",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/219",
+      "destination": "/en/products/physocarpus-opulifolius-diabolo",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/219",
+      "destination": "/de/products/physocarpus-opulifolius-diabolo",
+      "permanent": true
+    },
+    {
+      "source": "/products/220",
+      "destination": "/products/fistic-chinezesc-pistacia-chinensis",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/220",
+      "destination": "/en/products/fistic-chinezesc-pistacia-chinensis",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/220",
+      "destination": "/de/products/fistic-chinezesc-pistacia-chinensis",
+      "permanent": true
+    },
+    {
+      "source": "/products/221",
+      "destination": "/products/stejar-pufos-quercus-pubescens",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/221",
+      "destination": "/en/products/stejar-pufos-quercus-pubescens",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/221",
+      "destination": "/de/products/stejar-pufos-quercus-pubescens",
+      "permanent": true
+    },
+    {
+      "source": "/products/222",
+      "destination": "/products/clocotis-staphylea-pinnata",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/222",
+      "destination": "/en/products/clocotis-staphylea-pinnata",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/222",
+      "destination": "/de/products/clocotis-staphylea-pinnata",
+      "permanent": true
+    },
+    {
+      "source": "/products/223",
+      "destination": "/products/styrax-japonicus",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/223",
+      "destination": "/en/products/styrax-japonicus",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/223",
+      "destination": "/de/products/styrax-japonicus",
+      "permanent": true
+    },
+    {
+      "source": "/products/224",
+      "destination": "/products/calin-viburnum",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/224",
+      "destination": "/en/products/calin-viburnum",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/224",
+      "destination": "/de/products/calin-viburnum",
+      "permanent": true
+    },
+    {
+      "source": "/products/225",
+      "destination": "/products/piper-de-sichuan-zanthoxylum-simulans",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/225",
+      "destination": "/en/products/piper-de-sichuan-zanthoxylum-simulans",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/225",
+      "destination": "/de/products/piper-de-sichuan-zanthoxylum-simulans",
+      "permanent": true
+    },
+    {
+      "source": "/products/226",
+      "destination": "/products/mahonia-media-charity",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/226",
+      "destination": "/en/products/mahonia-media-charity",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/226",
+      "destination": "/de/products/mahonia-media-charity",
+      "permanent": true
+    },
+    {
+      "source": "/products/227",
+      "destination": "/products/bambus-sacru-nandina-domestica",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/227",
+      "destination": "/en/products/bambus-sacru-nandina-domestica",
+      "permanent": true
+    },
+    {
+      "source": "/de/products/227",
+      "destination": "/de/products/bambus-sacru-nandina-domestica",
+      "permanent": true
+    },
+    {
       "source": "/plante-ornamentale-en-gros-timisoara",
       "destination": "/products",
       "permanent": true

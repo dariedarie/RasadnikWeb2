@@ -1955,6 +1955,710 @@
         "soil": "Various soil types",
         "hardiness": "Hardy to -25°C"
       }
+    },
+    "164": {
+      "name": "Fraser Fir (Abies fraseri)",
+      "description": "Fraser fir (Abies fraseri) from the Appalachian Mountains has a dense, regular conical crown and soft, fragrant needles that are held for a long time. Large specimens for parks and prestige gardens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "165": {
+      "name": "Snakebark Maple (Acer grosseri, Acer rufinerve)",
+      "description": "Snakebark maples (Acer grosseri, Acer rufinerve, Acer conspicuum 'Red Flamingo') have green bark striped with white and orange-red autumn colour. Also available: Acer carpinifolium, the hornbeam maple.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Moist, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "166": {
+      "name": "Montpellier Maple (Acer monspessulanum)",
+      "description": "Montpellier maple (Acer monspessulanum) is a Mediterranean maple with small three-lobed leaves, very tolerant of drought, heat and chalky soils. An excellent climate-resilient tree for towns.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Dry, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "167": {
+      "name": "Horse Chestnut (Aesculus hippocastanum, Aesculus × carnea)",
+      "description": "Horse chestnut (Aesculus hippocastanum) is the classic park tree with white flower candles in May and a broad, shady crown. The red-flowering Aesculus × carnea 'Briotii' stays smaller and is less affected by leaf miner moth.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Fertile, well-drained soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "168": {
+      "name": "Grey Alder (Alnus incana)",
+      "description": "Grey alder (Alnus incana) is an extremely tough pioneer tree that fixes nitrogen and grows even on poor or wet soils. 'Aurea' has golden-yellow leaves and orange catkins in winter.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -40°C"
+      }
+    },
+    "169": {
+      "name": "Erman's Birch (Betula ermanii)",
+      "description": "Erman's birch (Betula ermanii) from north-east Asia has creamy-pink bark that peels in thin sheets and golden-yellow autumn colour. 'Holland' is a selection with especially ornamental bark.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "170": {
+      "name": "Paper Birch (Betula papyrifera)",
+      "description": "Paper birch (Betula papyrifera) from North America has snow-white bark that peels like paper, larger leaves than European birch and golden-yellow autumn colour.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -40°C"
+      }
+    },
+    "171": {
+      "name": "Camassia (Camassia leichtlinii 'Caerulea')",
+      "description": "Camassia (Camassia leichtlinii 'Caerulea') is a bulbous perennial with blue star-shaped flowers on 60–90 cm stems in May and June. Ideal for natural meadows and waterside planting.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Moist, fertile soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "172": {
+      "name": "Blue Atlas Cedar (Cedrus atlantica 'Glauca')",
+      "description": "Blue Atlas cedar (Cedrus atlantica 'Glauca') has silver-blue needles and a broad, tiered crown. A prestigious specimen for parks and large gardens, drought-tolerant once established.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "173": {
+      "name": "Lawson Cypress (Chamaecyparis lawsoniana)",
+      "description": "Lawson cypress 'Ivonne' (Chamaecyparis lawsoniana) has soft, golden-yellow scale foliage and a narrow conical shape. Available as large 4–4.5 m specimens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Moist, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "174": {
+      "name": "American Yellowwood (Cladrastis kentukea)",
+      "description": "American yellowwood (Cladrastis kentukea) flowers in June with fragrant white, wisteria-like panicles and turns golden-yellow in autumn. A rare, elegant medium-sized park tree.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "175": {
+      "name": "Kousa Dogwood (Cornus kousa)",
+      "description": "Kousa dogwood (Cornus kousa) is covered with white star-shaped flowers in June, followed by edible strawberry-like fruits and red autumn foliage. Cornus kousa var. chinensis has larger flowers; available as standards and multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "176": {
+      "name": "Cornelian Cherry (Cornus mas, Cornus officinalis)",
+      "description": "Cornelian cherry (Cornus mas) bears small yellow flowers as early as February–March, before the leaves, followed by edible red fruits for jam and juice. Also available: Japanese cornel (Cornus officinalis), as standards and multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Low watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "177": {
+      "name": "Common Hazel (Corylus avellana)",
+      "description": "Common hazel (Corylus avellana) is available as standards, multi-stems and shrubs, including the ornamental cultivars 'Purple Umbrella', 'Scooter' and 'Red Majestic' with twisted branches and red leaves.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "178": {
+      "name": "Japanese Cedar (Cryptomeria japonica)",
+      "description": "Japanese cedar (Cryptomeria japonica) is a conical conifer with soft needles and reddish fibrous bark, taking on bronze tones in winter. Large feathered specimens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "179": {
+      "name": "China Fir (Cunninghamia lanceolata)",
+      "description": "China fir (Cunninghamia lanceolata) is an exotic conifer with glossy, lance-shaped needles and a conical crown. A rare species for parks and collections, available as large standards.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -18°C"
+      }
+    },
+    "180": {
+      "name": "Ebbinge's Silverberry (Elaeagnus × ebbingei)",
+      "description": "Ebbinge's silverberry (Elaeagnus × ebbingei) has leathery leaves with silvery undersides and fragrant flowers in October–November. Wind- and salt-tolerant; available as shrubs, standards, multi-stems, espaliers, balls and instant hedges.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Low watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -18°C"
+      }
+    },
+    "181": {
+      "name": "Cider Gum (Eucalyptus gunnii)",
+      "description": "Cider gum (Eucalyptus gunnii) is the hardiest eucalyptus: evergreen, with silver-blue aromatic leaves and fast growth. Available as container standards.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -15°C"
+      }
+    },
+    "182": {
+      "name": "Kentucky Coffeetree (Gymnocladus dioica)",
+      "description": "Kentucky coffeetree (Gymnocladus dioica) has huge bipinnate leaves, leafs out late and has a striking winter silhouette. Very tolerant of drought and urban conditions.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "183": {
+      "name": "Privet (Ligustrum vulgare, Ligustrum japonicum)",
+      "description": "Common privet (Ligustrum vulgare) is a very tough native hedging shrub, while Japanese privet (Ligustrum japonicum) is a glossy evergreen standard tree for terraces and Mediterranean gardens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "184": {
+      "name": "Spicebush (Lindera benzoin)",
+      "description": "Spicebush (Lindera benzoin) bears small yellow flowers in early spring, has aromatic leaves and golden-yellow autumn colour. A rare species, available as container standards.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "185": {
+      "name": "Osage Orange (Maclura pomifera)",
+      "description": "Osage orange (Maclura pomifera) is an extremely drought- and heat-tolerant tree with glossy leaves, golden-yellow autumn colour and large green, wrinkled fruits. Historically used for impenetrable hedges.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "186": {
+      "name": "American Magnolias (Magnolia acuminata, M. tripetala, M. virginiana)",
+      "description": "American magnolias: Magnolia acuminata (cucumber tree) is a tall, very hardy tree, M. tripetala has huge leaves up to 50 cm long, and M. virginiana bears fragrant creamy flowers in summer.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Moist, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "187": {
+      "name": "Black Tupelo (Nyssa sylvatica)",
+      "description": "Black tupelo (Nyssa sylvatica) has one of the most spectacular autumn colours: the leaves turn fiery red, orange and purple. It also tolerates wet soils.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "188": {
+      "name": "Stone Pine and Aleppo Pine (Pinus pinea, Pinus halepensis)",
+      "description": "Stone pine (Pinus pinea), with its characteristic umbrella crown and edible pine nuts, and Aleppo pine (Pinus halepensis), extremely drought-tolerant. Mediterranean pines for warm regions and coasts.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Dry, well-drained soil",
+        "hardiness": "Hardy to -15°C"
+      }
+    },
+    "189": {
+      "name": "Columnar White Pine (Pinus strobus 'Fastigiata')",
+      "description": "Columnar white pine (Pinus strobus 'Fastigiata') has a narrow, upright crown and long, soft blue-green needles. An elegant vertical accent for gardens and parks.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "190": {
+      "name": "White and Grey Poplar (Populus alba, Populus × canescens)",
+      "description": "White poplar (Populus alba) and grey poplar (Populus × canescens) have leaves with white, silvery undersides and grow fast. Cultivars 'Raket', 'De Moffart' and 'Witte van Haamstede' for avenues and shelterbelts.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "191": {
+      "name": "Almond Tree (Prunus dulcis)",
+      "description": "Almond (Prunus dulcis) is one of the first trees to flower in spring, with pink-white blossom before the leaves, and produces edible almonds. Container standards for warm, sunny positions.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Dry, well-drained soil",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "192": {
+      "name": "Globe Cherry (Prunus × eminens 'Umbraculifera')",
+      "description": "Globe cherry (Prunus × eminens 'Umbraculifera') has a dense, naturally round crown on a clear stem and white flowers in April. It stays small – ideal for narrow streets and small gardens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "193": {
+      "name": "Asian Oaks (Quercus acutissima, Quercus dentata)",
+      "description": "Asian oaks: Quercus acutissima (sawtooth oak) has glossy, sweet-chestnut-like leaves and golden-brown autumn colour, while Quercus dentata (daimyo oak) has huge leaves up to 30 cm long. Rare species for parks and arboreta.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "194": {
+      "name": "Scarlet Oak and Shumard Oak (Quercus coccinea, Q. shumardii)",
+      "description": "Scarlet oak (Quercus coccinea) has one of the most intense red autumn colours among oaks. Shumard oak (Quercus shumardii) is similar but tolerates chalky soils and drought better.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "195": {
+      "name": "Holm Oak (Quercus ilex)",
+      "description": "Holm oak (Quercus ilex) is an evergreen Mediterranean oak with dark green, leathery leaves, tolerant of drought, wind and salt. It can be shaped by pruning; available as standards and multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Low watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -15°C"
+      }
+    },
+    "196": {
+      "name": "Cork Oak (Quercus suber)",
+      "description": "Cork oak (Quercus suber) is an evergreen Mediterranean oak with thick, soft corky bark. A striking, long-lived tree for warm regions, drought-tolerant.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -12°C"
+      }
+    },
+    "197": {
+      "name": "Goat Willow (Salix caprea)",
+      "description": "Goat willow (Salix caprea) is covered in March with silvery, then golden-yellow catkins – one of the most important early bee plants. A tough pioneer tree for wildlife gardens and parks.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "198": {
+      "name": "Japanese Umbrella Pine (Sciadopitys verticillata)",
+      "description": "Japanese umbrella pine (Sciadopitys verticillata) has glossy, thick needles arranged in whorls like the spokes of an umbrella. An exclusive, slow-growing conifer; available as specimens of 80–250 cm.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "199": {
+      "name": "French Tamarisk (Tamarix gallica)",
+      "description": "French tamarisk (Tamarix gallica) has fine, feathery foliage and clouds of pink flowers in summer. Extremely tolerant of salt, wind and drought – ideal for coasts and exposed sites.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "200": {
+      "name": "Thuja 'Brabant' (Thuja occidentalis 'Brabant')",
+      "description": "Thuja 'Brabant' (Thuja occidentalis 'Brabant') is the fastest-growing thuja for hedging – up to 30–40 cm a year, broadly conical and green in winter too. Available as large plants and specimens up to 4.5 m.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "201": {
+      "name": "Western Red Cedar (Thuja plicata)",
+      "description": "Western red cedar (Thuja plicata) has glossy, aromatic sprays and fast growth; 'Martin' and 'Gelderland' are excellent for tall hedges and specimens. It tolerates shade and clipping better than other thujas.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "202": {
+      "name": "Mongolian Lime (Tilia mongolica)",
+      "description": "Mongolian lime (Tilia mongolica 'Buda') has small, deeply toothed leaves, a compact crown and golden-yellow autumn colour. A smaller lime for streets, squares and gardens; good for bees.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "203": {
+      "name": "Mimosa / Silver Wattle (Acacia dealbata, Acacia pravissima)",
+      "description": "Mimosa (Acacia dealbata) flowers in late winter with fragrant yellow pompons against silvery, feathery evergreen foliage. Acacia pravissima has triangular phyllodes and arching branches. Large multi-stems for mild climates.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -10°C"
+      }
+    },
+    "204": {
+      "name": "Paperbark Maple (Acer griseum)",
+      "description": "Paperbark maple (Acer griseum) has cinnamon-coloured bark peeling in thin sheets and brilliant red autumn colour. One of the finest small maples; container multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "205": {
+      "name": "Carolina Allspice (Calycanthus floridus)",
+      "description": "Carolina allspice (Calycanthus floridus) bears dark red, fragrant flowers from May to July with a strawberry-and-spice scent. Aromatic bark and golden-yellow autumn colour; rootballed multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "206": {
+      "name": "Shagbark Hickory (Carya ovata)",
+      "description": "Shagbark hickory (Carya ovata) has striking bark peeling in long strips, edible nuts and golden-yellow autumn colour. A rare, long-lived park tree; rootballed multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Fertile, well-drained soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "207": {
+      "name": "Wintersweet (Chimonanthus praecox)",
+      "description": "Wintersweet (Chimonanthus praecox) flowers in midwinter, from December to February, with pale yellow, intensely fragrant flowers on bare branches. Rootballed multi-stems for entrances and terraces.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "208": {
+      "name": "Harlequin Glorybower (Clerodendrum trichotomum)",
+      "description": "Harlequin glorybower (Clerodendrum trichotomum) bears fragrant white flowers in August–September, followed by turquoise berries in red calyces. A striking late-season accent; rootballed multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "209": {
+      "name": "Ornamental Dogwood (Cornus alba, Cornus sanguinea)",
+      "description": "Ornamental dogwood: Cornus alba 'Aurea' has golden-yellow leaves and red winter stems, while Cornus sanguinea 'Midwinter Fire' has flame orange-red shoots. Very hardy multi-stems for winter colour.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "210": {
+      "name": "Flowering and Pagoda Dogwood (Cornus florida, C. alternifolia, C. wilsoniana)",
+      "description": "Flowering dogwood (Cornus florida) is covered with large white bracts in spring and turns red in autumn. Also available: pagoda dogwood (Cornus alternifolia) with tiered branches, and Cornus wilsoniana. Multi-stem plants.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "211": {
+      "name": "Hardy Rubber Tree (Eucommia ulmoides)",
+      "description": "Hardy rubber tree (Eucommia ulmoides) is the only temperate tree containing latex – a torn leaf stays joined by elastic threads. Glossy leaves, tolerant of urban conditions and drought; multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "212": {
+      "name": "Spindle Tree (Euonymus europaeus)",
+      "description": "Spindle (Euonymus europaeus) is a native shrub whose pink-red capsules with orange seeds and red foliage decorate the autumn. Excellent for natural hedges and gardens for birds.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "213": {
+      "name": "Euptelea (Euptelea pleiosperma)",
+      "description": "Euptelea (Euptelea pleiosperma) is a rare Chinese tree that flowers in early spring with clusters of red stamens before the leaves, and its young leaves are reddish. A collector's species for parks and arboreta.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Fertile, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "214": {
+      "name": "Carolina Silverbell (Halesia carolina)",
+      "description": "Carolina silverbell (Halesia carolina) bears countless white, hanging bell-shaped flowers along its branches in April–May. An elegant small tree for gardens and parks; rootballed multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "215": {
+      "name": "Seven-son Flower (Heptacodium miconioides)",
+      "description": "Seven-son flower (Heptacodium miconioides) bears fragrant white flowers in August–September, followed by ornamental red calyces, and its bark peels in pale strips. An important late food source for bees and butterflies.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "216": {
+      "name": "Idesia / Wonder Tree (Idesia polycarpa)",
+      "description": "Idesia (Idesia polycarpa) has large heart-shaped leaves and fragrant flowers, and female trees carry hanging bunches of bright red berries in autumn and winter. A rare, exotic-looking park tree.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Fertile, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "217": {
+      "name": "Bay Laurel (Laurus nobilis)",
+      "description": "Bay laurel (Laurus nobilis) is an evergreen Mediterranean plant with aromatic leaves used as a culinary herb. Easily shaped; available as container multi-stems for terraces, courtyards and mild climates.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -12°C"
+      }
+    },
+    "218": {
+      "name": "Star Magnolia (Magnolia stellata)",
+      "description": "Star magnolia (Magnolia stellata) is covered in fragrant white star-shaped flowers in March–April, before the leaves. A compact magnolia for small gardens, entrances and terraces.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "219": {
+      "name": "Ninebark 'Diabolo' (Physocarpus opulifolius)",
+      "description": "Ninebark 'Diabolo' (Physocarpus opulifolius) has dark purple, almost black foliage and white-pink flowers in June. Very tough; available as large multi-stems of 2–3.5 m.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -35°C"
+      }
+    },
+    "220": {
+      "name": "Chinese Pistache (Pistacia chinensis)",
+      "description": "Chinese pistache (Pistacia chinensis) has pinnate leaves that turn flame orange-red in autumn. Very tolerant of drought and heat – an excellent climate tree for cities.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "221": {
+      "name": "Downy Oak (Quercus pubescens)",
+      "description": "Downy oak (Quercus pubescens) is a native oak of warm, dry sites in south-east Europe, with hairy young leaves. An excellent climate tree for dry and chalky land; multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun",
+        "watering": "Low watering",
+        "soil": "Dry, well-drained soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "222": {
+      "name": "Bladdernut (Staphylea pinnata)",
+      "description": "Bladdernut (Staphylea pinnata) flowers in May with fragrant white hanging clusters, followed by unusual inflated, bladder-like fruits. A native, rarely seen shrub for natural gardens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "223": {
+      "name": "Japanese Snowbell (Styrax japonicus)",
+      "description": "Japanese snowbell (Styrax japonicus) bears countless fragrant white bell flowers hanging beneath its branches in June. An elegant small tree for gardens and terraces; rootballed multi-stems.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Regular watering",
+        "soil": "Acidic to neutral soil",
+        "hardiness": "Hardy to -25°C"
+      }
+    },
+    "224": {
+      "name": "Viburnum (Viburnum opulus, V. lantana, V. tinus, V. × bodnantense)",
+      "description": "Viburnums: guelder rose (Viburnum opulus) with white flowers and red berries, the snowball cultivar 'Roseum', wayfaring tree (V. lantana), evergreen V. tinus and V. × bodnantense 'Dawn', which flowers pink in winter.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -30°C"
+      }
+    },
+    "225": {
+      "name": "Sichuan Pepper (Zanthoxylum simulans)",
+      "description": "Sichuan pepper (Zanthoxylum simulans) is an aromatic shrub or small tree with thorny branches and red fruits used as a spice. An unusual species for edible and collectors' gardens.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -20°C"
+      }
+    },
+    "226": {
+      "name": "Mahonia 'Charity' (Mahonia × media)",
+      "description": "Mahonia 'Charity' (Mahonia × media) is an evergreen shrub with holly-like leaves and upright racemes of fragrant yellow flowers from November to January. Excellent for shade and as winter food for bumblebees.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Partial shade to shade",
+        "watering": "Moderate watering",
+        "soil": "Various soil types",
+        "hardiness": "Hardy to -15°C"
+      }
+    },
+    "227": {
+      "name": "Heavenly Bamboo (Nandina domestica)",
+      "description": "Heavenly bamboo (Nandina domestica) is an evergreen shrub with fine, pinnate foliage that turns red in winter, white flowers in summer and red berries in autumn. For contemporary gardens, containers and terraces.",
+      "details": {
+        "height": "All sizes available",
+        "sunlight": "Full sun to partial shade",
+        "watering": "Moderate watering",
+        "soil": "Well-drained soil",
+        "hardiness": "Hardy to -15°C"
+      }
     }
   }
 }

@@ -279,13 +279,13 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Pelargonium_zonale_(Geraniaceae).jpg"
   },
   "/images/trandafir-rosa.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rosa_floribunda_Hot_Cocoa_2zz.jpg"
   },
   "/images/trandafir-rosa-2.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rosa_floribunda_Angel_Face_1zz.jpg"
@@ -375,7 +375,7 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_2_RF.jpg"
   },
   "/images/mar-decorativ-malus-floribunda.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Malus_floribunda_3zz.jpg"
@@ -411,13 +411,13 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Caryopteris_%C3%97_clandonensis_inflorescence.jpg"
   },
   "/images/kerria-japonica.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kerria_japonica_Pleniflora_7zz.jpg"
   },
   "/images/kerria-japonica-2.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kerria_japonica_Pleniflora_6zz.jpg"
@@ -543,7 +543,7 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Geranium_macrorrhizum_01.JPG"
   },
   "/images/imperata-cylindrica-red-baron.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Imperata_cylindrica_Red_Baron_4zz.jpg"
@@ -723,7 +723,7 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_var._pubescens_2023-05-05_02.jpg"
   },
   "/images/mesteacan-himalaya-betula-utilis-doorenbos.jpg": {
-    "author": "Photo by David J. Stang",
+    "author": "David J. Stang",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Betula_utilis_var._jacquemontii_0zz.jpg"
@@ -987,7 +987,7 @@ const imageCredits = {
     "source": "https://commons.wikimedia.org/wiki/File:Alnarp_(Sweden)_-_Magnolia_(26572825280).jpg"
   },
   "/images/magnolia-susan.jpg": {
-    "author": "Photo by and (c)2016 Derek Ramsey (Ram-Man)",
+    "author": "Derek Ramsey (Ram-Man)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hybrid_Magnolia_Magnolia_%27Susan%27_Flower.JPG"
@@ -1363,6 +1363,764 @@ const imageCredits = {
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata_Autumn.jpg"
+  },
+  "/images/brad-fraser-abies-fraseri.jpg": {
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abies_fraseri_(Fraser_fir)_(Clingmans_Dome,_Great_Smoky_Mountains,_North_Carolina,_USA)_13_(36206476663).jpg"
+  },
+  "/images/brad-fraser-abies-fraseri-2.jpg": {
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abies_fraseri_(Fraser_fir)_(Clingmans_Dome,_Great_Smoky_Mountains,_North_Carolina,_USA)_11_(36843487182).jpg"
+  },
+  "/images/artar-scoarta-de-sarpe-acer-grosseri.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_davidii_subsp._grosseri_Klon_Grossera_2011-09-11_01.jpg"
+  },
+  "/images/artar-scoarta-de-sarpe-acer-grosseri-2.jpg": {
+    "author": "Pancrat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_davidii_grosseri_parc_floral.jpg"
+  },
+  "/images/artar-de-montpellier-acer-monspessulanum.jpg": {
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_Torcal.jpg"
+  },
+  "/images/artar-de-montpellier-acer-monspessulanum-2.jpg": {
+    "author": "Tournasol7",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_in_Aveyron_(4).jpg"
+  },
+  "/images/castan-salbatic-aesculus-hippocastanum.jpg": {
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gebarsten_bolster_van_een_paardenkastanje_(Aesculus)_13-10-2022_(d.j.b.)_02.jpg"
+  },
+  "/images/castan-salbatic-aesculus-hippocastanum-2.jpg": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Park_Sentmaring_--_2015_--_9923.jpg"
+  },
+  "/images/arin-alb-alnus-incana.jpg": {
+    "author": "MüBe",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alnus_incana_flowers_buds.jpg"
+  },
+  "/images/arin-alb-alnus-incana-2.jpg": {
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_alder_(Alnus_incana)_4229.jpg"
+  },
+  "/images/mesteacan-erman-betula-ermanii.jpg": {
+    "author": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oude_berk_(Betula_ermanii)._Locatie_Hortus_Haren.jpg"
+  },
+  "/images/mesteacan-erman-betula-ermanii-2.jpg": {
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Detail_van_een_oude_berk_(Betula_ermanii)._Locatie_Hortus_Haren_03.jpg"
+  },
+  "/images/mesteacan-de-hartie-betula-papyrifera.jpg": {
+    "author": "Plant Image Library",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_(Paper_Birch)_(32080171872).jpg"
+  },
+  "/images/mesteacan-de-hartie-betula-papyrifera-2.jpg": {
+    "author": "Joshua Mayer from Madison, WI, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paper_Birch_(Betula_papyrifera)_-_Flickr_-_wackybadger_(4).jpg"
+  },
+  "/images/camassia-leichtlinii.jpg": {
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Camassia_leichtlinii_-_Inflorescence_-_Les_Martels,_Giroussens_Tarn.jpg"
+  },
+  "/images/camassia-leichtlinii-2.jpg": {
+    "author": "Flowersinmyyard",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camassia_leichtlinii_inflorescence.jpg"
+  },
+  "/images/cedru-albastru-cedrus-atlantica-glauca.jpg": {
+    "author": "Sandy Rae",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_glauca.jpg"
+  },
+  "/images/cedru-albastru-cedrus-atlantica-glauca-2.jpg": {
+    "author": "KATHERINE WAGNER-REISS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_var._atlantica_%27Glauca%27.jpg"
+  },
+  "/images/chiparos-lawson-chamaecyparis-lawsoniana.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_kz08.jpg"
+  },
+  "/images/chiparos-lawson-chamaecyparis-lawsoniana-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_kz05.jpg"
+  },
+  "/images/cladrastis-kentukea.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cladrastis_kentukea_kz02.jpg"
+  },
+  "/images/cladrastis-kentukea-2.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cladrastis_kentukea_Str%C4%85czyn_%C5%BC%C3%B3%C5%82ty_2017-10-15_01.jpg"
+  },
+  "/images/corn-japonez-cornus-kousa.jpg": {
+    "author": "Llez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bad_Rappenau_-_Salinenpark_-_Mustergarten_-_Cornus_kousa_01.jpg"
+  },
+  "/images/corn-japonez-cornus-kousa-2.jpg": {
+    "author": "Paul Danese",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20260921_black_capped_chickadee_casa_PD00151.jpg"
+  },
+  "/images/corn-cornus-mas.jpg": {
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornus_mas_-_Kornelkirsche_Bl%C3%BCtenstand_-_European_Cornel_flowering_-_Cornelian_Cherry_-_Cornouiller_m%C3%A2le_-_Cornouiller_sauvage_-_cornejo_macho_-_01.jpg"
+  },
+  "/images/corn-cornus-mas-2.jpg": {
+    "author": "Uoaei1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornus_mas_Herbstlaub_20221023_01.jpg"
+  },
+  "/images/alun-corylus-avellana.jpg": {
+    "author": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Katjes_van_een_hazelaar_(Corylus_avellana)._26-01-2021._(actm.)_02.jpg"
+  },
+  "/images/alun-corylus-avellana-2.jpg": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hazelnuts_(Corylus_avellana)_-_whole_with_kernels.jpg"
+  },
+  "/images/cedru-japonez-cryptomeria-japonica.jpg": {
+    "author": "MrPanyGoff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_cedar_cones_-_Cryptomeria_japonica.jpg"
+  },
+  "/images/cedru-japonez-cryptomeria-japonica-2.jpg": {
+    "author": "Luis Miguel Bugallo Sánchez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica._A_Ferradura._Santiago_de_Compostela._Galiza_01.jpg"
+  },
+  "/images/brad-chinezesc-cunninghamia-lanceolata.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cunninghamia_lanceolata_kz03.jpg"
+  },
+  "/images/brad-chinezesc-cunninghamia-lanceolata-2.jpg": {
+    "author": "Micromesistius",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cunninghamia.jpg"
+  },
+  "/images/salcioara-sempervirescenta-elaeagnus-ebbingei.jpg": {
+    "author": "KATHERINE WAGNER-REISS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elaeagnus_x_ebbingei_at_the_Morris_Arboretum_04.jpg"
+  },
+  "/images/salcioara-sempervirescenta-elaeagnus-ebbingei-2.jpg": {
+    "author": "K. Thomas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elaeagnus_ebbingei.jpg"
+  },
+  "/images/eucalipt-eucalyptus-gunnii.jpg": {
+    "author": "Emőke Dénes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Myrtales_-_Eucalyptus_gunnii_-_4.jpg"
+  },
+  "/images/eucalipt-eucalyptus-gunnii-2.jpg": {
+    "author": "Wouter Hagens",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Eucalyptus_gunni_flowers.jpg"
+  },
+  "/images/arborele-de-cafea-gymnocladus-dioica.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gymnocladus_dioica_K%C5%82%C4%99k_kanadyjski_2020-07-31_01.jpg"
+  },
+  "/images/arborele-de-cafea-gymnocladus-dioica-2.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gymnocladus_dioica_K%C5%82%C4%99k_kanadyjski_2020-07-31_05.jpg"
+  },
+  "/images/lemn-cainesc-ligustrum.jpg": {
+    "author": "Abraham",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20240520_wild_privet_ligustr_pospolity_Ligustrum_vulgare_Medyk%C3%B3w_Katowice_PL.jpg"
+  },
+  "/images/lemn-cainesc-ligustrum-2.jpg": {
+    "author": "Michel Langeveld",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ligustrum_vulgare_171436230.jpg"
+  },
+  "/images/lindera-benzoin.jpg": {
+    "author": "Alex Abair",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lindera_benzoin_627301642.jpg"
+  },
+  "/images/lindera-benzoin-2.jpg": {
+    "author": "Alex Abair",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lindera_benzoin_721552724.jpg"
+  },
+  "/images/maclura-pomifera.jpg": {
+    "author": "Syrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_Rovato.jpg"
+  },
+  "/images/maclura-pomifera-2.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_%C5%BB%C3%B3%C5%82tnica_pomara%C5%84czowa_2021-10-02_05.jpg"
+  },
+  "/images/magnolii-americane-magnolia-acuminata.jpg": {
+    "author": "KATHERINE WAGNER-REISS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata-_cucumber_magnolia-fruit.jpg"
+  },
+  "/images/magnolii-americane-magnolia-acuminata-2.jpg": {
+    "author": "William (Ned) Friedman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_maturing_fruit.jpg"
+  },
+  "/images/tupelo-nyssa-sylvatica.jpg": {
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_JPG1b.jpg"
+  },
+  "/images/tupelo-nyssa-sylvatica-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_kz04.jpg"
+  },
+  "/images/pin-de-italia-pinus-pinea.jpg": {
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_Pompeii.jpg"
+  },
+  "/images/pin-de-italia-pinus-pinea-2.jpg": {
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_on_Palatine_Hill.jpg"
+  },
+  "/images/pin-strob-columnar-pinus-strobus-fastigiata.jpg": {
+    "author": "PumpkinSky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Loblolly_Pine_during_blue_hour_LR,_Virginia_Beach_VA.jpg"
+  },
+  "/images/pin-strob-columnar-pinus-strobus-fastigiata-2.jpg": {
+    "author": "Derek Ramsey (Ram-Man)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Pine_Pinus_strobus_Bark.JPG"
+  },
+  "/images/plop-alb-populus-alba.jpg": {
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Populus_alba,_Czajecice,_20060812_1358.jpg"
+  },
+  "/images/plop-alb-populus-alba-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Populus_alba_var._hickeliana_kz04.jpg"
+  },
+  "/images/migdal-prunus-dulcis.jpg": {
+    "author": "Roozitaa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prunus_dulcis_2014.jpg"
+  },
+  "/images/migdal-prunus-dulcis-2.jpg": {
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prunus_dulcis_in_Jardins_de_la_Fontaine_in_Nimes_13.jpg"
+  },
+  "/images/visin-globular-prunus-eminens-umbraculifera.jpg": {
+    "author": "Globetrotter19",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buda_Arboreta._Upper_garden._Semisour_cherry_(Prunus_x_eminens_%27Umbraculifera%27)._-_Budapest.JPG"
+  },
+  "/images/visin-globular-prunus-eminens-umbraculifera-2.jpg": {
+    "author": "Globetrotter19",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Budai_Arbor%C3%A9tum._Fels%C5%91_kert._G%C3%B6mbmeggy_(Prunus_x_eminens_%27Umbraculifera%27)._-_Budapest.JPG"
+  },
+  "/images/stejari-asiatici-quercus-acutissima.jpg": {
+    "author": "S. Rae from Scotland, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_acutissima_(Sawtooth_Oak)_-_Flickr_-_S._Rae.jpg"
+  },
+  "/images/stejari-asiatici-quercus-acutissima-2.jpg": {
+    "author": "LiCheng Shih",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_dentata_(44354176202).jpg"
+  },
+  "/images/stejar-stacojiu-quercus-coccinea.jpg": {
+    "author": "Calistemon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_coccinea_in_Golden_Valley_Tree_Park,_May_2022.jpg"
+  },
+  "/images/stejar-stacojiu-quercus-coccinea-2.jpg": {
+    "author": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scarlet_Oak_(30873601235).jpg"
+  },
+  "/images/stejar-verde-quercus-ilex.jpg": {
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_JPG1.jpg"
+  },
+  "/images/stejar-verde-quercus-ilex-2.jpg": {
+    "author": "Lucarelli",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_ilex,_Livorno.JPG"
+  },
+  "/images/stejar-de-pluta-quercus-suber.jpg": {
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_suber_JPG1.jpg"
+  },
+  "/images/stejar-de-pluta-quercus-suber-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz21.jpg"
+  },
+  "/images/salcie-capreasca-salix-caprea.jpg": {
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salix_caprea_Male.jpg"
+  },
+  "/images/salcie-capreasca-salix-caprea-2.jpg": {
+    "author": "Bernie",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Salix_caprea_02.jpg"
+  },
+  "/images/pin-umbrela-japonez-sciadopitys-verticillata.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_So%C5%9Bnica_japo%C5%84ska_2019-05-17_02.jpg"
+  },
+  "/images/pin-umbrela-japonez-sciadopitys-verticillata-2.jpg": {
+    "author": "Crusier",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_OB_Wroc%C5%82aw_2010.jpg"
+  },
+  "/images/tamarix-gallica.jpg": {
+    "author": "Christian Ferrer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamarix_gallica,_Vic-la-Gardiole_01.jpg"
+  },
+  "/images/tamarix-gallica-2.jpg": {
+    "author": "Christian Ferrer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polistes_gallicus_on_Tamarix_gallica_01.jpg"
+  },
+  "/images/tuia-brabant-thuja-occidentalis-brabant.jpg": {
+    "author": "Athantor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Podlaskie_-_Suprasl_-_Kopna_Gora_-_Arboretum_-_Thuja_occidentalis_%27Brabant%27_-_plant.JPG"
+  },
+  "/images/tuia-brabant-thuja-occidentalis-brabant-2.jpg": {
+    "author": "Athantor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Podlaskie_-_Suprasl_-_Kopna_Gora_-_Arboretum_-_Thuja_occidentalis_%27Brabant%27_-_branch.JPG"
+  },
+  "/images/tuia-gigantica-thuja-plicata.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thuja_plicata_kz01.jpg"
+  },
+  "/images/tuia-gigantica-thuja-plicata-2.jpg": {
+    "author": "gabe_schp",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Thuja_plicata_(Western_Redcedar),_Squamish,_British_Columbia_1.jpg"
+  },
+  "/images/tei-mongol-tilia-mongolica.jpg": {
+    "author": "MPF",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Tilia_mongolica0.jpg"
+  },
+  "/images/tei-mongol-tilia-mongolica-2.jpg": {
+    "author": "Globetrotter19",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buda_Arboreta._Upper_garden._Mongolian_lime_(Tilia_mongolica)._-_Budapest.JPG"
+  },
+  "/images/mimoza-acacia-dealbata.jpg": {
+    "author": "Strobilomyces",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_Garden_060407w.jpg"
+  },
+  "/images/mimoza-acacia-dealbata-2.jpg": {
+    "author": "Donald Hobern from Copenhagen, Denmark",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_(37540484220).jpg"
+  },
+  "/images/artar-cu-scoarta-de-hartie-acer-griseum.jpg": {
+    "author": "Derek Ramsey (Ram-Man)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Paperbark_Maple_Acer_griseum_Bark_3008px.jpg"
+  },
+  "/images/artar-cu-scoarta-de-hartie-acer-griseum-2.jpg": {
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_griseum_JPG01b.jpg"
+  },
+  "/images/calycanthus-floridus.jpg": {
+    "author": "Cbaile19",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Calycanthus_floridus,_Fallingwater,_2025-05-29-3.jpg"
+  },
+  "/images/calycanthus-floridus-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calycanthus_floridus_kz07.jpg"
+  },
+  "/images/hickory-carya-ovata.jpg": {
+    "author": "Brendansoloughlin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stand_of_Shagbark_Hickory_(Carya_ovata).jpg"
+  },
+  "/images/hickory-carya-ovata-2.jpg": {
+    "author": "Sixflashphoto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maple_Loop_Trail_-_Carya_ovata_1.jpg"
+  },
+  "/images/chimonanthus-praecox.jpg": {
+    "author": "Laitche",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimonanthus_praecox_f._concolor,_Nagai_Botanical_Garden,_January_2026_-1841.jpg"
+  },
+  "/images/chimonanthus-praecox-2.jpg": {
+    "author": "Ttabefbou98",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimonanthus_Praecox,_Xi%27an_city,_China.jpg"
+  },
+  "/images/clerodendrum-trichotomum.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clerodendrum_trichotomum_kz04.jpg"
+  },
+  "/images/clerodendrum-trichotomum-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clerodendrum_trichotomum_kz02.jpg"
+  },
+  "/images/sanger-decorativ-cornus-alba-sanguinea.jpg": {
+    "author": "Plant Image Library from Boston, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornus_sanguinea_%27Wisley_Form%27_(Cultivar_of_Bloodtwig_Dogwood)_(32157868530).jpg"
+  },
+  "/images/sanger-decorativ-cornus-alba-sanguinea-2.jpg": {
+    "author": "Plant Image Library from Boston, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornus_sanguinea_%27Wisley_Form%27_(Cultivar_of_Bloodtwig_Dogwood)_(32495859616).jpg"
+  },
+  "/images/corn-american-cornus-florida.jpg": {
+    "author": "Derek Ramsey (Ram-Man)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Flower_Low_DoF.JPG"
+  },
+  "/images/corn-american-cornus-florida-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornus_florida_kz03.jpg"
+  },
+  "/images/eucommia-ulmoides.jpg": {
+    "author": "Sten Porse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eucommia-ulmoides.JPG"
+  },
+  "/images/salba-moale-euonymus-europaeus.jpg": {
+    "author": "Robert Flogaus-Faust",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euonymus_europaeus_2_RF.jpg"
+  },
+  "/images/salba-moale-euonymus-europaeus-2.jpg": {
+    "author": "George Chernilevsky",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euonymus_europaeus_2024_G2.jpg"
+  },
+  "/images/euptelea-pleiosperma.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euptelea_pleiosperma_Olszanka_chi%C5%84ska_2019-07-20_01.jpg"
+  },
+  "/images/euptelea-pleiosperma-2.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euptelea_pleiosperma_Olszanka_chi%C5%84ska_2019-07-20_04.jpg"
+  },
+  "/images/halesia-carolina.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Halesia_carolina_kz02.jpg"
+  },
+  "/images/halesia-carolina-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Halesia_carolina_kz03.jpg"
+  },
+  "/images/heptacodium-miconioides.jpg": {
+    "author": "King of Hearts",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Botanical_Garden_April_2015_008.jpg"
+  },
+  "/images/heptacodium-miconioides-2.jpg": {
+    "author": "peganum from Henfield, England",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heptacodium_miconioides_(14718106960).jpg"
+  },
+  "/images/idesia-polycarpa.jpg": {
+    "author": "Alpsdake",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Idesia_polycarpa_(fruits_s3).jpg"
+  },
+  "/images/idesia-polycarpa-2.jpg": {
+    "author": "Alpsdake",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Idesia_polycarpa_s4.jpg"
+  },
+  "/images/dafin-laurus-nobilis.jpg": {
+    "author": "Petro Stelte",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laurus-nobilis-Sitia-Crete.jpg"
+  },
+  "/images/dafin-laurus-nobilis-2.jpg": {
+    "author": "Juan Emilio Prades Bel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_Laurel_(Laurus_nobilis).jpg"
+  },
+  "/images/magnolie-stelata-magnolia-stellata.jpg": {
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnolia_stellata_fleurs.jpg"
+  },
+  "/images/magnolie-stelata-magnolia-stellata-2.jpg": {
+    "author": "Derek Ramsey (Ram-Man)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Star_Magnolia_Magnolia_stellata_%27Royal_Star%27_Flower_Medium_DoF.jpg"
+  },
+  "/images/physocarpus-opulifolius-diabolo.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Physocarpus_opulifolius_Diabolo_kz2.jpg"
+  },
+  "/images/physocarpus-opulifolius-diabolo-2.jpg": {
+    "author": "David J. Stang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Physocarpus_opulifolius_Diabolo_0zz.jpg"
+  },
+  "/images/fistic-chinezesc-pistacia-chinensis.jpg": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pistacia_chinensis.jpg"
+  },
+  "/images/fistic-chinezesc-pistacia-chinensis-2.jpg": {
+    "author": "Awinch1001",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pistacia_chinensis_West_Berkeley_03.jpg"
+  },
+  "/images/stejar-pufos-quercus-pubescens.jpg": {
+    "author": "Awinch1001",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_pubescens_Ancient_Olympia.jpg"
+  },
+  "/images/stejar-pufos-quercus-pubescens-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quercus_pubescens_kz02.jpg"
+  },
+  "/images/clocotis-staphylea-pinnata.jpg": {
+    "author": "Robert Flogaus-Faust",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Staphylea_pinnata_RF.jpg"
+  },
+  "/images/clocotis-staphylea-pinnata-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Staphylea_pinnata_kz02.jpg"
+  },
+  "/images/styrax-japonicus.jpg": {
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Styrax_japonicus_Styrak_japo%C5%84ski_2015_05.jpg"
+  },
+  "/images/styrax-japonicus-2.jpg": {
+    "author": "Dalgial",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Styrax_japonicus_01.JPG"
+  },
+  "/images/calin-viburnum.jpg": {
+    "author": "Lestat (Jan Mehlich)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Viburnum_01.JPG"
+  },
+  "/images/calin-viburnum-2.jpg": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Viburnum_opulus_fruits_-_Keila.jpg"
+  },
+  "/images/piper-de-sichuan-zanthoxylum-simulans.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zanthoxylum_simulans_kz05.jpg"
+  },
+  "/images/piper-de-sichuan-zanthoxylum-simulans-2.jpg": {
+    "author": "KATHERINE WAGNER-REISS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zanthoxylum_simulans%E2%80%94Morris_Arboretum_02.jpg"
+  },
+  "/images/mahonia-media-charity.jpg": {
+    "author": "Salicyna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahonia_media_Charity_2017-05-23_1322.jpg"
+  },
+  "/images/mahonia-media-charity-2.jpg": {
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahonia_%C3%97_media_%27Charity%27_kz02.jpg"
+  },
+  "/images/bambus-sacru-nandina-domestica.jpg": {
+    "author": "Jebulon",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_PfP.jpg"
+  },
+  "/images/bambus-sacru-nandina-domestica-2.jpg": {
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_BotGardBln1105Leaves.JPG"
   }
 };
 

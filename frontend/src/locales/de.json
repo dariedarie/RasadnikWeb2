@@ -1959,6 +1959,710 @@
         "soil": "Verschiedene Bodentypen",
         "hardiness": "Winterhart bis -25°C"
       }
+    },
+    "164": {
+      "name": "Fraser-Tanne (Abies fraseri)",
+      "description": "Die Fraser-Tanne (Abies fraseri) aus den Appalachen hat eine dichte, regelmäßig kegelförmige Krone und weiche, duftende Nadeln, die lange haften. Große Exemplare für Parks und repräsentative Gärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "165": {
+      "name": "Schlangenhaut-Ahorn (Acer grosseri, Acer rufinerve)",
+      "description": "Schlangenhaut-Ahorne (Acer grosseri, Acer rufinerve, Acer conspicuum 'Red Flamingo') haben grüne, weiß gestreifte Rinde und orangerote Herbstfärbung. Ebenfalls lieferbar: Acer carpinifolium, der Hainbuchenblättrige Ahorn.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Feuchter, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "166": {
+      "name": "Französischer Ahorn (Acer monspessulanum)",
+      "description": "Der Französische Ahorn (Acer monspessulanum) ist ein mediterraner Ahorn mit kleinen dreilappigen Blättern, sehr tolerant gegenüber Trockenheit, Hitze und Kalkböden. Ein ausgezeichneter Klimabaum für Städte.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Trockener, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "167": {
+      "name": "Rosskastanie (Aesculus hippocastanum, Aesculus × carnea)",
+      "description": "Die Rosskastanie (Aesculus hippocastanum) ist der klassische Parkbaum mit weißen Blütenkerzen im Mai und breiter, schattiger Krone. Die rotblühende Aesculus × carnea 'Briotii' bleibt kleiner und wird weniger von der Miniermotte befallen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Fruchtbarer, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "168": {
+      "name": "Grau-Erle (Alnus incana)",
+      "description": "Die Grau-Erle (Alnus incana) ist ein äußerst robuster Pionierbaum, der Stickstoff bindet und auch auf mageren oder nassen Böden wächst. Die Sorte 'Aurea' hat goldgelbes Laub und orange Kätzchen im Winter.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -40°C"
+      }
+    },
+    "169": {
+      "name": "Ermans Birke (Betula ermanii)",
+      "description": "Die Ermans Birke (Betula ermanii) aus Nordostasien hat cremerosa Rinde, die sich in dünnen Blättchen ablöst, und goldgelbe Herbstfärbung. 'Holland' ist eine Selektion mit besonders dekorativer Rinde.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "170": {
+      "name": "Papier-Birke (Betula papyrifera)",
+      "description": "Die Papier-Birke (Betula papyrifera) aus Nordamerika hat schneeweiße Rinde, die sich wie Papier ablöst, größere Blätter als die heimische Birke und goldgelbe Herbstfärbung.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -40°C"
+      }
+    },
+    "171": {
+      "name": "Prärielilie (Camassia leichtlinii 'Caerulea')",
+      "description": "Die Prärielilie (Camassia leichtlinii 'Caerulea') ist eine Zwiebelstaude mit blauen Sternblüten an 60–90 cm hohen Stielen im Mai und Juni. Ideal für Naturwiesen und Uferbereiche.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Feuchter, fruchtbarer Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "172": {
+      "name": "Blaue Atlas-Zeder (Cedrus atlantica 'Glauca')",
+      "description": "Die Blaue Atlas-Zeder (Cedrus atlantica 'Glauca') hat silberblaue Nadeln und eine breite, etagenförmige Krone. Ein repräsentativer Solitär für Parks und große Gärten, nach dem Anwachsen trockenheitsverträglich.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "173": {
+      "name": "Lawsons Scheinzypresse (Chamaecyparis lawsoniana)",
+      "description": "Die Lawsons Scheinzypresse 'Ivonne' (Chamaecyparis lawsoniana) hat weiche, goldgelbe Schuppenblätter und eine schmal kegelförmige Gestalt. Lieferbar als große Solitäre von 4–4,5 m.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Feuchter, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "174": {
+      "name": "Amerikanisches Gelbholz (Cladrastis kentukea)",
+      "description": "Das Amerikanische Gelbholz (Cladrastis kentukea) blüht im Juni mit duftenden, glyzinienartigen weißen Rispen und färbt sich im Herbst goldgelb. Ein seltener, eleganter Parkbaum mittlerer Größe.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "175": {
+      "name": "Japanischer Blumen-Hartriegel (Cornus kousa)",
+      "description": "Der Japanische Blumen-Hartriegel (Cornus kousa) ist im Juni mit weißen Sternblüten übersät, im Herbst folgen essbare, erdbeerartige Früchte und rotes Laub. Cornus kousa var. chinensis hat größere Blüten; lieferbar als Hochstamm und mehrstämmig.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "176": {
+      "name": "Kornelkirsche (Cornus mas, Cornus officinalis)",
+      "description": "Die Kornelkirsche (Cornus mas) blüht schon im Februar–März vor dem Laubaustrieb mit kleinen gelben Blüten und trägt essbare rote Früchte für Marmelade und Saft. Ebenfalls lieferbar: Japanische Kornelkirsche (Cornus officinalis), als Hochstamm und mehrstämmig.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Wenig Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "177": {
+      "name": "Haselnuss (Corylus avellana)",
+      "description": "Die Haselnuss (Corylus avellana) ist als Hochstamm, mehrstämmig und als Strauch lieferbar, auch die Ziersorten 'Purple Umbrella', 'Scooter' und 'Red Majestic' mit gedrehten Zweigen und rotem Laub.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "178": {
+      "name": "Japanische Sicheltanne (Cryptomeria japonica)",
+      "description": "Die Japanische Sicheltanne (Cryptomeria japonica) ist ein kegelförmiger Nadelbaum mit weichen Nadeln und rötlicher, faseriger Rinde, die sich im Winter bronzefarben tönt. Große, von unten beastete Exemplare.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "179": {
+      "name": "Spießtanne (Cunninghamia lanceolata)",
+      "description": "Die Spießtanne (Cunninghamia lanceolata) ist ein exotischer Nadelbaum mit glänzenden, lanzettlichen Nadeln und kegelförmiger Krone. Eine seltene Art für Parks und Sammlungen, lieferbar als große Hochstämme.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -18°C"
+      }
+    },
+    "180": {
+      "name": "Wintergrüne Ölweide (Elaeagnus × ebbingei)",
+      "description": "Die Wintergrüne Ölweide (Elaeagnus × ebbingei) hat ledrige Blätter mit silbriger Unterseite und duftende Blüten im Oktober–November. Wind- und salzverträglich; lieferbar als Strauch, Hochstamm, mehrstämmig, Spalier, Kugel und Fertighecke.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Wenig Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -18°C"
+      }
+    },
+    "181": {
+      "name": "Mostgummi-Eukalyptus (Eucalyptus gunnii)",
+      "description": "Der Mostgummi-Eukalyptus (Eucalyptus gunnii) ist der frosthärteste Eukalyptus: immergrün, mit silberblauen, aromatischen Blättern und raschem Wuchs. Lieferbar als Hochstamm im Container.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -15°C"
+      }
+    },
+    "182": {
+      "name": "Geweihbaum (Gymnocladus dioica)",
+      "description": "Der Geweihbaum (Gymnocladus dioica) hat riesige doppelt gefiederte Blätter, treibt spät aus und bietet eine markante Wintersilhouette. Sehr tolerant gegenüber Trockenheit und Stadtklima.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "183": {
+      "name": "Liguster (Ligustrum vulgare, Ligustrum japonicum)",
+      "description": "Der Gewöhnliche Liguster (Ligustrum vulgare) ist ein sehr robuster heimischer Heckenstrauch, der Japanische Liguster (Ligustrum japonicum) ein immergrüner Hochstamm mit glänzendem Laub für Terrassen und mediterrane Gärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "184": {
+      "name": "Benzoe-Fieberstrauch (Lindera benzoin)",
+      "description": "Der Benzoe-Fieberstrauch (Lindera benzoin) blüht im zeitigen Frühjahr mit kleinen gelben Blüten, hat aromatische Blätter und goldgelbe Herbstfärbung. Eine seltene Art, lieferbar als Hochstamm im Container.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "185": {
+      "name": "Osagedorn (Maclura pomifera)",
+      "description": "Der Osagedorn (Maclura pomifera) ist ein äußerst trocken- und hitzeverträglicher Baum mit glänzendem Laub, goldgelber Herbstfärbung und großen grünen, runzeligen Früchten. Früher für undurchdringliche Hecken verwendet.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "186": {
+      "name": "Amerikanische Magnolien (Magnolia acuminata, M. tripetala, M. virginiana)",
+      "description": "Amerikanische Magnolien: Magnolia acuminata (Gurken-Magnolie) ist ein hoher, sehr frostharter Baum, M. tripetala hat riesige, bis 50 cm lange Blätter, und M. virginiana trägt im Sommer duftende cremeweiße Blüten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Feuchter, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "187": {
+      "name": "Wald-Tupelobaum (Nyssa sylvatica)",
+      "description": "Der Wald-Tupelobaum (Nyssa sylvatica) hat eine der spektakulärsten Herbstfärbungen: Das Laub wird feuerrot, orange und purpur. Er verträgt auch nasse Böden.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "188": {
+      "name": "Pinie und Aleppo-Kiefer (Pinus pinea, Pinus halepensis)",
+      "description": "Die Pinie (Pinus pinea) mit ihrer typischen Schirmkrone und essbaren Pinienkernen sowie die Aleppo-Kiefer (Pinus halepensis), äußerst trockenheitsverträglich. Mediterrane Kiefern für warme Regionen und Küsten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Trockener, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -15°C"
+      }
+    },
+    "189": {
+      "name": "Säulen-Weymouth-Kiefer (Pinus strobus 'Fastigiata')",
+      "description": "Die Säulen-Weymouth-Kiefer (Pinus strobus 'Fastigiata') hat eine schmale, aufrechte Krone und lange, weiche blaugrüne Nadeln. Ein eleganter vertikaler Akzent für Gärten und Parks.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "190": {
+      "name": "Silber- und Grau-Pappel (Populus alba, Populus × canescens)",
+      "description": "Die Silber-Pappel (Populus alba) und die Grau-Pappel (Populus × canescens) haben Blätter mit weiß-silbriger Unterseite und wachsen schnell. Sorten 'Raket', 'De Moffart' und 'Witte van Haamstede' für Alleen und Windschutzstreifen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "191": {
+      "name": "Mandelbaum (Prunus dulcis)",
+      "description": "Der Mandelbaum (Prunus dulcis) blüht als einer der ersten im Frühjahr mit rosaweißen Blüten vor dem Laubaustrieb und trägt essbare Mandeln. Hochstämme im Container für warme, sonnige Lagen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Trockener, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "192": {
+      "name": "Kugel-Steppenkirsche (Prunus × eminens 'Umbraculifera')",
+      "description": "Die Kugel-Steppenkirsche (Prunus × eminens 'Umbraculifera') hat eine dichte, natürlich runde Krone auf dem Stamm und weiße Blüten im April. Sie bleibt klein – ideal für schmale Straßen und kleine Gärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "193": {
+      "name": "Asiatische Eichen (Quercus acutissima, Quercus dentata)",
+      "description": "Asiatische Eichen: Quercus acutissima (Seidenraupen-Eiche) hat glänzende, edelkastanienähnliche Blätter und goldbraune Herbstfärbung, Quercus dentata (Japanische Kaiser-Eiche) riesige Blätter bis 30 cm. Seltene Arten für Parks und Arboreten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "194": {
+      "name": "Scharlach-Eiche und Shumard-Eiche (Quercus coccinea, Q. shumardii)",
+      "description": "Die Scharlach-Eiche (Quercus coccinea) hat eine der intensivsten roten Herbstfärbungen unter den Eichen. Die Shumard-Eiche (Quercus shumardii) ist ähnlich, verträgt aber Kalk und Trockenheit besser.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "195": {
+      "name": "Steineiche (Quercus ilex)",
+      "description": "Die Steineiche (Quercus ilex) ist eine immergrüne mediterrane Eiche mit dunkelgrünen, ledrigen Blättern, tolerant gegenüber Trockenheit, Wind und Salz. Formbar durch Schnitt; lieferbar als Hochstamm und mehrstämmig.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Wenig Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -15°C"
+      }
+    },
+    "196": {
+      "name": "Korkeiche (Quercus suber)",
+      "description": "Die Korkeiche (Quercus suber) ist eine immergrüne mediterrane Eiche mit dicker, weicher Korkrinde. Ein eindrucksvoller, langlebiger Baum für warme Regionen, trockenheitsverträglich.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -12°C"
+      }
+    },
+    "197": {
+      "name": "Sal-Weide (Salix caprea)",
+      "description": "Die Sal-Weide (Salix caprea) ist im März mit silbrigen, später goldgelben Kätzchen bedeckt – eine der wichtigsten frühen Bienenpflanzen. Robuster Pionierbaum für Naturgärten und Parks.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "198": {
+      "name": "Schirmtanne (Sciadopitys verticillata)",
+      "description": "Die Schirmtanne (Sciadopitys verticillata) hat glänzende, dicke Nadeln in Quirlen wie die Speichen eines Schirms. Ein exklusiver, langsam wachsender Nadelbaum; lieferbar als Solitäre von 80–250 cm.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "199": {
+      "name": "Französische Tamariske (Tamarix gallica)",
+      "description": "Die Französische Tamariske (Tamarix gallica) hat feines, fedriges Laub und im Sommer Wolken rosa Blüten. Äußerst tolerant gegenüber Salz, Wind und Trockenheit – ideal für Küsten und exponierte Lagen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "200": {
+      "name": "Lebensbaum 'Brabant' (Thuja occidentalis 'Brabant')",
+      "description": "Der Lebensbaum 'Brabant' (Thuja occidentalis 'Brabant') ist die schnellstwachsende Thuja für Hecken – bis 30–40 cm pro Jahr, breit kegelförmig und auch im Winter grün. Lieferbar als große Pflanzen und Solitäre bis 4,5 m.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "201": {
+      "name": "Riesen-Lebensbaum (Thuja plicata)",
+      "description": "Der Riesen-Lebensbaum (Thuja plicata) hat glänzende, aromatische Zweige und wächst schnell; die Sorten 'Martin' und 'Gelderland' eignen sich hervorragend für hohe Hecken und Solitäre. Verträgt Schatten und Schnitt besser als andere Thujen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "202": {
+      "name": "Mongolische Linde (Tilia mongolica)",
+      "description": "Die Mongolische Linde (Tilia mongolica 'Buda') hat kleine, tief gezähnte Blätter, eine kompakte Krone und goldgelbe Herbstfärbung. Eine kleinere Linde für Straßen, Plätze und Gärten; Bienenweide.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "203": {
+      "name": "Silber-Akazie / Mimose (Acacia dealbata, Acacia pravissima)",
+      "description": "Die Silber-Akazie oder Mimose (Acacia dealbata) blüht im Spätwinter mit duftenden gelben Kugeln vor silbrigem, fedrigem, immergrünem Laub. Acacia pravissima hat dreieckige Phyllodien und überhängende Zweige. Große mehrstämmige Pflanzen für milde Klimate.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -10°C"
+      }
+    },
+    "204": {
+      "name": "Zimt-Ahorn (Acer griseum)",
+      "description": "Der Zimt-Ahorn (Acer griseum) hat zimtfarbene Rinde, die sich in dünnen Blättchen ablöst, und leuchtend rote Herbstfärbung. Einer der schönsten kleinen Ahorne; mehrstämmig im Container.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "205": {
+      "name": "Gewürzstrauch (Calycanthus floridus)",
+      "description": "Der Gewürzstrauch (Calycanthus floridus) blüht von Mai bis Juli mit dunkelroten, duftenden Blüten mit Erdbeer- und Gewürzaroma. Aromatische Rinde und goldgelbe Herbstfärbung; mehrstämmig mit Ballen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "206": {
+      "name": "Schuppenrinden-Hickory (Carya ovata)",
+      "description": "Der Schuppenrinden-Hickory (Carya ovata) hat markante, in langen Streifen abblätternde Rinde, essbare Nüsse und goldgelbe Herbstfärbung. Ein seltener, langlebiger Parkbaum; mehrstämmig mit Ballen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Fruchtbarer, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "207": {
+      "name": "Winterblüte (Chimonanthus praecox)",
+      "description": "Die Winterblüte (Chimonanthus praecox) blüht mitten im Winter, von Dezember bis Februar, mit blassgelben, intensiv duftenden Blüten an kahlen Zweigen. Mehrstämmig mit Ballen für Eingänge und Terrassen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "208": {
+      "name": "Losbaum (Clerodendrum trichotomum)",
+      "description": "Der Losbaum (Clerodendrum trichotomum) blüht im August–September mit duftenden weißen Blüten, gefolgt von türkisblauen Beeren in roten Kelchen. Ein auffälliger Spätsaison-Akzent; mehrstämmig mit Ballen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "209": {
+      "name": "Zier-Hartriegel (Cornus alba, Cornus sanguinea)",
+      "description": "Zier-Hartriegel: Cornus alba 'Aurea' hat goldgelbes Laub und rote Wintertriebe, Cornus sanguinea 'Midwinter Fire' flammend orangerote Triebe. Sehr frostharte mehrstämmige Pflanzen für Winterfarbe.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "210": {
+      "name": "Blumen- und Pagoden-Hartriegel (Cornus florida, C. alternifolia, C. wilsoniana)",
+      "description": "Der Blumen-Hartriegel (Cornus florida) ist im Frühjahr mit großen weißen Hochblättern bedeckt und färbt sich im Herbst rot. Ebenfalls lieferbar: Pagoden-Hartriegel (Cornus alternifolia) mit etagenförmigen Ästen sowie Cornus wilsoniana. Mehrstämmige Pflanzen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "211": {
+      "name": "Guttaperchabaum (Eucommia ulmoides)",
+      "description": "Der Guttaperchabaum (Eucommia ulmoides) ist der einzige Baum gemäßigter Zonen mit Latex – ein zerrissenes Blatt bleibt durch elastische Fäden verbunden. Glänzendes Laub, stadtklima- und trockenheitsverträglich; mehrstämmig.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "212": {
+      "name": "Pfaffenhütchen (Euonymus europaeus)",
+      "description": "Das Pfaffenhütchen (Euonymus europaeus) ist ein heimischer Strauch, dessen rosarote Kapseln mit orangen Samen und rotes Laub den Herbst schmücken. Ideal für naturnahe Hecken und Vogelschutzgärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "213": {
+      "name": "Euptelea (Euptelea pleiosperma)",
+      "description": "Euptelea (Euptelea pleiosperma) ist ein seltener Baum aus China, der im zeitigen Frühjahr vor dem Laubaustrieb mit Büscheln roter Staubblätter blüht; das junge Laub ist rötlich. Eine Sammlerart für Parks und Arboreten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Fruchtbarer, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "214": {
+      "name": "Schneeglöckchenbaum (Halesia carolina)",
+      "description": "Der Schneeglöckchenbaum (Halesia carolina) trägt im April–Mai unzählige weiße, hängende Glockenblüten entlang der Zweige. Ein eleganter Kleinbaum für Gärten und Parks; mehrstämmig mit Ballen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "215": {
+      "name": "Sieben-Söhne-des-Himmels-Strauch (Heptacodium miconioides)",
+      "description": "Der Sieben-Söhne-des-Himmels-Strauch (Heptacodium miconioides) blüht im August–September mit duftenden weißen Blüten, gefolgt von dekorativen roten Kelchen; die Rinde löst sich in hellen Streifen. Eine wichtige späte Nahrungsquelle für Bienen und Schmetterlinge.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "216": {
+      "name": "Orangenkirsche (Idesia polycarpa)",
+      "description": "Die Orangenkirsche (Idesia polycarpa) hat große, herzförmige Blätter und duftende Blüten; weibliche Bäume tragen im Herbst und Winter hängende Trauben leuchtend roter Beeren. Ein seltener, exotisch wirkender Parkbaum.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Fruchtbarer, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "217": {
+      "name": "Echter Lorbeer (Laurus nobilis)",
+      "description": "Der Echte Lorbeer (Laurus nobilis) ist eine immergrüne mediterrane Pflanze mit aromatischen Blättern, die als Gewürz dienen. Leicht formbar; lieferbar mehrstämmig im Container für Terrassen, Innenhöfe und milde Klimate.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -12°C"
+      }
+    },
+    "218": {
+      "name": "Stern-Magnolie (Magnolia stellata)",
+      "description": "Die Stern-Magnolie (Magnolia stellata) ist im März–April vor dem Laubaustrieb mit duftenden weißen Sternblüten übersät. Eine kompakte Magnolie für kleine Gärten, Eingänge und Terrassen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "219": {
+      "name": "Blasenspiere 'Diabolo' (Physocarpus opulifolius)",
+      "description": "Die Blasenspiere 'Diabolo' (Physocarpus opulifolius) hat dunkelpurpurnes, fast schwarzes Laub und weißrosa Blüten im Juni. Sehr robust; lieferbar als große mehrstämmige Pflanzen von 2–3,5 m.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -35°C"
+      }
+    },
+    "220": {
+      "name": "Chinesische Pistazie (Pistacia chinensis)",
+      "description": "Die Chinesische Pistazie (Pistacia chinensis) hat gefiederte Blätter, die sich im Herbst flammend orangerot färben. Sehr trocken- und hitzeverträglich – ein ausgezeichneter Klimabaum für Städte.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "221": {
+      "name": "Flaum-Eiche (Quercus pubescens)",
+      "description": "Die Flaum-Eiche (Quercus pubescens) ist eine heimische Eiche warmer, trockener Standorte Südosteuropas mit behaartem Jungaustrieb. Ein ausgezeichneter Klimabaum für trockene und kalkhaltige Flächen; mehrstämmig.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne",
+        "watering": "Wenig Gießen",
+        "soil": "Trockener, gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "222": {
+      "name": "Pimpernuss (Staphylea pinnata)",
+      "description": "Die Pimpernuss (Staphylea pinnata) blüht im Mai mit duftenden, weißen hängenden Trauben, gefolgt von ungewöhnlichen, blasig aufgetriebenen Früchten. Ein heimischer, selten gesehener Strauch für Naturgärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "223": {
+      "name": "Japanischer Storaxbaum (Styrax japonicus)",
+      "description": "Der Japanische Storaxbaum (Styrax japonicus) trägt im Juni unzählige duftende weiße Glockenblüten, die unter den Zweigen hängen. Ein eleganter Kleinbaum für Gärten und Terrassen; mehrstämmig mit Ballen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Regelmäßiges Gießen",
+        "soil": "Saurer bis neutraler Boden",
+        "hardiness": "Winterhart bis -25°C"
+      }
+    },
+    "224": {
+      "name": "Schneeball (Viburnum opulus, V. lantana, V. tinus, V. × bodnantense)",
+      "description": "Schneeball-Arten: Gewöhnlicher Schneeball (Viburnum opulus) mit weißen Blüten und roten Beeren, die Sorte 'Roseum' mit Ballblüten, Wolliger Schneeball (V. lantana), der immergrüne V. tinus und V. × bodnantense 'Dawn' mit rosa Winterblüte.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -30°C"
+      }
+    },
+    "225": {
+      "name": "Szechuan-Pfeffer (Zanthoxylum simulans)",
+      "description": "Der Szechuan-Pfeffer (Zanthoxylum simulans) ist ein aromatischer Strauch oder Kleinbaum mit dornigen Zweigen und roten Früchten, die als Gewürz dienen. Eine ungewöhnliche Art für Nutz- und Sammlergärten.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -20°C"
+      }
+    },
+    "226": {
+      "name": "Mahonie 'Charity' (Mahonia × media)",
+      "description": "Die Mahonie 'Charity' (Mahonia × media) ist ein immergrüner Strauch mit stechpalmenähnlichen Blättern und aufrechten Trauben duftender gelber Blüten von November bis Januar. Ideal für Schatten und als Winternahrung für Hummeln.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Halbschatten bis Schatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Verschiedene Bodentypen",
+        "hardiness": "Winterhart bis -15°C"
+      }
+    },
+    "227": {
+      "name": "Himmelsbambus (Nandina domestica)",
+      "description": "Der Himmelsbambus (Nandina domestica) ist ein immergrüner Strauch mit feinem, gefiedertem Laub, das sich im Winter rot färbt, weißen Sommerblüten und roten Herbstbeeren. Für moderne Gärten, Kübel und Terrassen.",
+      "details": {
+        "height": "Alle Größen verfügbar",
+        "sunlight": "Volle Sonne bis Halbschatten",
+        "watering": "Mäßiges Gießen",
+        "soil": "Gut durchlässiger Boden",
+        "hardiness": "Winterhart bis -15°C"
+      }
     }
   }
 }

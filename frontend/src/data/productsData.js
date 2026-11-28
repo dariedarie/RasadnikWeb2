@@ -3352,6 +3352,1350 @@ export const products = [
       soil: 'Različiti tipovi zemljišta',
       hardiness: 'Otporna na mraz do -25°C'
     }
+  },
+  // ==================== IZ PONUDE VOORRAAD ENGELS 28.11.2026 (ID: 164-227) ====================
+  {
+    id: 164,
+    name: 'Frejzerova jela (Abies fraseri)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/brad-fraser-abies-fraseri.jpg',
+    images: [
+      '/images/brad-fraser-abies-fraseri.jpg',
+      '/images/brad-fraser-abies-fraseri-2.jpg'
+    ],
+    description: 'Frejzerova jela (Abies fraseri) iz Apalačkih planina ima gustu, pravilnu kupastu krunu i mirisne, mekane iglice koje dugo ne opadaju. Krupni primerci za parkove i reprezentativne vrtove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 165,
+    name: 'Javor zmijske kore (Acer grosseri, Acer rufinerve)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/artar-scoarta-de-sarpe-acer-grosseri.jpg',
+    images: [
+      '/images/artar-scoarta-de-sarpe-acer-grosseri.jpg',
+      '/images/artar-scoarta-de-sarpe-acer-grosseri-2.jpg'
+    ],
+    description: 'Javori zmijske kore (Acer grosseri, Acer rufinerve, Acer conspicuum \'Red Flamingo\') imaju zelenu koru sa belim prugama i narandžasto-crvenu jesenju boju. U ponudi i Acer carpinifolium, javor sa listom graba.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Vlažna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 166,
+    name: 'Maklen (Acer monspessulanum)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/artar-de-montpellier-acer-monspessulanum.jpg',
+    images: [
+      '/images/artar-de-montpellier-acer-monspessulanum.jpg',
+      '/images/artar-de-montpellier-acer-monspessulanum-2.jpg'
+    ],
+    description: 'Maklen (Acer monspessulanum) je mediteranski javor sitnih trokrakih listova, veoma otporan na sušu, vrućinu i krečnjačko zemljište. Odlično klimatsko drvo za gradove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Suva, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 167,
+    name: 'Divlji kesten (Aesculus hippocastanum, Aesculus × carnea)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/castan-salbatic-aesculus-hippocastanum.jpg',
+    images: [
+      '/images/castan-salbatic-aesculus-hippocastanum.jpg',
+      '/images/castan-salbatic-aesculus-hippocastanum-2.jpg'
+    ],
+    description: 'Divlji kesten (Aesculus hippocastanum) je klasično parkovsko drvo sa belim cvetnim svećama u maju i širokom senovitom krunom. Crvenocvetni Aesculus × carnea \'Briotii\' je manji i manje napadaju moljci miniri.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Plodna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 168,
+    name: 'Bela jova (Alnus incana)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/arin-alb-alnus-incana.jpg',
+    images: [
+      '/images/arin-alb-alnus-incana.jpg',
+      '/images/arin-alb-alnus-incana-2.jpg'
+    ],
+    description: 'Bela jova (Alnus incana) je izuzetno otporno pionirsko drvo koje vezuje azot i raste i na siromašnim, vlažnim zemljištima. Sorta \'Aurea\' ima zlatnožuto lišće i narandžaste rese zimi.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -40°C'
+    }
+  },
+  {
+    id: 169,
+    name: 'Ermanova breza (Betula ermanii)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/mesteacan-erman-betula-ermanii.jpg',
+    images: [
+      '/images/mesteacan-erman-betula-ermanii.jpg',
+      '/images/mesteacan-erman-betula-ermanii-2.jpg'
+    ],
+    description: 'Ermanova breza (Betula ermanii) iz severoistočne Azije ima kremasto-ružičastu koru koja se ljušti u tankim listićima i zlatnožutu jesenju boju. Sorta \'Holland\' je selekcija sa posebno dekorativnom korom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 170,
+    name: 'Papirna breza (Betula papyrifera)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/mesteacan-de-hartie-betula-papyrifera.jpg',
+    images: [
+      '/images/mesteacan-de-hartie-betula-papyrifera.jpg',
+      '/images/mesteacan-de-hartie-betula-papyrifera-2.jpg'
+    ],
+    description: 'Papirna breza (Betula papyrifera) iz Severne Amerike ima snežnobelu koru koja se ljušti kao papir, krupnije lišće od domaće breze i zlatnožutu jesenju boju.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -40°C'
+    }
+  },
+  {
+    id: 171,
+    name: 'Kamasija (Camassia leichtlinii \'Caerulea\')',
+    category: 'perene',
+    categories: ['perene'],
+    price: 0,
+    image: '/images/camassia-leichtlinii.jpg',
+    images: [
+      '/images/camassia-leichtlinii.jpg',
+      '/images/camassia-leichtlinii-2.jpg'
+    ],
+    description: 'Kamasija (Camassia leichtlinii \'Caerulea\') je lukovičasta trajnica sa plavim zvezdastim cvetovima na stabljikama od 60–90 cm u maju i junu. Idealna za prirodne livade i ivice vode.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Vlažna, plodna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 172,
+    name: 'Plavi atlaski kedar (Cedrus atlantica \'Glauca\')',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/cedru-albastru-cedrus-atlantica-glauca.jpg',
+    images: [
+      '/images/cedru-albastru-cedrus-atlantica-glauca.jpg',
+      '/images/cedru-albastru-cedrus-atlantica-glauca-2.jpg'
+    ],
+    description: 'Plavi atlaski kedar (Cedrus atlantica \'Glauca\') ima srebrnoplave iglice i široku, slojevitu krunu. Reprezentativni solitar za parkove i velike vrtove, otporan na sušu kada se ukoreni.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 173,
+    name: 'Lavsonov pačempres (Chamaecyparis lawsoniana)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/chiparos-lawson-chamaecyparis-lawsoniana.jpg',
+    images: [
+      '/images/chiparos-lawson-chamaecyparis-lawsoniana.jpg',
+      '/images/chiparos-lawson-chamaecyparis-lawsoniana-2.jpg'
+    ],
+    description: 'Lavsonov pačempres \'Ivonne\' (Chamaecyparis lawsoniana) ima zlatnožute, mekane grančice i uskokupastu formu. Isporučuju se krupni solitari od 4–4,5 m.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Vlažna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 174,
+    name: 'Američko žuto drvo (Cladrastis kentukea)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/cladrastis-kentukea.jpg',
+    images: [
+      '/images/cladrastis-kentukea.jpg',
+      '/images/cladrastis-kentukea-2.jpg'
+    ],
+    description: 'Američko žuto drvo (Cladrastis kentukea) cveta u junu mirisnim belim grozdovima nalik glicini, a u jesen dobija zlatnožutu boju. Retko, elegantno parkovsko drvo srednje veličine.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 175,
+    name: 'Japanski dren (Cornus kousa)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/corn-japonez-cornus-kousa.jpg',
+    images: [
+      '/images/corn-japonez-cornus-kousa.jpg',
+      '/images/corn-japonez-cornus-kousa-2.jpg'
+    ],
+    description: 'Japanski dren (Cornus kousa) u junu je prekriven belim zvezdastim cvetovima, u jesen ima jestive plodove nalik jagodi i crvenu boju lišća. Cornus kousa var. chinensis ima krupnije cvetove; u ponudi stablašice i višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 176,
+    name: 'Dren (Cornus mas, Cornus officinalis)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/corn-cornus-mas.jpg',
+    images: [
+      '/images/corn-cornus-mas.jpg',
+      '/images/corn-cornus-mas-2.jpg'
+    ],
+    description: 'Dren (Cornus mas) cveta žutim cvetićima već u februaru i martu, pre listanja, a daje crvene jestive plodove za džem i sokove. U ponudi i japanski dren (Cornus officinalis), stablašice i višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Malo zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 177,
+    name: 'Leska (Corylus avellana)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/alun-corylus-avellana.jpg',
+    images: [
+      '/images/alun-corylus-avellana.jpg',
+      '/images/alun-corylus-avellana-2.jpg'
+    ],
+    description: 'Leska (Corylus avellana) u ponudi kao stablašica, višestablašica i žbun, uključujući ukrasne sorte \'Purple Umbrella\', \'Scooter\' i \'Red Majestic\' sa uvijenim granama i crvenim lišćem.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 178,
+    name: 'Japanska kriptomerija (Cryptomeria japonica)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/cedru-japonez-cryptomeria-japonica.jpg',
+    images: [
+      '/images/cedru-japonez-cryptomeria-japonica.jpg',
+      '/images/cedru-japonez-cryptomeria-japonica-2.jpg'
+    ],
+    description: 'Japanska kriptomerija (Cryptomeria japonica) je kupasti četinar mekanih iglica i crvenkaste vlaknaste kore, koji zimi dobija bronzanu nijansu. Krupni primerci, granati od osnove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 179,
+    name: 'Kineska jela (Cunninghamia lanceolata)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/brad-chinezesc-cunninghamia-lanceolata.jpg',
+    images: [
+      '/images/brad-chinezesc-cunninghamia-lanceolata.jpg',
+      '/images/brad-chinezesc-cunninghamia-lanceolata-2.jpg'
+    ],
+    description: 'Kineska jela (Cunninghamia lanceolata) je egzotičan četinar sa sjajnim, kopljastim iglicama i kupastom krunom. Retka vrsta za parkove i kolekcije, u ponudi kao krupne stablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -18°C'
+    }
+  },
+  {
+    id: 180,
+    name: 'Zimzelena dafina (Elaeagnus × ebbingei)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/salcioara-sempervirescenta-elaeagnus-ebbingei.jpg',
+    images: [
+      '/images/salcioara-sempervirescenta-elaeagnus-ebbingei.jpg',
+      '/images/salcioara-sempervirescenta-elaeagnus-ebbingei-2.jpg'
+    ],
+    description: 'Zimzelena dafina (Elaeagnus × ebbingei) ima kožasto lišće sa srebrnastim naličjem i mirisne cvetove u oktobru i novembru. Otporna na vetar i so; u ponudi kao žbun, stablašica, višestablašica, špalir, kugla i gotova živa ograda.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Malo zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -18°C'
+    }
+  },
+  {
+    id: 181,
+    name: 'Eukaliptus (Eucalyptus gunnii)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/eucalipt-eucalyptus-gunnii.jpg',
+    images: [
+      '/images/eucalipt-eucalyptus-gunnii.jpg',
+      '/images/eucalipt-eucalyptus-gunnii-2.jpg'
+    ],
+    description: 'Eukaliptus (Eucalyptus gunnii) je najotpornija vrsta eukaliptusa, zimzelena sa srebrnoplavim, mirisnim lišćem i brzim rastom. U ponudi stablašice u kontejneru.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -15°C'
+    }
+  },
+  {
+    id: 182,
+    name: 'Kentaki drvo kafe (Gymnocladus dioica)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/arborele-de-cafea-gymnocladus-dioica.jpg',
+    images: [
+      '/images/arborele-de-cafea-gymnocladus-dioica.jpg',
+      '/images/arborele-de-cafea-gymnocladus-dioica-2.jpg'
+    ],
+    description: 'Kentaki drvo kafe (Gymnocladus dioica) ima ogromne dvostruko perasto složene listove, kasno lista i ima upečatljivu zimsku siluetu. Veoma otporno na sušu i gradske uslove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 183,
+    name: 'Kalina (Ligustrum vulgare, Ligustrum japonicum)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/lemn-cainesc-ligustrum.jpg',
+    images: [
+      '/images/lemn-cainesc-ligustrum.jpg',
+      '/images/lemn-cainesc-ligustrum-2.jpg'
+    ],
+    description: 'Kalina (Ligustrum vulgare) je domaći, veoma otporan žbun za žive ograde, a japanska kalina (Ligustrum japonicum) zimzelena stablašica sjajnog lišća za terase i mediteranske vrtove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 184,
+    name: 'Lindera (Lindera benzoin)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/lindera-benzoin.jpg',
+    images: [
+      '/images/lindera-benzoin.jpg',
+      '/images/lindera-benzoin-2.jpg'
+    ],
+    description: 'Lindera (Lindera benzoin) cveta sitnim žutim cvetovima rano u proleće, ima aromatično lišće i zlatnožutu jesenju boju. Retka vrsta, u ponudi kao stablašice u kontejneru.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 185,
+    name: 'Maklura (Maclura pomifera)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/maclura-pomifera.jpg',
+    images: [
+      '/images/maclura-pomifera.jpg',
+      '/images/maclura-pomifera-2.jpg'
+    ],
+    description: 'Maklura (Maclura pomifera) je izuzetno otporno drvo na sušu i vrućinu, sa sjajnim lišćem, zlatnožutom jesenjom bojom i krupnim zelenim plodovima. Istorijski korišćena za neprobojne žive ograde.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 186,
+    name: 'Američke magnolije (Magnolia acuminata, M. tripetala, M. virginiana)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/magnolii-americane-magnolia-acuminata.jpg',
+    images: [
+      '/images/magnolii-americane-magnolia-acuminata.jpg',
+      '/images/magnolii-americane-magnolia-acuminata-2.jpg'
+    ],
+    description: 'Američke magnolije: Magnolia acuminata (krastavčasta magnolija) je visoko, veoma otporno drvo, M. tripetala ima ogromno lišće dugo do 50 cm, a M. virginiana mirisne kremaste cvetove leti.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Vlažna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 187,
+    name: 'Nisa (Nyssa sylvatica)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/tupelo-nyssa-sylvatica.jpg',
+    images: [
+      '/images/tupelo-nyssa-sylvatica.jpg',
+      '/images/tupelo-nyssa-sylvatica-2.jpg'
+    ],
+    description: 'Nisa ili tupelo (Nyssa sylvatica) ima jednu od najlepših jesenjih boja: lišće postaje plamenocrveno, narandžasto i ljubičasto. Podnosi i vlažna zemljišta.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 188,
+    name: 'Pinj i alepski bor (Pinus pinea, Pinus halepensis)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/pin-de-italia-pinus-pinea.jpg',
+    images: [
+      '/images/pin-de-italia-pinus-pinea.jpg',
+      '/images/pin-de-italia-pinus-pinea-2.jpg'
+    ],
+    description: 'Pinj (Pinus pinea) sa karakterističnom kišobranastom krunom i jestivim pinjolima i alepski bor (Pinus halepensis), izuzetno otporan na sušu. Mediteranski borovi za tople krajeve i obalu.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Suva, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -15°C'
+    }
+  },
+  {
+    id: 189,
+    name: 'Stubasti borovac (Pinus strobus \'Fastigiata\')',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/pin-strob-columnar-pinus-strobus-fastigiata.jpg',
+    images: [
+      '/images/pin-strob-columnar-pinus-strobus-fastigiata.jpg',
+      '/images/pin-strob-columnar-pinus-strobus-fastigiata-2.jpg'
+    ],
+    description: 'Stubasti borovac (Pinus strobus \'Fastigiata\') ima usku, uspravnu krunu i duge, mekane plavozelene iglice. Elegantan vertikalni akcenat za vrtove i parkove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 190,
+    name: 'Bela i siva topola (Populus alba, Populus × canescens)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/plop-alb-populus-alba.jpg',
+    images: [
+      '/images/plop-alb-populus-alba.jpg',
+      '/images/plop-alb-populus-alba-2.jpg'
+    ],
+    description: 'Bela topola (Populus alba) i siva topola (Populus × canescens) imaju lišće sa belim, srebrnastim naličjem i brzo rastu. Sorte \'Raket\', \'De Moffart\' i \'Witte van Haamstede\' za drvorede i vetrozaštitne pojaseve.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 191,
+    name: 'Badem (Prunus dulcis)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/migdal-prunus-dulcis.jpg',
+    images: [
+      '/images/migdal-prunus-dulcis.jpg',
+      '/images/migdal-prunus-dulcis-2.jpg'
+    ],
+    description: 'Badem (Prunus dulcis) cveta među prvima u proleće, ružičasto-belim cvetovima pre listanja, i daje jestive bademe. Stablašice u kontejneru za tople, sunčane položaje.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Suva, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 192,
+    name: 'Kuglasta višnja (Prunus × eminens \'Umbraculifera\')',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/visin-globular-prunus-eminens-umbraculifera.jpg',
+    images: [
+      '/images/visin-globular-prunus-eminens-umbraculifera.jpg',
+      '/images/visin-globular-prunus-eminens-umbraculifera-2.jpg'
+    ],
+    description: 'Kuglasta višnja (Prunus × eminens \'Umbraculifera\') ima gustu, prirodno okruglu krunu na stablu i bele cvetove u aprilu. Ostaje mala, idealna za uske ulice i male vrtove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 193,
+    name: 'Azijski hrastovi (Quercus acutissima, Quercus dentata)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/stejari-asiatici-quercus-acutissima.jpg',
+    images: [
+      '/images/stejari-asiatici-quercus-acutissima.jpg',
+      '/images/stejari-asiatici-quercus-acutissima-2.jpg'
+    ],
+    description: 'Azijski hrastovi: Quercus acutissima ima sjajne listove nalik pitomom kestenu i zlatnosmeđu jesenju boju, a Quercus dentata ogromne listove duge do 30 cm. Retke vrste za parkove i arboretume.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 194,
+    name: 'Skerletni hrast (Quercus coccinea, Quercus shumardii)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/stejar-stacojiu-quercus-coccinea.jpg',
+    images: [
+      '/images/stejar-stacojiu-quercus-coccinea.jpg',
+      '/images/stejar-stacojiu-quercus-coccinea-2.jpg'
+    ],
+    description: 'Skerletni hrast (Quercus coccinea) ima jednu od najjačih crvenih jesenjih boja među hrastovima. Šumardov hrast (Quercus shumardii) je sličan, ali bolje podnosi krečnjak i sušu.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 195,
+    name: 'Crnika (Quercus ilex)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/stejar-verde-quercus-ilex.jpg',
+    images: [
+      '/images/stejar-verde-quercus-ilex.jpg',
+      '/images/stejar-verde-quercus-ilex-2.jpg'
+    ],
+    description: 'Crnika (Quercus ilex) je zimzeleni mediteranski hrast tamnozelenog, kožastog lišća, otporan na sušu, vetar i so. Može se oblikovati orezivanjem; u ponudi stablašice i višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Malo zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -15°C'
+    }
+  },
+  {
+    id: 196,
+    name: 'Hrast plutnjak (Quercus suber)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/stejar-de-pluta-quercus-suber.jpg',
+    images: [
+      '/images/stejar-de-pluta-quercus-suber.jpg',
+      '/images/stejar-de-pluta-quercus-suber-2.jpg'
+    ],
+    description: 'Hrast plutnjak (Quercus suber) je zimzeleni mediteranski hrast sa debelom, mekom korom od plute. Upečatljivo, dugovečno drvo za tople krajeve, otporno na sušu.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -12°C'
+    }
+  },
+  {
+    id: 197,
+    name: 'Iva (Salix caprea)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/salcie-capreasca-salix-caprea.jpg',
+    images: [
+      '/images/salcie-capreasca-salix-caprea.jpg',
+      '/images/salcie-capreasca-salix-caprea-2.jpg'
+    ],
+    description: 'Iva (Salix caprea) u martu je prekrivena srebrnastim, kasnije zlatnožutim resama – jedna od najvažnijih ranih biljaka za pčele. Otporno pionirsko drvo za prirodne vrtove i parkove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 198,
+    name: 'Japanski kišobranasti bor (Sciadopitys verticillata)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/pin-umbrela-japonez-sciadopitys-verticillata.jpg',
+    images: [
+      '/images/pin-umbrela-japonez-sciadopitys-verticillata.jpg',
+      '/images/pin-umbrela-japonez-sciadopitys-verticillata-2.jpg'
+    ],
+    description: 'Japanski kišobranasti bor (Sciadopitys verticillata) ima sjajne, debele iglice raspoređene u pršljenove kao žbice kišobrana. Sporo rastući, ekskluzivni četinar; u ponudi solitari od 80 do 250 cm.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 199,
+    name: 'Tamaris (Tamarix gallica)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/tamarix-gallica.jpg',
+    images: [
+      '/images/tamarix-gallica.jpg',
+      '/images/tamarix-gallica-2.jpg'
+    ],
+    description: 'Tamaris (Tamarix gallica) ima tanko, perasto lišće i oblake ružičastih cvetova leti. Izuzetno otporan na so, vetar i sušu – idealan za obalu i otvorene položaje.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 200,
+    name: 'Tuja Brabant (Thuja occidentalis \'Brabant\')',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/tuia-brabant-thuja-occidentalis-brabant.jpg',
+    images: [
+      '/images/tuia-brabant-thuja-occidentalis-brabant.jpg',
+      '/images/tuia-brabant-thuja-occidentalis-brabant-2.jpg'
+    ],
+    description: 'Tuja \'Brabant\' (Thuja occidentalis \'Brabant\') je najbrže rastuća tuja za žive ograde – do 30–40 cm godišnje, široko kupaste forme, zelena i zimi. U ponudi krupni primerci i solitari do 4,5 m.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 201,
+    name: 'Divovska tuja (Thuja plicata)',
+    category: 'cetinari',
+    categories: ['cetinari'],
+    price: 0,
+    image: '/images/tuia-gigantica-thuja-plicata.jpg',
+    images: [
+      '/images/tuia-gigantica-thuja-plicata.jpg',
+      '/images/tuia-gigantica-thuja-plicata-2.jpg'
+    ],
+    description: 'Divovska tuja (Thuja plicata) ima sjajne, aromatične grančice i brz rast; sorte \'Martin\' i \'Gelderland\' su odlične za visoke žive ograde i solitere. Bolje od drugih tuja podnosi senku i orezivanje.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 202,
+    name: 'Mongolska lipa (Tilia mongolica)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/tei-mongol-tilia-mongolica.jpg',
+    images: [
+      '/images/tei-mongol-tilia-mongolica.jpg',
+      '/images/tei-mongol-tilia-mongolica-2.jpg'
+    ],
+    description: 'Mongolska lipa (Tilia mongolica \'Buda\') ima sitne, duboko nazubljene listove, kompaktnu krunu i zlatnožutu jesenju boju. Manja lipa za ulice, trgove i vrtove; medonosna.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 203,
+    name: 'Mimoza (Acacia dealbata, Acacia pravissima)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/mimoza-acacia-dealbata.jpg',
+    images: [
+      '/images/mimoza-acacia-dealbata.jpg',
+      '/images/mimoza-acacia-dealbata-2.jpg'
+    ],
+    description: 'Mimoza (Acacia dealbata) krajem zime cveta mirisnim žutim kuglicama, uz srebrnasto, perasto zimzeleno lišće. Acacia pravissima ima trouglaste listiće i viseće grane. Krupne višestablašice za blage klime.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -10°C'
+    }
+  },
+  {
+    id: 204,
+    name: 'Javor cimetaste kore (Acer griseum)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/artar-cu-scoarta-de-hartie-acer-griseum.jpg',
+    images: [
+      '/images/artar-cu-scoarta-de-hartie-acer-griseum.jpg',
+      '/images/artar-cu-scoarta-de-hartie-acer-griseum-2.jpg'
+    ],
+    description: 'Javor cimetaste kore (Acer griseum) ima koru boje cimeta koja se ljušti u tankim listićima i jarkocrvenu jesenju boju. Jedan od najlepših malih javora; višestablašice u kontejneru.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 205,
+    name: 'Kalikant (Calycanthus floridus)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/calycanthus-floridus.jpg',
+    images: [
+      '/images/calycanthus-floridus.jpg',
+      '/images/calycanthus-floridus-2.jpg'
+    ],
+    description: 'Kalikant (Calycanthus floridus) cveta od maja do jula tamnocrvenim, mirisnim cvetovima sa aromom jagode i začina. Aromatična kora i zlatnožuta jesenja boja; višestablašice sa busenom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 206,
+    name: 'Hikori (Carya ovata)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/hickory-carya-ovata.jpg',
+    images: [
+      '/images/hickory-carya-ovata.jpg',
+      '/images/hickory-carya-ovata-2.jpg'
+    ],
+    description: 'Hikori (Carya ovata) ima upečatljivu koru koja se ljušti u dugim trakama, jestive orahe i zlatnožutu jesenju boju. Retko, dugovečno drvo za parkove; višestablašice sa busenom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Plodna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 207,
+    name: 'Zimocvet (Chimonanthus praecox)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/chimonanthus-praecox.jpg',
+    images: [
+      '/images/chimonanthus-praecox.jpg',
+      '/images/chimonanthus-praecox-2.jpg'
+    ],
+    description: 'Zimocvet (Chimonanthus praecox) cveta usred zime, od decembra do februara, bledožutim cvetovima izuzetno jakog mirisa na golim granama. Višestablašice sa busenom za ulaze i terase.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 208,
+    name: 'Klerodendrum (Clerodendrum trichotomum)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/clerodendrum-trichotomum.jpg',
+    images: [
+      '/images/clerodendrum-trichotomum.jpg',
+      '/images/clerodendrum-trichotomum-2.jpg'
+    ],
+    description: 'Klerodendrum (Clerodendrum trichotomum) cveta u avgustu i septembru mirisnim belim cvetovima, a zatim nosi tirkizne bobice u crvenim čašicama. Upečatljiv kasni akcenat; višestablašice sa busenom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 209,
+    name: 'Ukrasni svib (Cornus alba, Cornus sanguinea)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/sanger-decorativ-cornus-alba-sanguinea.jpg',
+    images: [
+      '/images/sanger-decorativ-cornus-alba-sanguinea.jpg',
+      '/images/sanger-decorativ-cornus-alba-sanguinea-2.jpg'
+    ],
+    description: 'Ukrasni svib: Cornus alba \'Aurea\' ima zlatnožuto lišće i crvene grane zimi, a Cornus sanguinea \'Midwinter Fire\' plamene narandžasto-crvene izdanke. Veoma otporne višestablašice za zimski kolorit.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 210,
+    name: 'Američki dren (Cornus florida, C. alternifolia, C. wilsoniana)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/corn-american-cornus-florida.jpg',
+    images: [
+      '/images/corn-american-cornus-florida.jpg',
+      '/images/corn-american-cornus-florida-2.jpg'
+    ],
+    description: 'Američki dren (Cornus florida) u proleće je prekriven krupnim belim brakteama, a u jesen ima crveno lišće. U ponudi i pagodasti dren (Cornus alternifolia) sa slojevitim granama i Cornus wilsoniana. Višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 211,
+    name: 'Eukomija (Eucommia ulmoides)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/eucommia-ulmoides.jpg',
+    images: [
+      '/images/eucommia-ulmoides.jpg'
+    ],
+    description: 'Eukomija (Eucommia ulmoides) je jedino drvo umerene klime koje sadrži kaučuk – pocepan list ostaje spojen elastičnim nitima. Sjajno lišće, otpornost na gradske uslove i sušu; višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 212,
+    name: 'Kurika (Euonymus europaeus)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/salba-moale-euonymus-europaeus.jpg',
+    images: [
+      '/images/salba-moale-euonymus-europaeus.jpg',
+      '/images/salba-moale-euonymus-europaeus-2.jpg'
+    ],
+    description: 'Kurika (Euonymus europaeus) je domaći žbun čiji ružičasto-crveni plodovi sa narandžastim semenom i crveno lišće krase jesen. Odlična za prirodne žive ograde i vrtove za ptice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 213,
+    name: 'Euptelea (Euptelea pleiosperma)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/euptelea-pleiosperma.jpg',
+    images: [
+      '/images/euptelea-pleiosperma.jpg',
+      '/images/euptelea-pleiosperma-2.jpg'
+    ],
+    description: 'Euptelea (Euptelea pleiosperma) je retko kinesko drvo koje u rano proleće cveta grozdovima crvenih prašnika pre listanja, a mlado lišće je crvenkasto. Kolekcionarska vrsta za parkove i arboretume.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Plodna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 214,
+    name: 'Halezija (Halesia carolina)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/halesia-carolina.jpg',
+    images: [
+      '/images/halesia-carolina.jpg',
+      '/images/halesia-carolina-2.jpg'
+    ],
+    description: 'Halezija (Halesia carolina) u aprilu i maju nosi bezbroj belih, visećih cvetova u obliku zvončića duž grana. Elegantno malo drvo za vrtove i parkove; višestablašice sa busenom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 215,
+    name: 'Heptakodijum (Heptacodium miconioides)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/heptacodium-miconioides.jpg',
+    images: [
+      '/images/heptacodium-miconioides.jpg',
+      '/images/heptacodium-miconioides-2.jpg'
+    ],
+    description: 'Heptakodijum (Heptacodium miconioides) cveta u avgustu i septembru mirisnim belim cvetovima, posle kojih ostaju crvene čašice, a kora se ljušti u svetlim trakama. Važna kasna paša za pčele i leptire.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 216,
+    name: 'Idezija (Idesia polycarpa)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/idesia-polycarpa.jpg',
+    images: [
+      '/images/idesia-polycarpa.jpg',
+      '/images/idesia-polycarpa-2.jpg'
+    ],
+    description: 'Idezija (Idesia polycarpa) ima krupne, srcolike listove i mirisne cvetove, a ženska stabla u jesen i zimu nose viseće grozdove jarkocrvenih bobica. Retko, egzotično parkovsko drvo.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Plodna, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 217,
+    name: 'Lovor (Laurus nobilis)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/dafin-laurus-nobilis.jpg',
+    images: [
+      '/images/dafin-laurus-nobilis.jpg',
+      '/images/dafin-laurus-nobilis-2.jpg'
+    ],
+    description: 'Lovor (Laurus nobilis) je zimzelena mediteranska biljka aromatičnog lišća koje se koristi kao začin. Lako se oblikuje; u ponudi višestablašice u kontejneru za terase, dvorišta i blage klime.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -12°C'
+    }
+  },
+  {
+    id: 218,
+    name: 'Zvezdasta magnolija (Magnolia stellata)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/magnolie-stelata-magnolia-stellata.jpg',
+    images: [
+      '/images/magnolie-stelata-magnolia-stellata.jpg',
+      '/images/magnolie-stelata-magnolia-stellata-2.jpg'
+    ],
+    description: 'Zvezdasta magnolija (Magnolia stellata) u martu i aprilu, pre listanja, prekrivena je mirisnim belim zvezdastim cvetovima. Kompaktna magnolija za male vrtove, ulaze i terase.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 219,
+    name: 'Fizokarpus \'Diabolo\' (Physocarpus opulifolius)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/physocarpus-opulifolius-diabolo.jpg',
+    images: [
+      '/images/physocarpus-opulifolius-diabolo.jpg',
+      '/images/physocarpus-opulifolius-diabolo-2.jpg'
+    ],
+    description: 'Fizokarpus \'Diabolo\' (Physocarpus opulifolius) ima tamnoljubičasto, skoro crno lišće i belo-ružičaste cvetove u junu. Veoma otporan; u ponudi krupne višestablašice od 2 do 3,5 m.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -35°C'
+    }
+  },
+  {
+    id: 220,
+    name: 'Kineska pistacija (Pistacia chinensis)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/fistic-chinezesc-pistacia-chinensis.jpg',
+    images: [
+      '/images/fistic-chinezesc-pistacia-chinensis.jpg',
+      '/images/fistic-chinezesc-pistacia-chinensis-2.jpg'
+    ],
+    description: 'Kineska pistacija (Pistacia chinensis) ima perasto lišće koje u jesen postaje plameno narandžasto-crveno. Veoma otporna na sušu i vrućinu – odlično klimatsko drvo za gradove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 221,
+    name: 'Medunac (Quercus pubescens)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/stejar-pufos-quercus-pubescens.jpg',
+    images: [
+      '/images/stejar-pufos-quercus-pubescens.jpg',
+      '/images/stejar-pufos-quercus-pubescens-2.jpg'
+    ],
+    description: 'Medunac (Quercus pubescens) je domaći hrast toplih, suvih staništa jugoistočne Evrope, sa dlakavim mladim lišćem. Odlično klimatsko drvo za sušne i krečnjačke terene; višestablašice.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce',
+      watering: 'Malo zalivanje',
+      soil: 'Suva, dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 222,
+    name: 'Klokoč (Staphylea pinnata)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/clocotis-staphylea-pinnata.jpg',
+    images: [
+      '/images/clocotis-staphylea-pinnata.jpg',
+      '/images/clocotis-staphylea-pinnata-2.jpg'
+    ],
+    description: 'Klokoč (Staphylea pinnata) u maju cveta mirisnim belim visećim grozdovima, a zatim nosi neobične naduvane plodove nalik mehurima. Domaći, retko viđen žbun za prirodne vrtove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 223,
+    name: 'Japanski stiraks (Styrax japonicus)',
+    category: 'liscari',
+    categories: ['liscari'],
+    price: 0,
+    image: '/images/styrax-japonicus.jpg',
+    images: [
+      '/images/styrax-japonicus.jpg',
+      '/images/styrax-japonicus-2.jpg'
+    ],
+    description: 'Japanski stiraks (Styrax japonicus) u junu nosi bezbroj belih, mirisnih zvonastih cvetova koji vise ispod grana. Elegantno malo drvo za vrtove i terase; višestablašice sa busenom.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Redovno zalivanje',
+      soil: 'Kisela do neutralna zemlja',
+      hardiness: 'Otporna na mraz do -25°C'
+    }
+  },
+  {
+    id: 224,
+    name: 'Udika i viburnum (Viburnum opulus, lantana, tinus, × bodnantense)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/calin-viburnum.jpg',
+    images: [
+      '/images/calin-viburnum.jpg',
+      '/images/calin-viburnum-2.jpg'
+    ],
+    description: 'Viburnumi: udika (Viburnum opulus) sa belim cvetovima i crvenim bobicama, sorta \'Roseum\' sa belim loptastim cvetovima, crna udika (V. lantana), zimzeleni V. tinus i V. × bodnantense \'Dawn\' koji cveta ružičasto zimi.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -30°C'
+    }
+  },
+  {
+    id: 225,
+    name: 'Sečuanski biber (Zanthoxylum simulans)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/piper-de-sichuan-zanthoxylum-simulans.jpg',
+    images: [
+      '/images/piper-de-sichuan-zanthoxylum-simulans.jpg',
+      '/images/piper-de-sichuan-zanthoxylum-simulans-2.jpg'
+    ],
+    description: 'Sečuanski biber (Zanthoxylum simulans) je aromatičan žbun ili malo drvo sa bodljikavim granama i crvenim plodovima koji se koriste kao začin. Neobična vrsta za jestive i kolekcionarske vrtove.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -20°C'
+    }
+  },
+  {
+    id: 226,
+    name: 'Mahonija \'Charity\' (Mahonia × media)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/mahonia-media-charity.jpg',
+    images: [
+      '/images/mahonia-media-charity.jpg',
+      '/images/mahonia-media-charity-2.jpg'
+    ],
+    description: 'Mahonija \'Charity\' (Mahonia × media) je zimzeleni žbun sa listovima nalik božikovini i uspravnim grozdovima mirisnih žutih cvetova od novembra do januara. Odlična za senku i zimsku pašu bumbara.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Polusenka do senka',
+      watering: 'Umereno zalivanje',
+      soil: 'Različiti tipovi zemljišta',
+      hardiness: 'Otporna na mraz do -15°C'
+    }
+  },
+  {
+    id: 227,
+    name: 'Nandina (Nandina domestica)',
+    category: 'siblje',
+    categories: ['siblje'],
+    price: 0,
+    image: '/images/bambus-sacru-nandina-domestica.jpg',
+    images: [
+      '/images/bambus-sacru-nandina-domestica.jpg',
+      '/images/bambus-sacru-nandina-domestica-2.jpg'
+    ],
+    description: 'Nandina (Nandina domestica) je zimzeleni žbun nežnog, perastog lišća koje zimi postaje crveno, sa belim cvetovima leti i crvenim bobicama u jesen. Za moderne vrtove, saksije i terase.',
+    inStock: true,
+    details: {
+      height: 'Dostupne sve visine',
+      sunlight: 'Puno sunce do polusenka',
+      watering: 'Umereno zalivanje',
+      soil: 'Dobro drenirana zemlja',
+      hardiness: 'Otporna na mraz do -15°C'
+    }
   }
 ];
 

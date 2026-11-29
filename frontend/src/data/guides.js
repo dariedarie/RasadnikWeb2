@@ -493,6 +493,156 @@ export const guides = [
         imageAlt: 'Winter-Linde (Tilia cordata)'
       }
     }
+  },
+  {
+    slug: 'arbori-multitulpina-peisagistica',
+    image: '/images/heptacodium-miconioides.jpg',
+    date: '2026-11-29',
+    products: [51, 204, 175, 215, 214, 223, 137, 106, 220, 209, 186, 112],
+    categories: ['liscari', 'siblje'],
+    meta: {
+      ro: {
+        title: 'Arbori Multitulpină pentru Peisagistică – Ghid de Alegere | PlantDGD',
+        description: 'Arbori multitulpină en gros pentru proiecte de peisagistică: specii recomandate, dimensiuni (înălțime, balot, container), plantare și întreținere. Livrare în toată Europa.',
+        h1: 'Arbori multitulpină pentru peisagistică',
+        excerpt: 'De ce arhitecții peisagiști aleg arbori multitulpină, ce specii funcționează cel mai bine și cum se specifică dimensiunile.',
+        imageAlt: 'Heptacodium miconioides multitulpină'
+      },
+      en: {
+        title: 'Multi-Stem Trees for Landscaping – Selection Guide | PlantDGD',
+        description: 'Wholesale multi-stem trees for landscape projects: recommended species, sizes (height, rootball, container), planting and aftercare. Delivery across Europe.',
+        h1: 'Multi-stem trees for landscaping',
+        excerpt: 'Why landscape architects choose multi-stem trees, which species work best and how to specify sizes.',
+        imageAlt: 'Multi-stem Heptacodium miconioides'
+      },
+      de: {
+        title: 'Mehrstämmige Bäume für die Landschaftsgestaltung – Ratgeber | PlantDGD',
+        description: 'Mehrstämmige Bäume im Großhandel für Landschaftsprojekte: empfohlene Arten, Größen (Höhe, Ballen, Container), Pflanzung und Pflege. Lieferung in ganz Europa.',
+        h1: 'Mehrstämmige Bäume für die Landschaftsgestaltung',
+        excerpt: 'Warum Landschaftsarchitekten mehrstämmige Bäume wählen, welche Arten sich bewähren und wie man Größen ausschreibt.',
+        imageAlt: 'Mehrstämmiger Heptacodium miconioides'
+      }
+    }
+  },
+  {
+    slug: 'specificatii-arbori-licitatii-publice',
+    image: '/images/plantdgd-arbori-ornamentali-cu-balot-transport.jpg',
+    date: '2026-11-29',
+    products: [53, 111, 79, 153, 126, 114, 162, 45, 106, 123],
+    categories: ['liscari'],
+    meta: {
+      ro: {
+        title: 'Cum se Specifică Arborii în Licitații Publice și Caiete de Sarcini | PlantDGD',
+        description: 'Ghid pentru primării, proiectanți și constructori: ce trebuie să conțină specificația arborilor într-un caiet de sarcini – circumferință, balot, transplantări, pașaport fitosanitar, garanție.',
+        h1: 'Cum se specifică arborii în licitațiile publice',
+        excerpt: 'Ce date tehnice trebuie trecute în caietul de sarcini pentru material dendrologic și cum pregătiți o ofertă conformă.',
+        imageAlt: 'Arbori ornamentali cu balot pregătiți pentru transport'
+      },
+      en: {
+        title: 'How to Specify Trees in Public Tenders and Specifications | PlantDGD',
+        description: 'Guide for municipalities, designers and contractors: what a tree specification in tender documents should include – girth, rootball, transplanting, plant passport, warranty.',
+        h1: 'How to specify trees in public tenders',
+        excerpt: 'Which technical data belong in a tree specification and how to prepare a compliant bid.',
+        imageAlt: 'Rootballed ornamental trees ready for transport'
+      },
+      de: {
+        title: 'Bäume in öffentlichen Ausschreibungen richtig ausschreiben | PlantDGD',
+        description: 'Ratgeber für Kommunen, Planer und Bauunternehmen: Was eine Baumausschreibung enthalten sollte – Stammumfang, Ballen, Verpflanzung, Pflanzenpass, Gewährleistung.',
+        h1: 'Bäume in öffentlichen Ausschreibungen richtig ausschreiben',
+        excerpt: 'Welche technischen Angaben in ein Leistungsverzeichnis für Bäume gehören und wie man ein konformes Angebot vorbereitet.',
+        imageAlt: 'Ballenbäume bereit für den Transport'
+      }
+    }
+  },
+  {
+    slug: 'arbori-pentru-zone-de-coasta-si-vant',
+    image: '/images/tamarix-gallica.jpg',
+    date: '2026-11-29',
+    products: [199, 195, 190, 180, 188, 196, 203, 217, 3, 44, 39, 155],
+    categories: ['liscari', 'cetinari', 'siblje'],
+    meta: {
+      ro: {
+        title: 'Arbori și Arbuști pentru Litoral, Vânt și Sare | PlantDGD',
+        description: 'Cele mai rezistente plante pentru zone de coastă și locuri expuse la vânt și sare: tamarix, stejar verde, plop alb, Elaeagnus, pin de Italia, pin negru. Livrare en gros în Europa.',
+        h1: 'Arbori și arbuști pentru litoral, vânt și sare',
+        excerpt: 'Ce specii rezistă la vânt puternic, aer sărat și sare de deszăpezire – pentru litoral, faleze și drumuri.',
+        imageAlt: 'Tamarix gallica pe litoral'
+      },
+      en: {
+        title: 'Trees and Shrubs for Coastal, Windy and Salty Sites | PlantDGD',
+        description: 'The toughest plants for coastal areas and sites exposed to wind and salt: tamarisk, holm oak, white poplar, Elaeagnus, stone pine, Austrian pine. Wholesale delivery across Europe.',
+        h1: 'Trees and shrubs for coastal, windy and salty sites',
+        excerpt: 'Which species withstand strong wind, salt spray and de-icing salt – for coasts, promenades and roads.',
+        imageAlt: 'Tamarix gallica on the coast'
+      },
+      de: {
+        title: 'Bäume und Sträucher für Küste, Wind und Salz | PlantDGD',
+        description: 'Die robustesten Pflanzen für Küsten und wind- und salzexponierte Standorte: Tamariske, Steineiche, Silber-Pappel, Ölweide, Pinie, Schwarzkiefer. Großhandel mit Lieferung in ganz Europa.',
+        h1: 'Bäume und Sträucher für Küste, Wind und Salz',
+        excerpt: 'Welche Arten starken Wind, Salzgischt und Streusalz vertragen – für Küsten, Promenaden und Straßen.',
+        imageAlt: 'Tamarix gallica an der Küste'
+      }
+    }
+  },
+  {
+    slug: 'arbori-cu-scoarta-decorativa',
+    image: '/images/artar-cu-scoarta-de-hartie-acer-griseum.jpg',
+    date: '2026-11-29',
+    products: [204, 169, 170, 165, 137, 108, 110, 107, 209, 206, 196, 64],
+    categories: ['liscari', 'siblje'],
+    meta: {
+      ro: {
+        title: 'Arbori cu Scoarță Decorativă – Frumoși și Iarna | PlantDGD',
+        description: 'Arbori cu scoarță decorativă pentru grădini și spații publice: arțar cu scoarță de hârtie, mesteceni albi, arțari cu scoarță de șarpe, Parrotia, sânger cu tulpini roșii.',
+        h1: 'Arbori cu scoarță decorativă, frumoși și iarna',
+        excerpt: 'Speciile care rămân spectaculoase după căderea frunzelor, datorită scoarței colorate sau exfoliate.',
+        imageAlt: 'Scoarța exfoliată a arțarului Acer griseum'
+      },
+      en: {
+        title: 'Trees with Ornamental Bark – Winter Interest | PlantDGD',
+        description: 'Trees with ornamental bark for gardens and public spaces: paperbark maple, white-stemmed birches, snakebark maples, Parrotia, red-stemmed dogwood.',
+        h1: 'Trees with ornamental bark for winter interest',
+        excerpt: 'The species that stay spectacular after leaf fall thanks to coloured or peeling bark.',
+        imageAlt: 'Peeling bark of Acer griseum'
+      },
+      de: {
+        title: 'Bäume mit Zierrinde – schön auch im Winter | PlantDGD',
+        description: 'Bäume mit dekorativer Rinde für Gärten und öffentliches Grün: Zimt-Ahorn, weißrindige Birken, Schlangenhaut-Ahorne, Parrotia, rotstieliger Hartriegel.',
+        h1: 'Bäume mit Zierrinde – schön auch im Winter',
+        excerpt: 'Die Arten, die dank farbiger oder abblätternder Rinde auch nach dem Laubfall begeistern.',
+        imageAlt: 'Abblätternde Rinde von Acer griseum'
+      }
+    }
+  },
+  {
+    slug: 'arbori-mici-pentru-gradini-mici',
+    image: '/images/corn-japonez-cornus-kousa.jpg',
+    date: '2026-11-29',
+    products: [175, 218, 106, 46, 192, 223, 214, 78, 116, 210, 65, 147],
+    categories: ['liscari'],
+    meta: {
+      ro: {
+        title: 'Arbori Mici pentru Grădini Mici și Curți | PlantDGD',
+        description: 'Cei mai buni arbori mici pentru grădini, curți interioare și terase: corn japonez, magnolie stelată, Amelanchier, arțar japonez, vișin globular, Styrax. Dimensiuni la maturitate.',
+        h1: 'Arbori mici pentru grădini mici și curți',
+        excerpt: 'Arbori care rămân sub 6–8 m, cu flori, fructe sau culoare de toamnă – potriviți pentru spații restrânse.',
+        imageAlt: 'Corn japonez (Cornus kousa) în floare'
+      },
+      en: {
+        title: 'Small Trees for Small Gardens and Courtyards | PlantDGD',
+        description: 'The best small trees for gardens, courtyards and terraces: kousa dogwood, star magnolia, Amelanchier, Japanese maple, globe cherry, Styrax. Mature sizes compared.',
+        h1: 'Small trees for small gardens and courtyards',
+        excerpt: 'Trees that stay under 6–8 m, with flowers, fruit or autumn colour – suitable for tight spaces.',
+        imageAlt: 'Kousa dogwood (Cornus kousa) in flower'
+      },
+      de: {
+        title: 'Kleine Bäume für kleine Gärten und Innenhöfe | PlantDGD',
+        description: 'Die besten Kleinbäume für Gärten, Innenhöfe und Terrassen: Blumen-Hartriegel, Stern-Magnolie, Felsenbirne, Fächer-Ahorn, Kugel-Kirsche, Storaxbaum. Endgrößen im Vergleich.',
+        h1: 'Kleine Bäume für kleine Gärten und Innenhöfe',
+        excerpt: 'Bäume, die unter 6–8 m bleiben, mit Blüten, Früchten oder Herbstfarbe – ideal für wenig Platz.',
+        imageAlt: 'Japanischer Blumen-Hartriegel (Cornus kousa) in Blüte'
+      }
+    }
   }
 // Najnoviji vodiči prvi (isti datum zadržava redosled iz niza)
 ].sort((a, b) => b.date.localeCompare(a.date));

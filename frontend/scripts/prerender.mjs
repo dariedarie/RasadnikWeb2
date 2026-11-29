@@ -235,7 +235,7 @@ function blockHtml([type, data], labels, P) {
     case 'h2': return `<h2>${esc(data)}</h2>`;
     case 'p': return `<p>${inline(data, P)}</p>`;
     case 'ul': return `<ul>${data.map(i => `<li>${inline(i, P)}</li>`).join('')}</ul>`;
-    case 'table': return `<table><thead><tr>${data.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${data.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    case 'table': return `<table><thead><tr>${data.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${data.rows.map(r => `<tr>${r.map(c => `<td>${inline(c, P)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     case 'img': return `<img src="${encodeURI(data.src)}" alt="${esc(data.alt)}">`;
     case 'faq': return `<h2>${esc(labels.faq)}</h2>${data.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
     default: return '';

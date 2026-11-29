@@ -44,7 +44,7 @@ const Block = ({ block, lang, labels }) => {
             <tbody>
               {data.rows.map((row, r) => (
                 <tr key={r} style={{ background: r % 2 ? '#f9fbe7' : '#fff' }}>
-                  {row.map((cell, c) => <td key={c} style={{ padding: '9px 12px', borderBottom: '1px solid #e0e0e0', fontWeight: c === 0 ? 600 : 400 }}>{cell}</td>)}
+                  {row.map((cell, c) => <td key={c} style={{ padding: '9px 12px', borderBottom: '1px solid #e0e0e0', fontWeight: c === 0 ? 600 : 400 }}><RichText text={cell} lang={lang} /></td>)}
                 </tr>
               ))}
             </tbody>

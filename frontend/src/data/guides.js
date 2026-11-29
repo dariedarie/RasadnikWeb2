@@ -196,7 +196,7 @@ export const guides = [
   },
   {
     slug: 'plante-cu-balot-sau-in-container',
-    image: '/images/plantdgd-arbori-ornamentali-cu-balot-transport.jpg',
+    image: '/images/plantdgd-tuia-cu-balot-in-plasa.jpg',
     date: '2026-10-14',
     products: [7, 45, 1, 39, 5],
     categories: ['liscari', 'cetinari'],
@@ -206,21 +206,21 @@ export const guides = [
         description: 'Diferențele dintre plantele cu balot de pământ și cele în container (ghiveci): cost, perioadă de plantare, prindere, transport și când merită fiecare variantă.',
         h1: 'Plante cu balot sau în container: ce alegeți pentru proiect',
         excerpt: 'Cost, perioada de plantare, rata de prindere și transport: cum alegeți între plantele cu balot și cele în container pentru un proiect.',
-        imageAlt: 'Arbori ornamentali cu balot în camion, pregătiți pentru transport'
+        imageAlt: 'Tuia cu balot în plasă, pregătită pentru livrare'
       },
       en: {
         title: 'Balled or Container Plants? What to Choose for Your Project | PlantDGD',
         description: 'The differences between root-balled and container-grown plants: cost, planting season, establishment, transport and when each option makes sense.',
         h1: 'Balled or container plants: what to choose for your project',
         excerpt: 'Cost, planting season, establishment rate and transport: how to choose between balled and container plants for a project.',
-        imageAlt: 'Balled ornamental trees loaded on a truck for transport'
+        imageAlt: 'Rootballed thuja in netting, ready for delivery'
       },
       de: {
         title: 'Ballenware oder Containerware? Was passt zu Ihrem Projekt | PlantDGD',
         description: 'Die Unterschiede zwischen Ballen- und Containerpflanzen: Kosten, Pflanzzeit, Anwachsen, Transport und wann sich welche Variante lohnt.',
         h1: 'Ballenware oder Containerware: was passt zu Ihrem Projekt',
         excerpt: 'Kosten, Pflanzzeit, Anwachsrate und Transport: wie Sie zwischen Ballen- und Containerpflanzen für ein Projekt wählen.',
-        imageAlt: 'Zierbäume mit Ballen im LKW, bereit für den Transport'
+        imageAlt: 'Thuja mit Ballen im Netz, bereit zur Lieferung'
       }
     }
   },
@@ -346,7 +346,7 @@ export const guides = [
   },
   {
     slug: 'cum-comandati-plante-en-gros-europa',
-    image: '/images/plantdgd-arbori-ornamentali-cu-balot-transport.jpg',
+    image: '/images/plantdgd-camion-plante-en-gros-livrare-europa.jpg',
     date: '2026-11-16',
     products: [1, 39, 79, 53, 147, 9],
     categories: ['liscari', 'cetinari', 'ziva-ograda'],
@@ -356,21 +356,21 @@ export const guides = [
         description: 'Pașii unei comenzi de plante en gros cu livrare în toată Europa: lista de plante, oferta, pașaportul fitosanitar, transportul și perioada optimă de comandă.',
         h1: 'Cum comandați plante en gros cu livrare în Europa',
         excerpt: 'De la lista de plante la livrare: ce informații trimiteți, ce documente sunt necesare și când este cel mai bun moment pentru comandă.',
-        imageAlt: 'Arbori ornamentali cu balot pregătiți pentru transport'
+        imageAlt: 'Camion încărcat cu arbori și arbuști cu balot pentru livrare en gros'
       },
       en: {
         title: 'How to Order Wholesale Plants with Delivery Across Europe | PlantDGD',
         description: 'The steps of a wholesale plant order with delivery throughout Europe: plant list, quote, EU plant passport, transport and the best time to order.',
         h1: 'How to order wholesale plants with delivery across Europe',
         excerpt: 'From your plant list to delivery: what information to send, which documents are needed and when to order.',
-        imageAlt: 'Root-balled ornamental trees ready for transport'
+        imageAlt: 'Truck loaded with rootballed trees and shrubs for wholesale delivery'
       },
       de: {
         title: 'Pflanzen im Großhandel bestellen – Lieferung in ganz Europa | PlantDGD',
         description: 'So bestellen Sie Pflanzen im Großhandel mit Lieferung in ganz Europa: Pflanzenliste, Angebot, Pflanzenpass, Transport und der beste Bestellzeitpunkt.',
         h1: 'Pflanzen im Großhandel bestellen – mit Lieferung in ganz Europa',
         excerpt: 'Von der Pflanzenliste bis zur Lieferung: welche Angaben Sie senden, welche Dokumente nötig sind und wann Sie bestellen sollten.',
-        imageAlt: 'Zierbäume mit Ballen, bereit für den Transport'
+        imageAlt: 'LKW beladen mit Ballenbäumen und Sträuchern für die Großhandelslieferung'
       }
     }
   },
@@ -526,7 +526,7 @@ export const guides = [
   },
   {
     slug: 'specificatii-arbori-licitatii-publice',
-    image: '/images/plantdgd-arbori-ornamentali-cu-balot-transport.jpg',
+    image: '/images/plantdgd-descarcare-plante-la-santier.jpg',
     date: '2026-11-29',
     products: [53, 111, 79, 153, 126, 114, 162, 45, 106, 123],
     categories: ['liscari'],
@@ -536,21 +536,21 @@ export const guides = [
         description: 'Ghid pentru primării, proiectanți și constructori: ce trebuie să conțină specificația arborilor într-un caiet de sarcini – circumferință, balot, transplantări, pașaport fitosanitar, garanție.',
         h1: 'Cum se specifică arborii în licitațiile publice',
         excerpt: 'Ce date tehnice trebuie trecute în caietul de sarcini pentru material dendrologic și cum pregătiți o ofertă conformă.',
-        imageAlt: 'Arbori ornamentali cu balot pregătiți pentru transport'
+        imageAlt: 'Descărcarea plantelor la șantier'
       },
       en: {
         title: 'How to Specify Trees in Public Tenders and Specifications | PlantDGD',
         description: 'Guide for municipalities, designers and contractors: what a tree specification in tender documents should include – girth, rootball, transplanting, plant passport, warranty.',
         h1: 'How to specify trees in public tenders',
         excerpt: 'Which technical data belong in a tree specification and how to prepare a compliant bid.',
-        imageAlt: 'Rootballed ornamental trees ready for transport'
+        imageAlt: 'Unloading plants on site'
       },
       de: {
         title: 'Bäume in öffentlichen Ausschreibungen richtig ausschreiben | PlantDGD',
         description: 'Ratgeber für Kommunen, Planer und Bauunternehmen: Was eine Baumausschreibung enthalten sollte – Stammumfang, Ballen, Verpflanzung, Pflanzenpass, Gewährleistung.',
         h1: 'Bäume in öffentlichen Ausschreibungen richtig ausschreiben',
         excerpt: 'Welche technischen Angaben in ein Leistungsverzeichnis für Bäume gehören und wie man ein konformes Angebot vorbereitet.',
-        imageAlt: 'Ballenbäume bereit für den Transport'
+        imageAlt: 'Entladen der Pflanzen auf der Baustelle'
       }
     }
   },

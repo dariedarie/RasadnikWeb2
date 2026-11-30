@@ -156,8 +156,8 @@ export const guides = [
         imageAlt: 'Tall Leyland cypress hedge'
       },
       de: {
-        title: 'Schnellwachsende Hecken – die besten Pflanzen für Sichtschutz | PlantDGD',
-        description: 'Die schnellsten Heckenpflanzen: Leylandzypresse, Kirschlorbeer, Photinia, Bambus und Flieder. Jährlicher Zuwachs, Pflanzen pro Meter und Pflegeaufwand.',
+        title: 'Schnellwachsende Hecke als Sichtschutz – Pflanzen kaufen | PlantDGD',
+        description: 'Schnell wachsender Sichtschutz: Leylandzypresse, Kirschlorbeer, Photinia, Bambus und Flieder. Zuwachs pro Jahr, Pflanzen pro Meter, Pflege – und Heckenpflanzen im Großhandel kaufen.',
         h1: 'Schnellwachsende Hecken: welche Pflanzen wählen',
         excerpt: 'Sie brauchen schnell Sichtschutz? Die am schnellsten wachsenden Heckenpflanzen, ihr jährlicher Zuwachs und die Kompromisse.',
         imageAlt: 'Hohe Hecke aus Leylandzypressen'

@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { useParams, useNavigate, Link, Navigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { products, getProductById, categories } from '../data/productsData';
-import { getCategoryPageByCategoryId, pickLang, labels, productInCategory, productMeta, breadcrumbJsonLd, faqJsonLd, productPath, productIdFromParam } from '../data/seoPages';
+import { getCategoryPageByCategoryId, collectionPages, pickLang, labels, productInCategory, productMeta, breadcrumbJsonLd, faqJsonLd, productPath, productIdFromParam } from '../data/seoPages';
 import { getLangPrefix, buildHreflangUrls, getSeoLinks } from '../utils/i18nRoutes';
 import { guidesForProduct, guidePath, guideMeta, guideLabelsFor } from '../data/guides';
 import ImageLightbox from '../components/ImageLightbox';
@@ -206,13 +206,21 @@ const ProductDetails = () => {
 
         {/* Desna strana - informacije */}
         <div className="product-info-section">
-          {categoryPage ? (
-            <Link to={`${prefix}/${categoryPage.slug}`} className="product-category-badge" style={{textDecoration: 'none'}}>
-              {categoryName}
-            </Link>
-          ) : (
-            <div className="product-category-badge">{categoryName}</div>
-          )}
+          <div style={{display: 'flex', flexWrap: 'wrap', gap: 8, alignSelf: 'flex-start'}}>
+            {categoryPage ? (
+              <Link to={`${prefix}/${categoryPage.slug}`} className="product-category-badge" style={{textDecoration: 'none'}}>
+                {categoryName}
+              </Link>
+            ) : (
+              <div className="product-category-badge">{categoryName}</div>
+            )}
+            {/* Tematske kolekcije u kojima je proizvod (drvoredi, višestablašice...) */}
+            {collectionPages.filter(c => c.productIds.includes(product.id)).map(c => (
+              <Link key={c.slug} to={`${prefix}/${c.slug}`} className="product-category-badge" style={{textDecoration: 'none', background: '#fff', border: '1px solid #a5d6a7'}}>
+                {pickLang(c.content, i18n.language).name}
+              </Link>
+            ))}
+          </div>
 
           <h1 className="product-title">
             {translatedName}

@@ -15,7 +15,7 @@ import ExportPage from './pages/ExportPage';
 import GuidesIndex from './pages/GuidesIndex';
 import GuideArticle from './pages/GuideArticle';
 import { GUIDES_PATH } from './data/guides';
-import { categoryPages, exportPage } from './data/seoPages';
+import { categoryPages, collectionPages, exportPage } from './data/seoPages';
 import Footer from './components/Footer';
 import { SUPPORTED_LANGS, getLangPrefix } from './utils/i18nRoutes';
 
@@ -45,7 +45,7 @@ const PAGES = [
   { path: '/gallery', Component: Gallery },
   { path: `/${exportPage.slug}`, Component: ExportPage },
   // Landing stranice kategorija (/gard-viu-en-gros, /en/gard-viu-en-gros, ...)
-  ...categoryPages.map(page => ({ path: `/${page.slug}`, Component: CategoryPage, props: { page } }))
+  ...[...categoryPages, ...collectionPages].map(page => ({ path: `/${page.slug}`, Component: CategoryPage, props: { page } }))
 ];
 
 function App() {

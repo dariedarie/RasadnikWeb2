@@ -22,11 +22,11 @@ for (const name of ['seoPages', 'productsData', 'guides', 'stockData']) {
 const load = (name) => import(pathToFileURL(path.join(tmpDir, `${name}.mjs`)).href);
 const seo = await load('seoPages');
 const { products, categories } = await load('productsData');
-const { guides, guidesIndexFor, guideMeta, guideLabelsFor, guidePath, guidesForProduct, guidesForCategory, parseInlineLinks, GUIDES_PATH } = await load('guides');
+const { guides, getGuideBySlug, guidesIndexFor, guideMeta, guideLabelsFor, guidePath, guidesForProduct, guidesForCategory, parseInlineLinks, GUIDES_PATH } = await load('guides');
 const { productStock, stockLabels, formatSize } = await load('stockData');
 fs.rmSync(tmpDir, { recursive: true, force: true });
 
-const { SITE_URL, SUPPORTED_LANGS, buildLocalizedPath, categoryPages, exportPage, homeContent, labels, productInCategory,
+const { SITE_URL, SUPPORTED_LANGS, buildLocalizedPath, categoryPages, collectionPages, collectionProducts, exportPage, homeContent, labels, productInCategory,
   getCategoryPageByCategoryId, productMeta, productPath, breadcrumbJsonLd, faqJsonLd, itemListJsonLd, articleJsonLd } = seo;
 
 // Provera: svaki proizvod mora imati slug (seoPages.productSlugs) i 301 preusmerenje sa starog URL-a (vercel.json)
@@ -79,7 +79,7 @@ pages.push({
     jsonLd: [faqJsonLd(homeContent[L].faq)],
     body: `<h1>${esc(loc.home.title)}</h1><p>${esc(loc.home.subtitle)}</p>
 <h2>${esc(homeContent[L].introTitle)}</h2>${homeContent[L].intro.map(p => `<p>${esc(p)}</p>`).join('')}
-<h2>${esc(homeContent[L].categoriesTitle)}</h2><ul>${categoryPages.map(c => `<li><a href="${P(`/${c.slug}`)}">${esc(c.content[L].name)}</a></li>`).join('')}</ul>
+<h2>${esc(homeContent[L].categoriesTitle)}</h2><ul>${[...categoryPages, ...collectionPages].map(c => `<li><a href="${P(`/${c.slug}`)}">${esc(c.content[L].name)}</a></li>`).join('')}</ul>
 <h2>${esc(labels[L].faqTitle)}</h2>${homeContent[L].faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`
   })
 });
@@ -92,8 +92,12 @@ pages.push({
   })
 });
 
-for (const page of categoryPages) {
-  const list = products.filter(p => productInCategory(p, page.categoryId));
+const landingPages = [...categoryPages, ...collectionPages];
+for (const page of landingPages) {
+  const list = page.productIds ? collectionProducts(page, products) : products.filter(p => productInCategory(p, page.categoryId));
+  const pageGuides = page.guides ? page.guides.map(getGuideBySlug) : guidesForCategory(page.categoryId);
+  if (pageGuides.some(g => !g)) throw new Error(`prerender: /${page.slug} ima nepostojeći vodič u guides`);
+  if (page.productIds && list.length !== page.productIds.length) throw new Error(`prerender: /${page.slug} ima nepostojeći id proizvoda`);
   pages.push({
     path: `/${page.slug}`, image: page.image,
     build: (L, loc, P) => {
@@ -106,7 +110,8 @@ for (const page of categoryPages) {
           faqJsonLd(c.faq)
         ],
         body: `<h1>${esc(c.h1)}</h1>${c.intro.map(p => `<p>${esc(p)}</p>`).join('')}${productLinks(list, L, P)}
-<h2>${esc(labels[L].faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}${guideLinks(guidesForCategory(page.categoryId), L, P)}`
+<h2>${esc(labels[L].faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}${guideLinks(pageGuides, L, P)}
+<p>${landingPages.filter(o => o.slug !== page.slug).map(o => `<a href="${P(`/${o.slug}`)}">${esc(o.content[L].name)}</a>`).join(' · ')}</p>`
       };
     }
   });
@@ -160,7 +165,7 @@ for (const p of products) {
 <p>${esc(loc.products.priceOnRequest || '')} – <a href="${P('/contact')}">${esc(loc.productDetails.contactUs)}</a></p>
 ${specs ? `<h2>${esc(loc.productDetails.specifications)}</h2><ul>${specs}</ul>` : ''}
 ${stockHtml}${extraHtml}
-${catPage ? `<p><a href="${P(`/${catPage.slug}`)}">${esc(catPage.content[L].name)}</a></p>` : ''}${productLinks(related, L, P)}${guideLinks(guidesForProduct(p.id), L, P)}`
+${[...(catPage ? [catPage] : []), ...collectionPages.filter(c => c.productIds.includes(p.id))].map(c => `<p><a href="${P(`/${c.slug}`)}">${esc(c.content[L].name)}</a></p>`).join('')}${productLinks(related, L, P)}${guideLinks(guidesForProduct(p.id), L, P)}`
       };
     }
   });
@@ -328,7 +333,7 @@ const lastmodOf = (localPath) => {
   lastmodDb[localPath] = { hash: pageHash[localPath], date: today };
   return today;
 };
-const priority = (p) => (p === '/' ? '1.0' : p.startsWith(GUIDES_PATH) ? '0.7' : p === '/products' || p === `/${exportPage.slug}` || categoryPages.some(c => `/${c.slug}` === p) ? '0.9' : p.startsWith('/products/') ? '0.7' : '0.6');
+const priority = (p) => (p === '/' ? '1.0' : p.startsWith(GUIDES_PATH) ? '0.7' : p === '/products' || p === `/${exportPage.slug}` || landingPages.some(c => `/${c.slug}` === p) ? '0.9' : p.startsWith('/products/') ? '0.7' : '0.6');
 const xmlEsc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const entries = [];
 const byLang = Object.fromEntries(SUPPORTED_LANGS.map(l => [l, []]));

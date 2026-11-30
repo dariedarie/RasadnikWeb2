@@ -3,10 +3,10 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { products } from '../data/productsData';
-import { categoryPages, pickLang, labels, productInCategory, productPath, breadcrumbJsonLd, faqJsonLd, itemListJsonLd } from '../data/seoPages';
+import { categoryPages, collectionPages, collectionProducts, pickLang, labels, productInCategory, productPath, breadcrumbJsonLd, faqJsonLd, itemListJsonLd } from '../data/seoPages';
 import { getLangPrefix, getSeoLinks, SITE_URL } from '../utils/i18nRoutes';
 import './Products.css';
-import { guidesForCategory, guidePath, guideMeta, guideLabelsFor } from '../data/guides';
+import { guidesForCategory, getGuideBySlug, guidePath, guideMeta, guideLabelsFor } from '../data/guides';
 import { thumbSrc, mediumSrc, fallbackTo } from '../utils/images';
 
 const boxStyle = {
@@ -30,7 +30,9 @@ const CategoryPage = ({ page }) => {
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [page.slug]);
 
-  const categoryProducts = products.filter(p => productInCategory(p, page.categoryId));
+  // Kategorija filtrira po categoryId, tematska kolekcija ima zadatu listu proizvoda i vodiča
+  const categoryProducts = page.productIds ? collectionProducts(page, products) : products.filter(p => productInCategory(p, page.categoryId));
+  const pageGuides = page.guides ? page.guides.map(getGuideBySlug).filter(Boolean) : guidesForCategory(page.categoryId);
   const productName = (p) => t(`productDescriptions.${p.id}.name`, { defaultValue: p.name });
 
   const jsonLd = [
@@ -107,11 +109,11 @@ const CategoryPage = ({ page }) => {
       </section>
 
       {/* Vodiči za ovu kategoriju */}
-      {guidesForCategory(page.categoryId).length > 0 && (
+      {pageGuides.length > 0 && (
         <section style={boxStyle}>
           <h2 style={{color: '#2e7d32', fontWeight: 700, marginBottom: 12, fontSize: '1.4rem'}}>{guideLabelsFor(lang).useful}</h2>
           <ul style={{paddingLeft: 20, lineHeight: 1.9, marginBottom: 0}}>
-            {guidesForCategory(page.categoryId).map(g => (
+            {pageGuides.map(g => (
               <li key={g.slug}><Link to={`${prefix}${guidePath(g.slug)}`} style={{color: '#2e7d32', fontWeight: 600}}>{guideMeta(g, lang).h1}</Link></li>
             ))}
           </ul>
@@ -120,7 +122,7 @@ const CategoryPage = ({ page }) => {
 
       <section style={{...boxStyle, padding: '24px 32px'}}>
         <div style={{display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center'}}>
-          {categoryPages.filter(c => c.slug !== page.slug).map(c => (
+          {[...categoryPages, ...collectionPages].filter(c => c.slug !== page.slug).map(c => (
             <Link key={c.slug} to={`${prefix}/${c.slug}`} style={{padding: '10px 22px', border: '2px solid #2e7d32', borderRadius: 25, color: '#2e7d32', fontWeight: 600, textDecoration: 'none'}}>
               {pickLang(c.content, lang).name}
             </Link>

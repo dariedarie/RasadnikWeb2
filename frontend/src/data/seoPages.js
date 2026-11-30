@@ -414,7 +414,7 @@ export const categoryPages = [
         ],
         faq: [
           { q: 'Which ornamental trees suit street plantings?', a: 'Catalpa is widely used for boulevards and parks thanks to its broad crown and tolerance of urban conditions.' },
-          { q: 'Can olive trees survive Romanian winters?', a: 'Olive trees tolerate temperatures down to about -10°C. In regions with harsh winters, large containers and winter protection are recommended.' },
+          { q: 'Can olive trees survive cold winters?', a: 'Olive trees tolerate temperatures down to about -10°C. In regions with harsh winters, large containers and winter protection are recommended.' },
           { q: 'Do you deliver trees to the project site?', a: 'Yes, we arrange transport of plants to your project site anywhere in Europe.' }
         ]
       },
@@ -430,7 +430,7 @@ export const categoryPages = [
         ],
         faq: [
           { q: 'Welche Zierbäume eignen sich für Straßenpflanzungen?', a: 'Der Trompetenbaum wird dank seiner breiten Krone und Stadtklimatoleranz häufig für Alleen und Parks verwendet.' },
-          { q: 'Übersteht der Olivenbaum rumänische Winter?', a: 'Olivenbäume vertragen Temperaturen bis etwa -10°C. In Regionen mit strengen Wintern empfehlen sich große Kübel und Winterschutz.' },
+          { q: 'Übersteht der Olivenbaum kalte Winter?', a: 'Olivenbäume vertragen Temperaturen bis etwa -10°C. In Regionen mit strengen Wintern empfehlen sich große Kübel und Winterschutz.' },
           { q: 'Liefern Sie bis zur Baustelle?', a: 'Ja, wir organisieren den Transport bis zu Ihrem Projektstandort in ganz Europa.' }
         ]
       }
@@ -547,6 +547,241 @@ export const categoryPages = [
     }
   }
 ];
+
+// Tematske landing stranice (kolekcije) - ciljaju B2B pretrage po nameni, ne po kategoriji
+// ("Alleebäume Großhandel", "multi-stem trees wholesale"...). Proizvodi su zadati listom id-jeva,
+// vodiči listom slugova. Ista putanja na svim jezicima: /arbori-de-aliniament-en-gros, /en/..., /de/...
+export const collectionPages = [
+  {
+    slug: 'arbori-de-aliniament-en-gros',
+    image: '/images/platan-platanus-acerifolia.jpg',
+    productIds: [52, 53, 54, 161, 202, 64, 79, 96, 100, 97, 59, 63, 111, 75, 117, 125, 126, 147, 158, 163, 162, 114, 149, 153, 56, 151, 167, 65, 74, 122, 124, 129, 57, 58, 136, 138, 192, 154],
+    guides: ['arbori-pentru-aliniamente-stradale', 'arbori-columnari-pentru-strazi-inguste', 'specificatii-arbori-licitatii-publice'],
+    content: {
+      ro: {
+        name: 'Arbori de aliniament en gros',
+        h1: 'Arbori de aliniament en gros pentru străzi, bulevarde și parcuri',
+        title: 'Arbori de Aliniament En Gros – Tei, Arțar, Platan | PlantDGD',
+        description: 'Arbori de aliniament en gros cu tulpină formată, cu balot sau în container: tei, arțar, platan, carpen, ginkgo, gledicia, Pyrus Chanticleer. Pentru primării, antreprenori și licitații, livrare în toată Europa.',
+        intro: [
+          'Arborii de aliniament trebuie să aibă trunchi drept, coroană formată la înălțimea corectă și un sistem radicular compact, pregătit pentru plantarea în spațiul urban. PlantDGD furnizează arbori de aliniament en gros pentru primării, antreprenori de spații verzi, dezvoltatori imobiliari și firme de peisagistică din toată Europa.',
+          'Arborii sunt aprovizionați la comandă de la pepiniere partenere din Europa, în dimensiunile cerute în proiect: circumferința trunchiului (de exemplu 10-12, 14-16 sau 18-20 cm măsurată la 1 m), înălțimea tulpinii până la coroană și tipul de livrare – cu balot în plasă de sârmă sau în container. Pentru fiecare specie vedeți pe pagina produsului soiurile și dimensiunile disponibile la comandă.',
+          'Cele mai folosite specii pentru străzi sunt teiul (Tilia cordata \'Greenspire\', Tilia tomentosa, Tilia × europaea), arțarul (Acer platanoides, Acer campestre, Acer × freemanii), platanul, carpenul columnar, ginkgo, gledicia fără spini, părul ornamental Chanticleer, salcâmul japonez (Styphnolobium) și zelkova. Pentru străzi înguste recomandăm forme columnare, iar pentru bulevarde largi arbori cu coroană amplă.'
+        ],
+        faq: [
+          { q: 'Ce dimensiune de arbori de aliniament se folosește în proiectele publice?', a: 'În proiectele urbane se cer de obicei arbori cu circumferința trunchiului de 12-14 sau 14-16 cm, cu tulpina liberă de cel puțin 1,8-2,2 m și cu balot. Pentru rezultat imediat se pot livra și exemplare de 18-20 cm sau mai mari.' },
+          { q: 'Puteți livra arborii conform caietului de sarcini dintr-o licitație?', a: 'Da. Trimiteți-ne lista din caietul de sarcini (specie, soi, circumferință, înălțimea tulpinii, tip de balot) și vă confirmăm ce putem aproviziona și în ce termen, împreună cu documentele fitosanitare.' },
+          { q: 'Când se livrează arborii de aliniament cu balot?', a: 'Arborii cu balot se scot și se livrează în repaus vegetativ, toamna (din octombrie) și primăvara (până în aprilie). Arborii în container pot fi livrați și în afara acestor perioade.' },
+          { q: 'Livrați arbori de aliniament și în afara României?', a: 'Da, livrăm arbori de aliniament en gros în toată Europa, cu camionul, direct la șantier sau la depozitul dumneavoastră.' }
+        ]
+      },
+      en: {
+        name: 'Wholesale avenue & street trees',
+        h1: 'Wholesale avenue and street trees for cities, roads and parks',
+        title: 'Wholesale Street & Avenue Trees – Lime, Maple, Plane | PlantDGD',
+        description: 'Wholesale avenue and street trees, standard trees with root ball or in containers: lime, maple, plane, hornbeam, ginkgo, honey locust, Pyrus Chanticleer. For municipalities, contractors and tenders across Europe.',
+        intro: [
+          'Avenue trees need a straight trunk, a crown formed at the right clear-stem height and a compact root system ready for planting in urban conditions. PlantDGD supplies wholesale avenue and street trees to municipalities, green-space contractors, property developers and landscaping companies across Europe.',
+          'Trees are sourced to order from partner nurseries across Europe in the sizes specified for your project: trunk girth (for example 10-12, 14-16 or 18-20 cm measured at 1 m), clear-stem height and delivery type – wire-basket root ball or container. Each product page lists the cultivars and sizes available to order.',
+          'The most used street trees are lime (Tilia cordata \'Greenspire\', Tilia tomentosa, Tilia × europaea), maple (Acer platanoides, Acer campestre, Acer × freemanii), London plane, columnar hornbeam, ginkgo, thornless honey locust, ornamental pear Chanticleer, Japanese pagoda tree (Styphnolobium) and zelkova. For narrow streets we recommend columnar forms, for wide boulevards trees with a broad crown.'
+        ],
+        faq: [
+          { q: 'What size of avenue tree is used in public projects?', a: 'Urban projects usually specify trees with a trunk girth of 12-14 or 14-16 cm, a clear stem of at least 1.8-2.2 m and a root ball. For instant effect, 18-20 cm and larger specimens can also be supplied.' },
+          { q: 'Can you supply trees to a public tender specification?', a: 'Yes. Send us the tender list (species, cultivar, girth, clear-stem height, root-ball type) and we will confirm what we can source and when, together with the phytosanitary documents.' },
+          { q: 'When are root-balled avenue trees delivered?', a: 'Root-balled trees are lifted and delivered while dormant, in autumn (from October) and spring (until April). Container trees can also be delivered outside these periods.' },
+          { q: 'Which countries do you deliver avenue trees to?', a: 'We deliver wholesale avenue trees across Europe by truck, directly to the site or to your depot.' }
+        ]
+      },
+      de: {
+        name: 'Alleebäume im Großhandel',
+        h1: 'Alleebäume im Großhandel für Straßen, Alleen und Parks',
+        title: 'Alleebäume Großhandel – Linde, Ahorn, Platane | PlantDGD',
+        description: 'Alleebäume im Großhandel, Hochstämme mit Drahtballen oder im Container: Linde, Ahorn, Platane, Hainbuche, Ginkgo, Gleditschie, Pyrus Chanticleer. Für Kommunen, GaLaBau und Ausschreibungen in ganz Europa.',
+        intro: [
+          'Alleebäume brauchen einen geraden Stamm, eine auf der richtigen Stammhöhe aufgebaute Krone und einen kompakten Wurzelballen für den Straßenstandort. PlantDGD liefert Alleebäume im Großhandel an Kommunen, Garten- und Landschaftsbaubetriebe, Bauträger und Planungsbüros in ganz Europa.',
+          'Die Bäume werden auf Bestellung von Partnerbaumschulen in ganz Europa bezogen – in den Größen Ihres Leistungsverzeichnisses: Stammumfang (z. B. 10-12, 14-16 oder 18-20 cm, gemessen in 1 m Höhe), Stammhöhe und Ware – mit Drahtballen oder im Container. Auf jeder Produktseite finden Sie die lieferbaren Sorten und Größen.',
+          'Die gängigsten Straßenbäume sind Linde (Tilia cordata \'Greenspire\', Tilia tomentosa, Tilia × europaea), Ahorn (Acer platanoides, Acer campestre, Acer × freemanii), Platane, Säulen-Hainbuche, Ginkgo, dornenlose Gleditschie, Chinesische Wildbirne \'Chanticleer\', Schnurbaum (Styphnolobium) und Zelkove. Für schmale Straßen empfehlen wir Säulenformen, für breite Alleen großkronige Bäume.'
+        ],
+        faq: [
+          { q: 'Welche Größe haben Alleebäume in öffentlichen Projekten?', a: 'Üblich sind Hochstämme mit Stammumfang 12-14 oder 14-16 cm, Stammhöhe mindestens 1,8-2,2 m, mit Ballen. Für sofortige Wirkung können auch 18-20 cm und stärkere Qualitäten geliefert werden.' },
+          { q: 'Liefern Sie nach Leistungsverzeichnis einer Ausschreibung?', a: 'Ja. Senden Sie uns das Leistungsverzeichnis (Art, Sorte, Stammumfang, Stammhöhe, Ballenart) – wir bestätigen, was wir beschaffen können und zu welchem Termin, inklusive Pflanzenpass.' },
+          { q: 'Wann werden Alleebäume mit Ballen geliefert?', a: 'Ballenware wird in der Vegetationsruhe gerodet und geliefert, im Herbst (ab Oktober) und im Frühjahr (bis April). Containerbäume sind auch außerhalb dieser Zeiten lieferbar.' },
+          { q: 'In welche Länder liefern Sie Alleebäume?', a: 'Wir liefern Alleebäume im Großhandel per Lkw in ganz Europa, direkt auf die Baustelle oder an Ihren Betriebshof.' }
+        ]
+      }
+    }
+  },
+  {
+    slug: 'arbori-multitulpina-en-gros',
+    image: '/images/albizia-julibrissin-multitulpina.jpg',
+    productIds: [51, 204, 175, 214, 223, 137, 106, 220, 186, 112, 110, 165, 115, 116, 78, 43, 45, 50, 57, 60, 61, 63, 80, 96, 105, 111, 120, 125, 126, 129, 132, 138, 149, 153, 159, 160, 163, 176, 177, 194, 203, 210, 211, 213, 216, 217, 218, 221],
+    guides: ['arbori-multitulpina-peisagistica', 'arbori-cu-scoarta-decorativa', 'arbori-mici-pentru-gradini-mici'],
+    content: {
+      ro: {
+        name: 'Arbori multitulpină en gros',
+        h1: 'Arbori multitulpină en gros pentru peisagistică',
+        title: 'Arbori Multitulpină En Gros – Amelanchier, Acer, Parrotia | PlantDGD',
+        description: 'Arbori multitulpină en gros pentru curți interioare, grădini moderne și proiecte de peisagistică: Amelanchier, Acer griseum, Parrotia, Cornus kousa, mesteacăn, Albizia, Lagerstroemia. Livrare în toată Europa.',
+        intro: [
+          'Arborii multitulpină (cu mai multe trunchiuri pornite de la bază) sunt elementul preferat al arhitecților peisagiști pentru curți interioare, terase, grădini moderne și spații comerciale. Au aspect natural, sculptural, și oferă efect imediat chiar și în spații mici.',
+          'PlantDGD aprovizionează la comandă, de la pepiniere partenere din Europa, peste 40 de specii disponibile în formă multitulpină, în înălțimi de la 150-175 cm până la exemplare solitare de peste 4 m. Pe pagina fiecărui produs găsiți soiurile și dimensiunile marcate „multitulpină”.',
+          'Printre cele mai cerute sunt Amelanchier, Parrotia persica, arțarul cu scoarță de hârtie (Acer griseum), arțarii cu scoarță de șarpe, Cornus kousa, mesteacănul Doorenbos cu scoarță albă, Albizia, Lagerstroemia, magnoliile, Cercis și carpenul japonez. Scoarța decorativă, înflorirea și colorația de toamnă fac din ei puncte de atracție în orice anotimp.'
+        ],
+        faq: [
+          { q: 'Ce înseamnă arbore multitulpină?', a: 'Este un arbore format în pepinieră cu 3 până la 7 trunchiuri care pornesc de la bază sau de la mică înălțime. În listele de stoc apare de obicei cu codul „MS” (multi-stem).' },
+          { q: 'Ce dimensiuni au arborii multitulpină?', a: 'Se specifică prin înălțimea totală (de exemplu 200-250 cm sau 300-350 cm) și, uneori, prin numărul de tulpini. Se livrează cu balot în plasă de sârmă sau în container mare.' },
+          { q: 'Sunt potriviți arborii multitulpină pentru curți interioare și terase?', a: 'Da. Speciile cu dimensiuni moderate, precum Amelanchier, Cornus kousa, Acer griseum sau Parrotia, sunt ideale pentru curți interioare, grădini pe acoperiș și terase, în jardiniere mari.' }
+        ]
+      },
+      en: {
+        name: 'Wholesale multi-stem trees',
+        h1: 'Wholesale multi-stem trees for landscaping',
+        title: 'Wholesale Multi-Stem Trees – Amelanchier, Acer, Parrotia | PlantDGD',
+        description: 'Wholesale multi-stem trees for courtyards, modern gardens and landscape projects: Amelanchier, Acer griseum, Parrotia, Cornus kousa, birch, Albizia, Lagerstroemia. Delivery across Europe.',
+        intro: [
+          'Multi-stem trees (with several trunks rising from the base) are a favourite of landscape architects for courtyards, terraces, modern gardens and commercial spaces. They look natural and sculptural and give instant impact even in small spaces.',
+          'PlantDGD sources to order, from partner nurseries across Europe, more than 40 species available as multi-stems, from 150-175 cm up to specimen trees over 4 m tall. Each product page lists the cultivars and sizes marked "multi-stem".',
+          'Among the most requested are Amelanchier, Persian ironwood (Parrotia persica), paperbark maple (Acer griseum), snakebark maples, Cornus kousa, white-barked Himalayan birch, Albizia, Lagerstroemia, magnolias, Cercis and Japanese hornbeam. Decorative bark, flowers and autumn colour make them focal points in every season.'
+        ],
+        faq: [
+          { q: 'What is a multi-stem tree?', a: 'A tree trained in the nursery with 3 to 7 trunks starting at or near ground level. In stock lists it is usually marked "MS" (multi-stem).' },
+          { q: 'How are multi-stem trees sized?', a: 'By total height (for example 200-250 cm or 300-350 cm) and sometimes by number of stems. They are supplied with a wire-basket root ball or in large containers.' },
+          { q: 'Are multi-stem trees suitable for courtyards and roof terraces?', a: 'Yes. Moderate-sized species such as Amelanchier, Cornus kousa, Acer griseum or Parrotia are ideal for courtyards, roof gardens and terraces in large planters.' }
+        ]
+      },
+      de: {
+        name: 'Mehrstämmige Bäume im Großhandel',
+        h1: 'Mehrstämmige Bäume im Großhandel für den Landschaftsbau',
+        title: 'Mehrstämmige Bäume Großhandel – Felsenbirne, Ahorn, Parrotie | PlantDGD',
+        description: 'Mehrstämmige Bäume (Mehrstämmer) im Großhandel für Innenhöfe, moderne Gärten und Landschaftsprojekte: Felsenbirne, Zimtahorn, Parrotie, Cornus kousa, Birke, Albizia, Lagerstroemia. Lieferung in ganz Europa.',
+        intro: [
+          'Mehrstämmige Bäume (mit mehreren Stämmen ab der Basis) sind bei Landschaftsarchitekten für Innenhöfe, Terrassen, moderne Gärten und Gewerbeflächen besonders beliebt. Sie wirken natürlich und skulptural und sorgen auch auf kleinen Flächen für sofortige Wirkung.',
+          'PlantDGD beschafft auf Bestellung bei Partnerbaumschulen in ganz Europa über 40 Arten als Mehrstämmer, von 150-175 cm bis zu Solitären über 4 m. Auf jeder Produktseite finden Sie die als „mehrstämmig“ gekennzeichneten Sorten und Größen.',
+          'Besonders gefragt sind Felsenbirne (Amelanchier), Parrotie (Parrotia persica), Zimtahorn (Acer griseum), Schlangenhautahorne, Cornus kousa, weißrindige Himalaya-Birke, Albizia, Lagerstroemia, Magnolien, Judasbaum und Japanische Hainbuche. Zierrinde, Blüte und Herbstfärbung machen sie zu ganzjährigen Blickfängen.'
+        ],
+        faq: [
+          { q: 'Was ist ein mehrstämmiger Baum?', a: 'Ein in der Baumschule mit 3 bis 7 Stämmen ab Boden oder knapp darüber aufgebauter Baum. In Bestandslisten meist als „MS“ (multi-stem) gekennzeichnet.' },
+          { q: 'Wie werden Mehrstämmer sortiert?', a: 'Nach Gesamthöhe (z. B. 200-250 cm oder 300-350 cm), teils auch nach Anzahl der Stämme. Lieferung mit Drahtballen oder in großen Containern.' },
+          { q: 'Eignen sich Mehrstämmer für Innenhöfe und Dachterrassen?', a: 'Ja. Mittelgroße Arten wie Felsenbirne, Cornus kousa, Zimtahorn oder Parrotie sind ideal für Innenhöfe, Dachgärten und Terrassen in großen Pflanzgefäßen.' }
+        ]
+      }
+    }
+  },
+  {
+    slug: 'arbori-rezistenti-clima-en-gros',
+    image: '/images/fistic-chinezesc-pistacia-chinensis.jpg',
+    productIds: [114, 126, 158, 129, 220, 166, 96, 95, 149, 221, 193, 195, 196, 64, 125, 74, 163, 117, 136, 137, 54, 122, 185, 182, 199, 188, 162],
+    guides: ['arbori-rezistenti-la-seceta-si-caldura', 'arbori-pentru-zone-de-coasta-si-vant', 'plante-rezistente-la-seceta-spatii-verzi'],
+    content: {
+      ro: {
+        name: 'Arbori rezistenți la climă en gros',
+        h1: 'Arbori rezistenți la secetă și căldură en gros',
+        title: 'Arbori Rezistenți la Secetă și Căldură En Gros | PlantDGD',
+        description: 'Arbori rezistenți la secetă, căldură și condiții urbane, en gros: sâmbovină, gledicia, salcâm japonez, Koelreuteria, fistic chinezesc, arțar de Montpellier, stejar pufos, ginkgo. Pentru orașe și proiecte în toată Europa.',
+        intro: [
+          'Verile tot mai calde și mai secetoase schimbă alegerea speciilor în spațiile verzi. Orașele din toată Europa înlocuiesc speciile sensibile cu „arbori de climă” – specii care tolerează seceta, căldura reflectată de asfalt, solurile compactate și sarea de pe drumuri.',
+          'PlantDGD aprovizionează la comandă, de la pepiniere partenere din Europa, arbori testați în condiții urbane dificile: sâmbovina (Celtis), gledicia fără spini, salcâmul japonez (Styphnolobium japonicum), Koelreuteria paniculata, fisticul chinezesc (Pistacia chinensis), arțarul de Montpellier și arțarul de câmp, stejarul pufos, cerul, stejarul de plută, ginkgo, alunul turcesc, carpenul negru (Ostrya) și Parrotia.',
+          'Vă ajutăm să alegeți speciile potrivite pentru clima și solul proiectului dumneavoastră – de la zonele continentale cu ierni geroase până la litoralul mediteranean.'
+        ],
+        faq: [
+          { q: 'Ce sunt „arborii de climă”?', a: 'Sunt specii care suportă bine seceta, temperaturile ridicate și condițiile urbane, recomandate pentru plantările noi în orașe. În Germania sunt cunoscuți ca „Klimabäume” și apar în listele oficiale de specii recomandate pentru străzi.' },
+          { q: 'Care sunt cei mai rezistenți arbori la secetă pentru străzi?', a: 'Sâmbovina, gledicia, salcâmul japonez, Koelreuteria, arțarul de câmp, carpenul negru, ginkgo și alunul turcesc sunt printre cei mai folosiți arbori de aliniament rezistenți la secetă.' },
+          { q: 'Rezistă acești arbori și la ger?', a: 'Majoritatea speciilor din această selecție rezistă la geruri de -20°C sau mai mult. Excepție fac speciile mediteraneene (stejarul de plută, stejarul de stâncă, pinul de Alep), recomandate pentru zone cu ierni blânde.' }
+        ]
+      },
+      en: {
+        name: 'Wholesale climate-resilient trees',
+        h1: 'Wholesale drought and heat tolerant trees',
+        title: 'Wholesale Climate-Resilient Trees – Drought & Heat Tolerant | PlantDGD',
+        description: 'Wholesale drought, heat and urban tolerant trees: hackberry, honey locust, pagoda tree, Koelreuteria, Chinese pistache, Montpellier maple, downy oak, ginkgo. For cities and projects across Europe.',
+        intro: [
+          'Hotter, drier summers are changing species choice in green spaces. Cities across Europe are replacing sensitive species with climate-resilient trees – species that tolerate drought, heat reflected from paving, compacted soils and road salt.',
+          'PlantDGD sources to order, from partner nurseries across Europe, trees proven in difficult urban conditions: hackberry (Celtis), thornless honey locust, Japanese pagoda tree (Styphnolobium japonicum), golden rain tree (Koelreuteria paniculata), Chinese pistache, Montpellier and field maple, downy oak, Turkey oak, cork oak, ginkgo, Turkish hazel, hop hornbeam (Ostrya) and Parrotia.',
+          'We help you choose species suited to the climate and soil of your project – from continental regions with hard winters to the Mediterranean coast.'
+        ],
+        faq: [
+          { q: 'What are climate-resilient trees?', a: 'Species that cope well with drought, high temperatures and urban conditions, recommended for new city plantings. In Germany they are known as "Klimabäume" and appear on official street-tree recommendation lists.' },
+          { q: 'Which street trees are most drought tolerant?', a: 'Hackberry, honey locust, pagoda tree, Koelreuteria, field maple, hop hornbeam, ginkgo and Turkish hazel are among the most used drought-tolerant avenue trees.' },
+          { q: 'Are these trees also frost hardy?', a: 'Most species in this selection tolerate frosts of -20°C or lower. Exceptions are Mediterranean species (cork oak, holm oak, Aleppo pine), recommended for regions with mild winters.' }
+        ]
+      },
+      de: {
+        name: 'Klimabäume im Großhandel',
+        h1: 'Klimabäume im Großhandel – trockenheits- und hitzeverträglich',
+        title: 'Klimabäume Großhandel – trockenheitsverträgliche Bäume | PlantDGD',
+        description: 'Klimabäume im Großhandel: Zürgelbaum, Gleditschie, Schnurbaum, Blasenesche, Pistazie, Französischer Ahorn, Flaumeiche, Ginkgo. Trockenheits- und hitzeverträglich, für Städte und Projekte in ganz Europa.',
+        intro: [
+          'Heißere und trockenere Sommer verändern die Artenwahl im öffentlichen Grün. Städte in ganz Europa ersetzen empfindliche Arten durch Klimabäume – Arten, die Trockenheit, Hitze über versiegelten Flächen, verdichtete Böden und Streusalz vertragen.',
+          'PlantDGD beschafft auf Bestellung bei Partnerbaumschulen in ganz Europa Bäume, die sich unter schwierigen Stadtbedingungen bewährt haben: Zürgelbaum (Celtis), dornenlose Gleditschie, Schnurbaum (Styphnolobium japonicum), Blasenesche (Koelreuteria paniculata), Chinesische Pistazie, Französischer Ahorn und Feldahorn, Flaumeiche, Zerreiche, Korkeiche, Ginkgo, Baumhasel, Hopfenbuche (Ostrya) und Parrotie.',
+          'Wir helfen Ihnen bei der Auswahl passender Arten für Klima und Boden Ihres Projekts – vom kontinentalen Klima mit strengen Wintern bis zur Mittelmeerküste.'
+        ],
+        faq: [
+          { q: 'Was sind Klimabäume?', a: 'Baumarten, die Trockenheit, hohe Temperaturen und Stadtklima gut vertragen und für Neupflanzungen in Städten empfohlen werden, z. B. in der GALK-Straßenbaumliste.' },
+          { q: 'Welche Straßenbäume sind am trockenheitsverträglichsten?', a: 'Zürgelbaum, Gleditschie, Schnurbaum, Blasenesche, Feldahorn, Hopfenbuche, Ginkgo und Baumhasel gehören zu den meistverwendeten trockenheitsverträglichen Alleebäumen.' },
+          { q: 'Sind diese Bäume auch frosthart?', a: 'Die meisten Arten dieser Auswahl vertragen Fröste von -20°C und mehr. Ausnahmen sind mediterrane Arten (Korkeiche, Steineiche, Aleppo-Kiefer), die für Regionen mit milden Wintern empfohlen werden.' }
+        ]
+      }
+    }
+  },
+  {
+    slug: 'pomi-fructiferi-en-gros',
+    image: '/images/mar-pom-fructifer-malus-domestica.jpg',
+    productIds: [133, 142, 146, 141, 191, 128, 113, 177, 135, 176],
+    guides: ['arbori-meliferi-pentru-albine', 'plante-cu-balot-sau-in-container'],
+    content: {
+      ro: {
+        name: 'Pomi fructiferi en gros',
+        h1: 'Pomi fructiferi en gros pentru livezi urbane, parcuri și grădini',
+        title: 'Pomi Fructiferi En Gros – Măr, Păr, Prun, Cireș, Nuc | PlantDGD',
+        description: 'Pomi fructiferi en gros, cu tulpină înaltă sau semi-înaltă: măr, păr, prun, cireș, migdal, nuc, castan comestibil, alun, dud, corn. Pentru livezi urbane, școli, parcuri și centre de grădinărit din toată Europa.',
+        intro: [
+          'Pomii fructiferi sunt tot mai prezenți în proiectele de spații verzi: livezi urbane, curți de școli și grădinițe, parcuri publice, ansambluri rezidențiale și grădini comunitare. PlantDGD furnizează pomi fructiferi en gros pentru peisagiști, primării, centre de grădinărit și dezvoltatori din toată Europa.',
+          'Aprovizionăm la comandă, de la pepiniere partenere din Europa, pomi cu tulpină înaltă (standard) și semi-înaltă, potriviți pentru spații publice, precum și exemplare mai mari pentru efect imediat: măr, păr, prun, cireș, migdal, nuc, castan comestibil, alun, dud și corn. Soiurile și dimensiunile disponibile la comandă sunt afișate pe pagina fiecărui produs.',
+          'Pentru livezile urbane vă recomandăm combinații de soiuri care se polenizează reciproc și care înfloresc eșalonat – sunt și o sursă valoroasă de hrană pentru albine.'
+        ],
+        faq: [
+          { q: 'Ce formă de pom fructifer este potrivită pentru spații publice?', a: 'Pentru parcuri, școli și străzi se folosesc pomi cu tulpină înaltă (coroana începe la 1,8-2 m), care permit trecerea pietonilor și întreținerea ușoară a gazonului.' },
+          { q: 'Când se plantează pomii fructiferi?', a: 'Pomii cu rădăcină nudă sau cu balot se plantează în repaus vegetativ, toamna și primăvara devreme. Pomii în container pot fi plantați aproape tot anul.' },
+          { q: 'Livrați pomi fructiferi către centre de grădinărit?', a: 'Da, livrăm pomi fructiferi en gros centrelor de grădinărit și magazinelor de profil din toată Europa. Trimiteți-ne lista de soiuri și cantitățile pentru o ofertă.' }
+        ]
+      },
+      en: {
+        name: 'Wholesale fruit trees',
+        h1: 'Wholesale fruit trees for urban orchards, parks and gardens',
+        title: 'Wholesale Fruit Trees – Apple, Pear, Plum, Cherry, Walnut | PlantDGD',
+        description: 'Wholesale fruit trees, standard and half-standard: apple, pear, plum, cherry, almond, walnut, sweet chestnut, hazel, mulberry, cornelian cherry. For urban orchards, schools, parks and garden centres across Europe.',
+        intro: [
+          'Fruit trees are increasingly part of green-space projects: urban orchards, school and kindergarten grounds, public parks, residential developments and community gardens. PlantDGD supplies wholesale fruit trees to landscapers, municipalities, garden centres and developers across Europe.',
+          'We source to order, from partner nurseries across Europe, standard and half-standard trees suitable for public spaces, as well as larger specimens for instant effect: apple, pear, plum, cherry, almond, walnut, sweet chestnut, hazel, mulberry and cornelian cherry. The cultivars and sizes available to order are shown on each product page.',
+          'For urban orchards we recommend combinations of cultivars that pollinate each other and flower in succession – they are also a valuable food source for bees.'
+        ],
+        faq: [
+          { q: 'Which fruit tree form suits public spaces?', a: 'Parks, schools and streets use standard trees (crown starting at 1.8-2 m), which allow pedestrian access and easy mowing underneath.' },
+          { q: 'When are fruit trees planted?', a: 'Bare-root and root-balled trees are planted while dormant, in autumn and early spring. Container trees can be planted almost all year round.' },
+          { q: 'Do you supply fruit trees to garden centres?', a: 'Yes, we supply wholesale fruit trees to garden centres and specialist retailers across Europe. Send us your cultivar list and quantities for a quote.' }
+        ]
+      },
+      de: {
+        name: 'Obstbäume im Großhandel',
+        h1: 'Obstbäume im Großhandel für Stadtobstwiesen, Parks und Gärten',
+        title: 'Obstbäume Großhandel – Apfel, Birne, Pflaume, Kirsche, Walnuss | PlantDGD',
+        description: 'Obstbäume im Großhandel als Hochstamm und Halbstamm: Apfel, Birne, Pflaume, Kirsche, Mandel, Walnuss, Esskastanie, Hasel, Maulbeere, Kornelkirsche. Für Stadtobstwiesen, Schulen, Parks und Gartencenter in ganz Europa.',
+        intro: [
+          'Obstbäume werden in Grünprojekten immer beliebter: Stadtobstwiesen, Schul- und Kitagelände, öffentliche Parks, Wohnanlagen und Gemeinschaftsgärten. PlantDGD liefert Obstbäume im Großhandel an Landschaftsgärtner, Kommunen, Gartencenter und Bauträger in ganz Europa.',
+          'Wir beschaffen auf Bestellung bei Partnerbaumschulen in ganz Europa Hoch- und Halbstämme für öffentliche Flächen sowie größere Qualitäten für sofortige Wirkung: Apfel, Birne, Pflaume, Kirsche, Mandel, Walnuss, Esskastanie, Hasel, Maulbeere und Kornelkirsche. Die lieferbaren Sorten und Größen stehen auf jeder Produktseite.',
+          'Für Stadtobstwiesen empfehlen wir Sortenkombinationen, die sich gegenseitig befruchten und nacheinander blühen – zugleich eine wertvolle Bienenweide.'
+        ],
+        faq: [
+          { q: 'Welche Obstbaumform eignet sich für öffentliche Flächen?', a: 'In Parks, an Schulen und Straßen werden Hochstämme (Kronenansatz bei 1,8-2 m) verwendet – sie ermöglichen Durchgang und einfaches Mähen.' },
+          { q: 'Wann werden Obstbäume gepflanzt?', a: 'Wurzelnackte und Ballenware wird in der Vegetationsruhe gepflanzt, im Herbst und zeitigen Frühjahr. Containerware fast ganzjährig.' },
+          { q: 'Beliefern Sie Gartencenter mit Obstbäumen?', a: 'Ja, wir liefern Obstbäume im Großhandel an Gartencenter und Fachhändler in ganz Europa. Senden Sie uns Ihre Sortenliste und Mengen für ein Angebot.' }
+        ]
+      }
+    }
+  }
+];
+
+export const collectionProducts = (page, products) => page.productIds.map(id => products.find(p => p.id === id)).filter(Boolean);
 
 export const getCategoryPageByCategoryId = (categoryId) => categoryPages.find(c => c.categoryId === categoryId);
 export const productInCategory = (product, categoryId) => (product.categories || [product.category]).includes(categoryId);
@@ -667,7 +902,7 @@ export const exportPage = {
 
 export const homeContent = {
   ro: {
-    introTitle: 'Pepinieră angro pentru plante ornamentale',
+    introTitle: 'Furnizor angro de plante ornamentale pentru toată Europa',
     intro: [
       'PlantDGD este furnizor de plante ornamentale en gros cu sediul în Timișoara, România, și livrează în toată Europa. Lucrăm cu clienți business: firme de peisagistică, centre de grădinărit, primării, dezvoltatori imobiliari și antreprenori de spații verzi.',
       'În catalogul nostru găsiți conifere, plante pentru gard viu, arbori și arbuști ornamentali și plante perene, disponibile în cantități mari și la prețuri angro. Livrăm în România și în toată Europa, cu transport adaptat plantelor vii.'
@@ -681,7 +916,7 @@ export const homeContent = {
     ]
   },
   en: {
-    introTitle: 'Wholesale nursery for ornamental plants',
+    introTitle: 'Wholesale ornamental plant supplier for all of Europe',
     intro: [
       'PlantDGD is a wholesale supplier of ornamental plants based in Timișoara, Romania, delivering across Europe. We work with business customers: landscaping companies, garden centres, municipalities, property developers and green-space contractors.',
       'Our catalogue includes conifers, hedge plants, ornamental trees and shrubs and perennials, available in large quantities at wholesale prices. We deliver throughout Europe with transport suited to live plants.'
@@ -695,7 +930,7 @@ export const homeContent = {
     ]
   },
   de: {
-    introTitle: 'Großhandelsbaumschule für Zierpflanzen',
+    introTitle: 'Zierpflanzen-Großhandel für ganz Europa',
     intro: [
       'PlantDGD ist ein Großhändler für Zierpflanzen mit Sitz in Timișoara (Rumänien) und liefert in ganz Europa. Wir arbeiten mit Geschäftskunden: Landschaftsgärtnern, Gartencentern, Gemeinden, Bauträgern und Grünflächenunternehmen.',
       'Unser Katalog umfasst Koniferen, Heckenpflanzen, Zierbäume und -sträucher sowie Stauden in großen Mengen zu Großhandelspreisen. Wir liefern in ganz Europa.'
@@ -712,7 +947,7 @@ export const homeContent = {
 
 // Meta podaci za stranicu proizvoda (isti u React-u i u prerender skripti)
 const productSuffix = {
-  ro: { title: 'En Gros', desc: 'Vânzare en gros, livrare în toată România.' },
+  ro: { title: 'En Gros', desc: 'Vânzare en gros, livrare în toată Europa.' },
   en: { title: 'Wholesale', desc: 'Wholesale supply, delivery across Europe.' },
   de: { title: 'Großhandel', desc: 'Großhandel, Lieferung in ganz Europa.' }
 };

@@ -84,7 +84,8 @@
     ["p", "All these plants are available wholesale, in large quantities and uniform batches. See the full range in the [wholesale hedge plants](/gard-viu-en-gros) category or ask for a recommendation for your project via the [contact](/contact) page."],
     ["faq", [
       { "q": "What is the best hedge plant for shade?", "a": "Cherry laurel and yew are the most suitable for shade; Thuja Smaragd and Leyland prefer sun or partial shade." },
-      { "q": "Which hedge stays green in winter?", "a": "All the plants in the table are evergreen and stay green in winter: thuja, cherry laurel, Photinia, Leyland, yew and Lonicera nitida." }
+      { "q": "Which hedge stays green in winter?", "a": "All the plants in the table are evergreen and stay green in winter: thuja, cherry laurel, Photinia, Leyland, yew and Lonicera nitida." },
+      { "q": "Which hedge plants have flowers?", "a": "For a flowering hedge, good choices are Photinia Red Robin (white spring flowers and red shoots), spiraea, forsythia (yellow flowers in early spring), lilac, rose of Sharon, Pyracantha (white flowers and orange berries), Potentilla, Viburnum tinus and Elaeagnus × ebbingei with fragrant autumn flowers. Flowering hedges are usually trimmed right after flowering." }
     ]]
   ],
   "gard-viu-cu-crestere-rapida": [
@@ -121,7 +122,8 @@
     ["p", "All the plants above are available wholesale in several heights. See the [wholesale hedge plants](/gard-viu-en-gros) category or [request a quote](/contact) with the hedge length and desired height."],
     ["faq", [
       { "q": "What is the fastest evergreen hedge?", "a": "Leyland cypress, which grows 60–100 cm per year, followed by cherry laurel and Photinia Red Robin." },
-      { "q": "How long does it take for a hedge to close up?", "a": "It depends on the species and plant size at planting: with Leyland or cherry laurel usually 2–3 years; with large plants at planting the effect can be almost immediate." }
+      { "q": "How long does it take for a hedge to close up?", "a": "It depends on the species and plant size at planting: with Leyland or cherry laurel usually 2–3 years; with large plants at planting the effect can be almost immediate." },
+      { "q": "Which hedge grows to 3 metres high?", "a": "For a hedge of 3 metres or more, Leyland cypress, Thuja 'Brabant', western red cedar (Thuja plicata), cherry laurel and hornbeam are suitable. Planted at 150–175 cm, Leyland cypress and Thuja 'Brabant' reach 3 m in 3–4 years. For instant effect, root-balled plants of 250–300 cm can be planted. Check local rules on hedge height at property boundaries." }
     ]]
   ],
   "cand-se-planteaza-tuia-si-coniferele": [

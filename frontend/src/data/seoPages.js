@@ -280,7 +280,7 @@ export const categoryPages = [
         name: 'Gard viu en gros',
         h1: 'Plante pentru gard viu en gros',
         title: 'Gard Viu En Gros – Tuia, Laurocerasus, Photinia | PlantDGD',
-        description: 'Plante pentru gard viu en gros: tuia Smaragd, laurocerasus, Photinia Red Robin, chiparos Leyland, tisă. Cantități mari pentru peisagiști și dezvoltatori. Livrare în România și în toată Europa.',
+        description: 'Plante pentru garduri vii en gros: tuia Smaragd, laurocerasus, Photinia Red Robin, chiparos Leyland, tisă, carpen. Cantități mari pentru peisagiști și dezvoltatori, livrare în toată Europa.',
         intro: [
           'PlantDGD furnizează plante pentru gard viu en gros pentru peisagiști, dezvoltatori imobiliari, centre de grădinărit și primării din România și din toată Europa. Livrăm cantități mari, din loturi uniforme ca înălțime și densitate, astfel încât gardul viu să arate omogen încă de la plantare.',
           'Cele mai cerute specii pentru garduri vii sunt tuia Smaragd (Thuja occidentalis), cu formă columnară îngustă și culoare verde tot anul, laurocerasul (Prunus laurocerasus), cu frunze lucioase și creștere densă, Photinia Red Robin, apreciată pentru lăstarii roșii, chiparosul Leyland, ideal pentru paravânturi înalte, și tisa (Taxus baccata), potrivită pentru garduri vii tunse și zone umbrite.',

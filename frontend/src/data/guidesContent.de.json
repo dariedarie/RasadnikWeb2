@@ -84,7 +84,8 @@
     ["p", "Alle diese Pflanzen sind im Großhandel in großen Mengen und einheitlichen Partien erhältlich. Das ganze Sortiment finden Sie in der Kategorie [Heckenpflanzen im Großhandel](/gard-viu-en-gros), oder fragen Sie über die [Kontaktseite](/contact) nach einer Empfehlung für Ihr Projekt."],
     ["faq", [
       { "q": "Welche Heckenpflanze ist am besten für Schatten?", "a": "Kirschlorbeer und Eibe sind am besten für Schatten geeignet; Thuja Smaragd und Leyland bevorzugen Sonne oder Halbschatten." },
-      { "q": "Welche Hecke bleibt im Winter grün?", "a": "Alle Pflanzen in der Tabelle sind immergrün: Thuja, Kirschlorbeer, Photinia, Leyland, Eibe und Lonicera nitida." }
+      { "q": "Welche Hecke bleibt im Winter grün?", "a": "Alle Pflanzen in der Tabelle sind immergrün: Thuja, Kirschlorbeer, Photinia, Leyland, Eibe und Lonicera nitida." },
+      { "q": "Welche Heckenpflanzen blühen?", "a": "Für eine Blütenhecke eignen sich Photinia Red Robin (weiße Blüten im Frühjahr und roter Austrieb), Spiersträucher, Forsythie (gelbe Blüten im zeitigen Frühjahr), Flieder, Garteneibisch, Feuerdorn (weiße Blüten und orange Beeren), Fingerstrauch, Viburnum tinus und Elaeagnus × ebbingei mit duftenden Herbstblüten. Blühende Hecken schneidet man meist direkt nach der Blüte." }
     ]]
   ],
   "gard-viu-cu-crestere-rapida": [
@@ -121,7 +122,8 @@
     ["p", "Alle genannten Pflanzen sind im Großhandel in mehreren Höhen erhältlich. Siehe Kategorie [Heckenpflanzen im Großhandel](/gard-viu-en-gros) oder [fordern Sie ein Angebot an](/contact) mit Heckenlänge und gewünschter Höhe."],
     ["faq", [
       { "q": "Welche immergrüne Hecke wächst am schnellsten?", "a": "Die Leylandzypresse mit 60–100 cm pro Jahr, gefolgt von Kirschlorbeer und Photinia Red Robin." },
-      { "q": "Wie lange dauert es, bis eine Hecke dicht ist?", "a": "Das hängt von Art und Pflanzengröße ab: mit Leyland oder Kirschlorbeer meist 2–3 Jahre; mit großen Pflanzen kann der Effekt fast sofort eintreten." }
+      { "q": "Wie lange dauert es, bis eine Hecke dicht ist?", "a": "Das hängt von Art und Pflanzengröße ab: mit Leyland oder Kirschlorbeer meist 2–3 Jahre; mit großen Pflanzen kann der Effekt fast sofort eintreten." },
+      { "q": "Welche Hecke wird 3 Meter hoch?", "a": "Für eine Hecke von 3 Metern und mehr eignen sich Leylandzypresse, Thuja 'Brabant', Riesen-Lebensbaum (Thuja plicata), Kirschlorbeer und Hainbuche. Mit 150–175 cm gepflanzt, erreichen Leylandzypresse und Thuja 'Brabant' 3 m in 3–4 Jahren. Für sofortigen Sichtschutz können Ballenpflanzen mit 250–300 cm gepflanzt werden. Beachten Sie die örtlichen Vorgaben (z. B. Nachbarrecht) zur Heckenhöhe an der Grundstücksgrenze." }
     ]]
   ],
   "cand-se-planteaza-tuia-si-coniferele": [

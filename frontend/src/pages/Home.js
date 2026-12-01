@@ -368,8 +368,8 @@ const Home = () => {
                 overflow: 'hidden'
               }}>
                 <img
-                  src={thumbSrc('/images/photinia-red-robin-2.jpg')}
-                  onError={fallbackTo('/images/photinia-red-robin-2.jpg')}
+                  src={thumbSrc('/images/photinia-red-robin.jpg')}
+                  onError={fallbackTo('/images/photinia-red-robin.jpg')}
                   alt={t('home.fotinija')}
                   loading="lazy"
                   style={{
